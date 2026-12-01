@@ -50,7 +50,7 @@
   }
   let trQueued = false;
   new MutationObserver(() => { if (trQueued || trBusy) return; trQueued = true; requestAnimationFrame(() => { trQueued = false; translate(document.body); afterRender(); }); }).observe(document.documentElement, { childList: true, subtree: true });
-  KV.actions.vaLang = el => { KV.lang = el.dataset.v === 'lt' ? 'lt' : 'en'; ls.set('va-lang', KV.lang); document.documentElement.lang = KV.lang; frames.forEach(f => { try { f.el.contentWindow.location.reload(); } catch (e) {} }); KV.render(true); if (KV.renderNav) KV.renderNav(); else location.reload(); };
+  KV.actions.vaLang = el => { KV.lang = el.dataset.v === 'lt' ? 'lt' : 'en'; ls.set('va-lang', KV.lang); try { putNews(); KV.artFeed = Object.assign({}, KV.artFeed); } catch (e) {} document.documentElement.lang = KV.lang; frames.forEach(f => { try { f.el.contentWindow.location.reload(); } catch (e) {} }); KV.render(true); if (KV.renderNav) KV.renderNav(); else location.reload(); };
 
   /* content translations: fields from a Lithuanian pack are laid over records while LT is on, and taken out again before anything is saved */
   const ltOrig = {};
@@ -129,11 +129,13 @@
 
   /* ---------------- live feeds published with the site: news, world, art news ---------------- */
   KV.artFeed = lj('va-art', { items: [] });
+  /* feed items may carry Lithuanian text in `lt`; the stored copy follows the language switch */
+  function putNews() { const bulk = window.VENTURE_LOCAL, raw = lj('va-newsraw', null); if (!bulk || !raw || !Array.isArray(raw.items)) return; bulk.put('news/latest', Object.assign({}, raw, { items: raw.items.map(it => Object.assign({}, it, { t: KV.lang === 'lt' && it.lt ? it.lt : it.t })) })); bulk.flush(); }
   async function pullFeeds() {
     const get = async f => { try { const r = await fetch('feed/' + f + '?t=' + Math.floor(Date.now() / 600000), { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
     const [news, world, art] = await Promise.all([get('news.json'), get('world.json'), get('art.json')]);
     const bulk = window.VENTURE_LOCAL; if (!bulk) return; let ch = false;
-    if (news && news.updatedAt && news.updatedAt !== ls.get('va-f-news', '')) { bulk.put('news/latest', news); ls.set('va-f-news', news.updatedAt); ch = true; }
+    if (news && news.updatedAt && news.updatedAt !== ls.get('va-f-news', '')) { ls.set('va-newsraw', JSON.stringify(news)); putNews(); ls.set('va-f-news', news.updatedAt); ch = true; }
     if (world && world.updatedAt && world.updatedAt !== ls.get('va-f-world', '')) { if (world.meta) bulk.put('world/meta', world.meta); Object.keys(world.countries || {}).forEach(iso => { if (/^[A-Z]{3}$/.test(iso)) bulk.put('world/' + iso, world.countries[iso]); }); ls.set('va-f-world', world.updatedAt); ch = true; }
     if (ch) bulk.flush();
     if (art && Array.isArray(art.items)) { KV.artFeed = art; ls.set('va-art', JSON.stringify(art)); if (KV.artMode) { KV.rev = (KV.rev || 0) + 1; KV.render(true); } }
@@ -153,7 +155,7 @@
   KV.artMode = false;
   const KIND = { biennial: 'major', prize: 'major', fair: 'major', exhibition: 'ongoing', museum: 'ongoing', news: 'tension' };
   KV.artWorld = () => { const o = {}; (KV.artFeed.items || []).forEach(it => { (it.countries || []).forEach(iso => { if (/^[A-Z]{3}$/.test(iso)) o[iso] = o[iso] || { sources: [] }; }); }); return o; };
-  KV.artMeta = () => ({ updatedAt: KV.artFeed.updatedAt, trackers: KV.artFeed.sources || [], conflicts: (KV.artFeed.items || []).filter(it => it && it.title).map(it => ({ id: it.id || it.title, title: it.title, level: KIND[it.kind] || 'tension', countries: it.countries || [], lat: it.lat, lon: it.lon, summary: it.note || '', note: it.note || '', trend: it.kind || '', sources: it.url ? [{ name: it.source || 'source', url: it.url }] : [], updated: it.date })) });
+  KV.artMeta = () => ({ updatedAt: KV.artFeed.updatedAt, trackers: KV.artFeed.sources || [], conflicts: (KV.artFeed.items || []).filter(it => it && it.title).map(it => (KV.lang === 'lt' ? Object.assign({}, it, { title: it.title_lt || it.title, note: it.note_lt || it.note }) : it)).map(it => ({ id: it.id || it.title, title: it.title, level: KIND[it.kind] || 'tension', countries: it.countries || [], lat: it.lat, lon: it.lon, summary: it.note || '', note: it.note || '', trend: it.kind || '', sources: it.url ? [{ name: it.source || 'source', url: it.url }] : [], updated: it.date })) });
   KV.actions.vaArt = el => { KV.artMode = el.dataset.v === 'art'; document.documentElement.classList.toggle('va-art', KV.artMode); KV.rev = (KV.rev || 0) + 1; KV.render(true); };
 
   /* ---------------- small additions inside existing sections ---------------- */

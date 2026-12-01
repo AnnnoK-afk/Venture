@@ -1,1 +1,181 @@
-{"updatedAt":"","items":[]}
+{
+ "updatedAt": "2026-12-01T21:40:00Z",
+ "items": [
+  {
+   "id": "art-basel-miami-2026",
+   "title": "Art Basel Miami Beach",
+   "kind": "fair",
+   "countries": [
+    "USA"
+   ],
+   "lat": 25.79,
+   "lon": -80.13,
+   "date": "2026-12-04",
+   "note": "The December fair brings together work from 272 international galleries, 4 to 6 December.",
+   "source": "Wanted",
+   "url": "https://www.wantedonline.co.za/culture/2026-11-30-december-2026-culture-guide-what-to-see-do-and-experience/"
+  },
+  {
+   "id": "design-miami-2026",
+   "title": "Design Miami, 22nd edition",
+   "kind": "fair",
+   "countries": [
+    "USA"
+   ],
+   "lat": 25.8,
+   "lon": -80.19,
+   "date": "2026-12-01",
+   "note": "More than 70 exhibitors of collectable design under the theme \"Unveiling\", 1 to 6 December.",
+   "source": "Wanted",
+   "url": "https://www.wantedonline.co.za/culture/2026-11-30-december-2026-culture-guide-what-to-see-do-and-experience/"
+  },
+  {
+   "id": "bio-29-ljubljana",
+   "title": "BIO 29, Biennial of Design",
+   "kind": "biennial",
+   "countries": [
+    "SVN"
+   ],
+   "lat": 46.05,
+   "lon": 14.51,
+   "date": "2026-12-01",
+   "note": "The 29th Biennial of Design in Ljubljana, organised by the Museum of Architecture and Design and the Centre for Creativity.",
+   "source": "Wanted",
+   "url": "https://www.wantedonline.co.za/culture/2026-11-30-december-2026-culture-guide-what-to-see-do-and-experience/"
+  },
+  {
+   "id": "guggenheim-abu-dhabi-opens",
+   "title": "Guggenheim Abu Dhabi opens",
+   "kind": "museum",
+   "countries": [
+    "ARE"
+   ],
+   "lat": 24.53,
+   "lon": 54.4,
+   "date": "2026-12-11",
+   "note": "After about two decades of planning and controversy the museum is due to open on 11 December.",
+   "source": "ARTnews",
+   "url": "https://www.artnews.com/list/art-news/news/winter-art-preview-1234807456/"
+  },
+  {
+   "id": "shigeru-ban-pompidou-metz",
+   "title": "Shigeru Ban: Building a Better World",
+   "kind": "exhibition",
+   "countries": [
+    "FRA"
+   ],
+   "lat": 49.11,
+   "lon": 6.18,
+   "date": "2026-12-05",
+   "note": "Centre Pompidou-Metz, 5 December 2026 to 30 August 2027.",
+   "source": "designboom",
+   "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
+  },
+  {
+   "id": "pop-after-pop-singapore",
+   "title": "Pop after Pop: Art around Us",
+   "kind": "exhibition",
+   "countries": [
+    "SGP"
+   ],
+   "lat": 1.29,
+   "lon": 103.85,
+   "date": "2026-12-11",
+   "note": "Group exhibition at National Gallery Singapore, 11 December 2026 to 4 April 2027.",
+   "source": "designboom",
+   "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
+  },
+  {
+   "id": "quantum-effect-turin",
+   "title": "The Quantum Effect",
+   "kind": "exhibition",
+   "countries": [
+    "ITA"
+   ],
+   "lat": 45.07,
+   "lon": 7.66,
+   "date": "2026-10-31",
+   "note": "Group exhibition at OGR Torino, on until 25 February 2027.",
+   "source": "designboom",
+   "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
+  },
+  {
+   "id": "okada-phantom-horse-tokyo",
+   "title": "Atsushi Okada, The Phantom Horse: Yururi Island 1950-2026",
+   "kind": "exhibition",
+   "countries": [
+    "JPN"
+   ],
+   "lat": 35.64,
+   "lon": 139.71,
+   "date": "2026-12-01",
+   "note": "Tokyo Photographic Art Museum, 1 December 2026 to 17 January 2027.",
+   "source": "Ocula",
+   "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
+  },
+  {
+   "id": "da-corte-the-party-buffalo",
+   "title": "Alex Da Corte: The Party",
+   "kind": "exhibition",
+   "countries": [
+    "USA"
+   ],
+   "lat": 42.93,
+   "lon": -78.87,
+   "date": "2026-12-11",
+   "note": "Buffalo AKG Art Museum, 11 December 2026 to 3 May 2027.",
+   "source": "Ocula",
+   "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
+  },
+  {
+   "id": "nordenhake-mexico-city",
+   "title": "Malashchuk and Khimei with Francis Alÿs at Galerie Nordenhake",
+   "kind": "exhibition",
+   "countries": [
+    "MEX"
+   ],
+   "lat": 19.42,
+   "lon": -99.17,
+   "date": "2026-12-04",
+   "note": "\"We Sleep Among the Ruins, We Will Awaken in the Snow\", Mexico City, 4 December 2026 to 16 January 2027.",
+   "source": "Ocula",
+   "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
+  },
+  {
+   "id": "seca-art-award-2026",
+   "title": "2026 SECA Art Award exhibition",
+   "kind": "prize",
+   "countries": [
+    "USA"
+   ],
+   "lat": 37.79,
+   "lon": -122.4,
+   "date": "2026-12-12",
+   "note": "Opens at SFMOMA on 12 December with free admission.",
+   "source": "Mission Local",
+   "url": "https://missionlocal.org/2026/12/whats-on-now-at-san-francisco-museums-december-2026/"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Art Newspaper",
+   "url": "https://www.theartnewspaper.com/",
+   "what": "International art news"
+  },
+  {
+   "name": "ARTnews",
+   "url": "https://www.artnews.com/",
+   "what": "Art news and previews"
+  },
+  {
+   "name": "Ocula",
+   "url": "https://ocula.com/magazine/",
+   "what": "Exhibitions worldwide"
+  },
+  {
+   "name": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/",
+   "what": "Contemporary art in the Baltics"
+  }
+ ]
+}
