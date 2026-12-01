@@ -48,14 +48,33 @@
   }
 
   /* ---------- backend: local (IndexedDB-free, uses localStorage; fine for one device) ---------- */
+  /* ---------- backend: local. Rows live in the browser's IndexedDB (room for hundreds of MB); an older localStorage copy is moved over once ---------- */
   function localBackend() {
     const KEY = 'venture:rows';
-    let saved = {}; try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { saved = {}; }
-    const flush = () => { try { localStorage.setItem(KEY, JSON.stringify(store.rows)); } catch (e) { console.warn('local save failed', e); if (window.KV && KV.toast) KV.toast('This browser is out of storage space: make a backup now'); } };
-    const store = makeStore({ set: async () => flush(), del: async () => flush() });
-    Object.entries(saved).forEach(([k, v]) => store.put(k, v, true));
-    window.VENTURE_LOCAL = { put: (p, d) => store.put(p, d), flush };
-    return { ready: Promise.resolve(store.db), label: 'this device only' };
+    const full = e => { console.warn('local save failed', e); if (window.KV && KV.toast) KV.toast('Could not save in this browser: make a backup now'); };
+    const idb = new Promise((res, rej) => { try { const r = indexedDB.open('venture', 1); r.onupgradeneeded = () => r.result.createObjectStore('rows'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); } catch (e) { rej(e); } });
+    let legacy = false; const dirty = new Set(); let timer = null;
+    const write = async () => {
+      clearTimeout(timer); timer = null; if (!dirty.size) return; const paths = Array.from(dirty); dirty.clear();
+      if (legacy) { try { localStorage.setItem(KEY, JSON.stringify(store.rows)); } catch (e) { full(e); } return; }
+      try { const db = await idb; await new Promise((res, rej) => { const tx = db.transaction('rows', 'readwrite'); const st = tx.objectStore('rows'); paths.forEach(p => { if (Object.prototype.hasOwnProperty.call(store.rows, p)) st.put(store.rows[p], p); else st.delete(p); }); tx.oncomplete = res; tx.onerror = tx.onabort = () => rej(tx.error); }); } catch (e) { paths.forEach(p => dirty.add(p)); full(e); }
+    };
+    const mark = p => { dirty.add(p); if (!timer) timer = setTimeout(write, 120); };
+    const store = makeStore({ set: async p => mark(p), del: async p => mark(p) });
+    window.VENTURE_LOCAL = { put: (p, d) => { store.put(p, d); mark(p); }, flush: () => write() };
+    window.addEventListener('pagehide', () => { write(); }); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') write(); });
+    const ready = (async () => {
+      let old = null; try { old = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { old = null; }
+      try {
+        const db = await idb;
+        const rows = await new Promise((res, rej) => { const out = {}; const rq = db.transaction('rows', 'readonly').objectStore('rows').openCursor(); rq.onsuccess = () => { const c = rq.result; if (c) { out[c.key] = c.value; c.continue(); } else res(out); }; rq.onerror = () => rej(rq.error); });
+        Object.entries(rows).forEach(([k, v]) => store.put(k, v, true));
+        if (old && typeof old === 'object') { Object.entries(old).forEach(([k, v]) => { if (!Object.prototype.hasOwnProperty.call(rows, k)) { store.put(k, v, true); dirty.add(k); } }); await write(); if (!dirty.size) { try { localStorage.removeItem(KEY); } catch (e) {} } }
+        try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
+      } catch (e) { legacy = true; if (old && typeof old === 'object') Object.entries(old).forEach(([k, v]) => store.put(k, v, true)); }
+      store.emitAll(); return store.db;
+    })();
+    return { ready, label: 'this device only' };
   }
 
   /* ---------- backend: Supabase (one table, row-level security, realtime) ---------- */
