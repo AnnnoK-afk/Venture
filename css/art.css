@@ -1,0 +1,51 @@
+/* Venture Art palette: whites, greys, blacks, with muted (not pastel) section colours. No orange. */
+html:root{
+  --bg:#E6E8EB; --bg2:#F4F5F6; --ink:#17191C; --mute:#5B6067; --line:#17191C; --line2:rgba(20,24,30,.18);
+  --accent:#2E3A4A; --accent-ink:#F4F5F6; --ok:#2F6B52; --warn:#5F6470; --bad:#8E2F45;
+  --z-uni:#3D556E; --z-work:#5F6470; --z-life:#4B6B5A; --z-money:#5E5578; --grid:rgba(20,24,30,.05);
+}
+html:root[data-zone="uni"]{--accent:#34495E; --accent-ink:#F4F5F6}
+html:root[data-zone="life"]{--accent:#3F6352; --accent-ink:#F4F5F6}
+html:root[data-zone="money"]{--accent:#574E73; --accent-ink:#F4F5F6}
+html:root[data-zone="focus"]{--accent:#2F6B52; --accent-ink:#F4F5F6}
+html:root[data-zone="read"]{--accent:#4A4F57; --accent-ink:#F4F5F6}
+html:root[data-zone="think"]{--accent:#2C5A6E; --accent-ink:#F4F5F6}
+@media (prefers-color-scheme: dark){ html:root:not([data-theme="light"]){
+  --bg:#121315; --bg2:#1A1C1F; --ink:#E7E9EC; --mute:#9BA1A9; --line:#3A3D43; --line2:#2C2F34; --accent:#A9B8C9; --accent-ink:#121315; --ok:#5FC29A; --warn:#B3B8C2; --bad:#E0708A; --grid:rgba(255,255,255,.035);
+  --z-uni:#7F9BB8; --z-work:#9BA1A9; --z-life:#7FB39A; --z-money:#A396C8;
+}}
+html:root[data-theme="dark"]{
+  --bg:#121315; --bg2:#1A1C1F; --ink:#E7E9EC; --mute:#9BA1A9; --line:#3A3D43; --line2:#2C2F34; --accent:#A9B8C9; --accent-ink:#121315; --ok:#5FC29A; --warn:#B3B8C2; --bad:#E0708A; --grid:rgba(255,255,255,.035);
+  --z-uni:#7F9BB8; --z-work:#9BA1A9; --z-life:#7FB39A; --z-money:#A396C8;
+}
+@media (prefers-color-scheme: dark){
+  html:root:not([data-theme="light"])[data-zone="uni"]{--accent:#8FA9C4;--accent-ink:#121315}
+  html:root:not([data-theme="light"])[data-zone="life"]{--accent:#7FB39A;--accent-ink:#121315}
+  html:root:not([data-theme="light"])[data-zone="money"]{--accent:#A396C8;--accent-ink:#121315}
+  html:root:not([data-theme="light"])[data-zone="focus"]{--accent:#5FC29A;--accent-ink:#121315}
+  html:root:not([data-theme="light"])[data-zone="read"]{--accent:#B3B8C2;--accent-ink:#121315}
+  html:root:not([data-theme="light"])[data-zone="think"]{--accent:#7FB6CC;--accent-ink:#121315}
+}
+html:root[data-theme="dark"][data-zone="uni"]{--accent:#8FA9C4;--accent-ink:#121315}
+html:root[data-theme="dark"][data-zone="life"]{--accent:#7FB39A;--accent-ink:#121315}
+html:root[data-theme="dark"][data-zone="money"]{--accent:#A396C8;--accent-ink:#121315}
+html:root[data-theme="dark"][data-zone="focus"]{--accent:#5FC29A;--accent-ink:#121315}
+html:root[data-theme="dark"][data-zone="read"]{--accent:#B3B8C2;--accent-ink:#121315}
+html:root[data-theme="dark"][data-zone="think"]{--accent:#7FB6CC;--accent-ink:#121315}
+/* the door: words only, no picture */
+#door{background:#101113}
+#door img{display:none}
+#door::before{content:"VENTURE";font-family:var(--display);font-weight:800;font-size:clamp(56px,14vw,160px);letter-spacing:.02em;color:#E7E9EC;line-height:.9}
+#door .hint b{color:#A9B8C9}
+/* embedded pages */
+.vahost{height:calc(100dvh - 150px);min-height:420px}
+.vaframe{position:fixed;border:1px solid var(--line2);border-radius:6px;background:var(--bg2);z-index:5;display:none}
+.vaseg{display:inline-flex;border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:var(--bg)}
+.vaseg button{font:inherit;font-size:12px;padding:3px 11px;background:transparent;border:0;color:var(--mute);cursor:pointer}
+.vaseg button.on{background:var(--ink);color:var(--bg2)}
+.vabanner{border-left:4px solid var(--accent)}
+/* longer deadline words than "T-2" */
+.row .num[style*="width:70px"]{width:auto !important;min-width:96px;font-size:18px !important;padding-right:8px}
+
+/* no assistant inside this edition */
+.sazedfab,.sazedpop,[data-act="brief"],[data-act="sazedToggle"]{display:none !important}
