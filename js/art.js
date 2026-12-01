@@ -169,6 +169,7 @@
   function afterRender() {
     placeFrames();
     document.querySelectorAll('#main .tag').forEach(t => { if (/^IL\s·/.test(t.textContent.trim())) t.remove(); });
+    if (KV.view === 'world' && KV.artMode) { const lb = document.querySelector('#main .hdr .label'); const n = (KV.artFeed.items || []).length; const want = (KV.lang === 'lt' ? 'Mintys · meno naujienos: ' : 'Think · art stories: ') + n; if (lb && lb.textContent !== want) lb.textContent = want; document.querySelectorAll('#main section.card').forEach(s => { const sp = s.querySelector('.strip span'); if (sp && /^(Upcoming elections|Artėjantys rinkimai)$/.test(sp.textContent.trim())) s.style.display = 'none'; }); }
     if (KV.view === 'world') { const m = document.querySelector('#main .hdr .meta, .hdr .meta'); if (m && !m.querySelector('.vaseg')) { const s = document.createElement('span'); s.className = 'vaseg'; s.innerHTML = `<button class="${KV.artMode ? '' : 'on'}" data-act="vaArt" data-v="world">${E(tx('Conflicts + elections'))}</button><button class="${KV.artMode ? 'on' : ''}" data-act="vaArt" data-v="art">${E(tx('Art news'))}</button>`; m.prepend(s); } }
   }
   const origRender = KV.render;
