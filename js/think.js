@@ -52,7 +52,7 @@
   const LK = Object.keys(LENSES); const TIERW = { c: 0, k: 1, x: 2 }; const TIERN = { c: 'core', k: 'kin', x: 'foil' };
   const lcol = k => LENSES[k].c[isDark() ? 1 : 0];
   let LDATA = null; // { lens: { ideaId: [tier, why] } } from data/ideas/lens-members.json; a doc's own `lenses` field wins
-  const lensOf = id => { const out = []; const doc = (KV.S.col.ideas || {})[id] || {}; LK.forEach(k => { const m = (doc.lenses && doc.lenses[k]) || (LDATA && LDATA[k] && LDATA[k][id]); if (m) out.push({ k, tier: TIERW[m[0]] != null ? m[0] : 'k', why: m[1] || '' }); }); return out.sort((a, b) => TIERW[a.tier] - TIERW[b.tier]); };
+  const lensOf = id => { const out = []; const doc = (KV.S.col.ideas || {})[id] || {}; LK.forEach(k => { const m = (doc.lenses && doc.lenses[k]) || ((LDATA || window.VA_LENSES) && (LDATA || window.VA_LENSES)[k] && (LDATA || window.VA_LENSES)[k][id]); if (m) out.push({ k, tier: TIERW[m[0]] != null ? m[0] : 'k', why: m[1] || '' }); }); return out.sort((a, b) => TIERW[a.tier] - TIERW[b.tier]); };
   const lensLine = id => { const L = lensOf(id); return L.length ? `<div class="ltags">${L.map(l => `<button class="ltag ${l.tier}" data-act="mmLens" data-v="${l.k}" style="--lc:${lcol(l.k)}" title="${E(l.why)}">${E(LENSES[l.k].label)} · ${TIERN[l.tier]}</button>`).join('')}</div>` : ''; };
   const FKEYS = Object.keys(FIELDS);
   const mapOf = f => (FIELDS[f] && FIELDS[f].map) || 'core';
