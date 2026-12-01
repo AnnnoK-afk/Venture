@@ -184,7 +184,7 @@ const PALETTE = [["#C2143C","#FF5577"],["#1D4ED8","#6EA0FF"],["#0E7490","#4FD1E8
     EDGES = []; const seen = new Set();
     const add = (ia, ib, why, key, mine) => { const a = byId.get(ia), b = byId.get(ib); if (!a || !b || a === b || seen.has(key)) return; seen.add(key); const e = { a, b, why, key, mine, cross: a.f !== b.f }; a.nb.add(b.id); b.nb.add(a.id); a.links.push(e); b.links.push(e); EDGES.push(e); };
     LINKS.forEach(l => { const k = lkey(l[0], l[1]); const o = OV.links[k]; if (o && o.del) return; add(l[0], l[1], l[2] ? [l[2], l[3]] : null, k, false); });
-    Object.keys(OV.links).forEach(k => { const o = OV.links[k]; if (!o || o.del) return; const w = str(o.why, 600); add(str(o.a, 80), str(o.b, 80), w ? [w, w] : null, k, true); });
+    Object.keys(OV.links).forEach(k => { const o = OV.links[k]; if (!o || o.del) return; const w = str(o.why, 600), wl = str(o.whyLt, 600); add(str(o.a, 80), str(o.b, 80), w ? [w, wl || w] : null, k, true); });
     NODES.forEach(n => { n.deg = n.nb.size; });
     const s2 = SK.join() + '~' + FK.join() + '#' + NODES.map(n => n.id + n.f).join() + '|' + EDGES.length; if (sig && s2 !== sig) { let al = 0.45; for (let i = 0; i < 90; i++) { tick(al); al *= 0.97; } } sig = s2;
   }
