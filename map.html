@@ -155,15 +155,16 @@ const PALETTE = [["#C2143C","#FF5577"],["#1D4ED8","#6EA0FF"],["#0E7490","#4FD1E8
   let FK = []; const byId = new Map();
   let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
   const ANCH = {};
-  let SK = []; const SYSAT = {};
+  let SK = []; const SYSAT = {}; const SYSR = {};
   function calcFields() {
     Object.keys(FIELDS).forEach(k => delete FIELDS[k]);
     if (!OV.systems || !Object.keys(OV.systems).length) OV.systems = { me: { name: '', n: 0 } };
     SK = Object.keys(OV.systems).sort((a, b) => (OV.systems[a].n || 0) - (OV.systems[b].n || 0)); if (SK.includes('me')) { SK.splice(SK.indexOf('me'), 1); SK.unshift('me'); }
-    SK.forEach((s, i) => { if (i === 0) { SYSAT[s] = [0, 0, 0]; return; } const m = SK.length - 1, ang = (i - 1) / m * 6.2832 + 0.5, R = 2600 + (m > 6 ? 600 : 0); SYSAT[s] = [Math.cos(ang) * R, ((i % 2) ? 1 : -1) * 180, Math.sin(ang) * R]; });
+    SK.forEach((s, i) => { if (i === 0) { SYSAT[s] = [0, 0, 0]; return; } const m = SK.length - 1, ang = (i - 1) / m * 6.2832 + 0.5, R = 3400 + (m > 6 ? 800 : 0); SYSAT[s] = [Math.cos(ang) * R, ((i % 2) ? 1 : -1) * 180, Math.sin(ang) * R]; });
     Object.keys(OV.fields).sort((a, b) => (OV.fields[a].n || 0) - (OV.fields[b].n || 0)).forEach(id => { const o = OV.fields[id]; if (!o || typeof o.name !== 'string') return; const nm = o.name.slice(0, 60) || '?'; const sys = SK.includes(o.sys) ? o.sys : SK[0]; FIELDS[id] = { en: nm, lt: typeof o.lt === 'string' && o.lt ? o.lt.slice(0, 60) : nm, sys, c: PALETTE[Math.abs(o.c | 0) % PALETTE.length] }; });
     FK = Object.keys(FIELDS);
-    SK.forEach(s => { const fs = FK.filter(k => FIELDS[k].sys === s), n = fs.length, at = SYSAT[s]; fs.forEach((k, i) => { if (n === 1) { ANCH[k] = at.slice(); return; } const y = 1 - (i / (n - 1)) * 2; const r = Math.sqrt(1 - y * y); const th = Math.PI * (3 - Math.sqrt(5)) * i; const R = n < 4 ? 240 : n < 9 ? 420 : 560; ANCH[k] = [at[0] + Math.cos(th) * r * R, at[1] + y * (n < 4 ? 150 : n < 9 ? 280 : 380), at[2] + Math.sin(th) * r * R]; }); });
+    const cnt = {}; Object.keys(OV.ideas).forEach(id => { const o = OV.ideas[id]; if (o && FIELDS[o.f]) cnt[FIELDS[o.f].sys] = (cnt[FIELDS[o.f].sys] || 0) + 1; });
+    SK.forEach(s => { const fs = FK.filter(k => FIELDS[k].sys === s), n = fs.length, at = SYSAT[s]; SYSR[s] = n < 2 ? 0 : Math.max(n < 4 ? 240 : 400, Math.min(1000, 240 + (cnt[s] || 0) * 3.4)); fs.forEach((k, i) => { if (n === 1) { ANCH[k] = at.slice(); return; } const y = 1 - (i / (n - 1)) * 2; const r = Math.sqrt(1 - y * y); const th = Math.PI * (3 - Math.sqrt(5)) * i; const R = SYSR[s]; ANCH[k] = [at[0] + Math.cos(th) * r * R, at[1] + y * R * 0.62, at[2] + Math.sin(th) * r * R]; }); });
   }
   const sysName = s => (OV.systems[s] && (lang === 'lt' && OV.systems[s].lt || OV.systems[s].name)) || L().mymap;
   /* The map = the original notes (SEED) + her own changes (OV), which are kept outside the page. */
@@ -214,7 +215,7 @@ const PALETTE = [["#C2143C","#FF5577"],["#1D4ED8","#6EA0FF"],["#0E7490","#4FD1E8
   const focal = a => Math.min(a.w * 1.1, a.h * 1.25) * 0.95;
   function fit() { const a = area(); const F = focal(a) || 600; S.home = clamp(640 * F / (Math.min(a.w, a.h * 1.2) * 0.5 || 300), 700, 2600); if (!S.sel && !S.touched) S.cam.dist = S.home; }
   function project(x, y, z) { const c = S.cam, A = S.A; x -= c.tx; y -= c.ty; z -= c.tz; const cy = Math.cos(c.yaw), sy = Math.sin(c.yaw), cp = Math.cos(c.pitch), sp = Math.sin(c.pitch); const x1 = x * cy - z * sy, z1 = x * sy + z * cy; const y2 = y * cp - z1 * sp, z2 = y * sp + z1 * cp + c.dist; if (z2 < 30) return null; const s = S.F / z2; return { sx: A.cx + x1 * s, sy: A.cy - y2 * s, z: z2, s }; }
-  function fog(z) { const far = S.cam.dist + 2100, st = S.cam.dist + 450; if (z < 60) return clamp(z / 60, 0, 1); if (z > far) return 0.07; return z < st ? 1 : 1 - 0.93 * (z - st) / (far - st); }
+  function fog(z) { const far = S.cam.dist + 2600, st = S.cam.dist + 1100; if (z < 60) return clamp(z / 60, 0, 1); if (z > far) return 0.07; return z < st ? 1 : 1 - 0.93 * (z - st) / (far - st); }
   function pan(dx, dy) { const c = S.cam; const cy = Math.cos(c.yaw), sy = Math.sin(c.yaw), cp = Math.cos(c.pitch), sp = Math.sin(c.pitch); const k = c.dist / (S.F || 600); c.tx -= (cy * dx + sy * sp * dy) * k; c.ty += cp * dy * k; c.tz -= (-sy * dx + cy * sp * dy) * k; }
   function glide(to) { const c = S.cam; S.anim = { t0: performance.now(), from: { tx: c.tx, ty: c.ty, tz: c.tz, dist: c.dist }, to: Object.assign({ tx: c.tx, ty: c.ty, tz: c.tz, dist: c.dist }, to) }; if (reduced) { Object.assign(c, S.anim.to); S.anim = null; } }
 
@@ -265,7 +266,7 @@ const PALETTE = [["#C2143C","#FF5577"],["#1D4ED8","#6EA0FF"],["#0E7490","#4FD1E8
   }
   function pick(x, y) { let best = null, bz = 1e9; S.proj.forEach(p => { if (p.a < 0.12) return; if (Math.hypot(p.sx - x, p.sy - y) < p.r + 7 && p.z < bz) { best = p.id; bz = p.z; } }); return best; }
   function select(id, fly) { S.sel = id; S.req = false; S.form = null; S.confirm = false; S.panelOpen = true; wrap.classList.remove('pclosed'); const n = byId.get(id); if (n && fly) { S.touched = true; glide({ tx: n.x, ty: n.y, tz: n.z, dist: 430 }); } paintPanel(); }
-  function sysHome(s) { const at = SYSAT[s] || [0, 0, 0]; const n = FK.filter(k => FIELDS[k].sys === s).length; return { tx: at[0], ty: at[1] + 20, tz: at[2], dist: S.home * (n > 8 ? 1.35 : n > 3 ? 1 : 0.7) }; }
+  function sysHome(s) { const at = SYSAT[s] || [0, 0, 0]; const n = FK.filter(k => FIELDS[k].sys === s).length; return { tx: at[0], ty: at[1] + 20, tz: at[2], dist: S.home * Math.max(0.7, Math.min(2.6, (SYSR[s] || 300) / 400)) }; }
   function reset() { S.sel = null; S.req = false; S.form = null; S.confirm = false; setConnect(null); S.touched = true; fit(); glide(sysHome(S.sys)); paintPanel(); }
 
   /* ---------- panel + controls ---------- */
