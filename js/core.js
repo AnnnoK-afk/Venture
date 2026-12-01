@@ -606,7 +606,7 @@ window.KV = (function () {
     const my = ++askToken; KV.askState = { busy: true, q: question, a: 'Thinking…', box: q.id === 'askq2' ? 'askout2' : 'askout', saved: false }; paintAsk();
     const sample = window.claude && window.claude.use ? await window.claude.use('sample').catch(() => null) : null;
     if (!sample) { KV.askState.busy = false; KV.askState.a = `${KV.names.assistant} is offline here (open Venture inside claude.ai to ask).`; paintAsk(); return; }
-    const prompt = `You are ${KV.names.assistant}, the assistant inside ${KV.names.system}, Rashad's personal uni + life system. Answer briefly and concretely in plain prose, no bullet lists, no em dashes. Use the data below; do not invent data.\n\n${KV.context(KV.view)}\n\nQuestion: ${question}`;
+    const prompt = `You are ${KV.names.assistant}, the assistant inside ${KV.names.system}, the user's personal uni + life system. Answer briefly and concretely in plain prose, no bullet lists, no em dashes. Use the data below; do not invent data.\n\n${KV.context(KV.view)}\n\nQuestion: ${question}`;
     try {
       const r = await withTimeout(sample(prompt, { cache: false, onText: ({ text }) => { if (my !== askToken) return; KV.askState.a = text; paintAsk(); } }), 120000, 'timeout');
       if (my !== askToken) return;

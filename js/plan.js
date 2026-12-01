@@ -113,7 +113,7 @@
     const out = document.getElementById('briefOut'); if (el) { el.disabled = true; el.textContent = 'Writing…'; }
     const st = KV.doc('settings/app'); const w = KV.doc('weather/now');
     const ctx = KV.context('today') + `\nWeather: ${w && w.temp != null ? Math.round(w.temp) + '° ' + (w.cond || '') : 'unknown'}.\nFree gaps today: ${KV.freeGaps ? KV.freeGaps(KV.today(), 8 * 60, 23 * 60).map(g => KV.hm(g[0]) + '-' + KV.hm(g[1])).join(', ') : '?'}.\nFocus this week: ${(KV.focusWeekMin() / 60).toFixed(1)} of ${st.focusTarget || 10} h.`;
-    try { const txt = await KV.sampleText(`You are ${KV.names.assistant} inside ${KV.names.system}. Write Rashad's morning brief: at most 5 short lines, plain prose, no em dashes, no lists symbols. Cover: the shape of the day (shift/classes), the most urgent deadline, what to pick for the top 3, and one practical note (weather or a free gap). Use only this data.\n\n${ctx}`, t => { if (out) out.textContent = t; });
+    try { const txt = await KV.sampleText(`You are ${KV.names.assistant} inside ${KV.names.system}. Write the user's morning brief: at most 5 short lines, plain prose, no em dashes, no lists symbols. Cover: the shape of the day (shift/classes), the most urgent deadline, what to pick for the top 3, and one practical note (weather or a free gap). Use only this data.\n\n${ctx}`, t => { if (out) out.textContent = t; });
       savePlan({ brief: txt.trim() }); }
     catch (e) { if (out) out.textContent = e.code === 'offline' ? `${KV.names.assistant} is offline here (open Venture inside claude.ai).` : 'Could not write the brief.'; if (el) { el.disabled = false; el.textContent = 'Brief me'; } }
   };

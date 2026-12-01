@@ -13,7 +13,7 @@
     if (!sample) throw Object.assign(new Error('offline'), { code: 'offline' });
     const r = await Promise.race([sample(prompt, { cache: false, onText: onText ? ({ text }) => onText(text) : undefined }), new Promise((_, rej) => setTimeout(() => rej(Object.assign(new Error('timeout'), { code: 'timeout' })), 120000))]); return r.text;
   };
-  const sazedPrompt = body => `You are ${KV.names.assistant}, the assistant inside ${KV.names.system}, Rashad's personal uni + life system. Plain prose, no em dashes. Use only the data given; do not invent data.\n\n${body}`;
+  const sazedPrompt = body => `You are ${KV.names.assistant}, the assistant inside ${KV.names.system}, the user's personal uni + life system. Plain prose, no em dashes. Use only the data given; do not invent data.\n\n${body}`;
 
   /* ---------- buffers, gaps, cues ---------- */
   KV.bufferMin = () => { const st = KV.doc('settings/app'); return st.bufferMin != null && st.bufferMin !== '' ? Number(st.bufferMin) : 15; };
@@ -329,13 +329,13 @@
     const rs = KV.list('readings').filter(r => (r.due && r.due >= lo && r.due <= hi) || (r.doneAt && r.doneAt >= lo)).slice(0, 12);
     if (!rs.length) { KV.quiz = { state: 'error', qs: [], fb: 'No readings due or finished in the last two weeks.' }; KV.renderDetail(); return; }
     const ctx = rs.map(r => `- ${r.title} (${r.course || ''})${r.note ? ' | note: ' + r.note : ''}${(r.qs || []).length ? ' | self-test: ' + r.qs.map(x => x.q + (x.a ? ' = ' + x.a : '')).join('; ') : ''}`).join('\n');
-    try { const txt = await KV.sampleText(sazedPrompt(`Write 5 short-answer exam questions (mix recall, understanding, application) based on these readings and Rashad's notes. Return ONLY a JSON array of 5 strings.\n\nReadings:\n${ctx}`)); const m = txt.match(/\[[\s\S]*\]/); const qs = m ? JSON.parse(m[0]).map(x => typeof x === 'string' ? x : (x && (x.q || x.question || x.text)) || '').map(String).map(x => x.trim()).filter(Boolean).slice(0, 5) : []; if (!qs.length) throw new Error('no questions'); KV.quiz = { state: 'ready', qs, ctx, fb: '', at: t0 }; }
+    try { const txt = await KV.sampleText(sazedPrompt(`Write 5 short-answer exam questions (mix recall, understanding, application) based on these readings and the user's notes. Return ONLY a JSON array of 5 strings.\n\nReadings:\n${ctx}`)); const m = txt.match(/\[[\s\S]*\]/); const qs = m ? JSON.parse(m[0]).map(x => typeof x === 'string' ? x : (x && (x.q || x.question || x.text)) || '').map(String).map(x => x.trim()).filter(Boolean).slice(0, 5) : []; if (!qs.length) throw new Error('no questions'); KV.quiz = { state: 'ready', qs, ctx, fb: '', at: t0 }; }
     catch (e) { KV.quiz = { state: 'error', qs: [], fb: e.code === 'offline' ? `${KV.names.assistant} is offline here (open Venture inside claude.ai).` : 'Could not write the quiz this time.' }; }
     KV.renderDetail();
   };
   KV.forms.quizAnswer = async d => {
     const q = KV.quiz; q.ans = q.qs.map((_, i) => d['a' + i] || ''); q.state = 'marking'; setTimeout(() => KV.renderDetail(), 0);
-    try { const fb = await KV.sampleText(sazedPrompt(`Mark Rashad's answers. For each: right / partly / wrong, one line why, and the key point. End with one line on what to revisit. Base it on the readings context.\n\nContext:\n${q.ctx}\n\n${q.qs.map((x, i) => `Q${i + 1}: ${x}\nA: ${q.ans[i] || '(blank)'}`).join('\n\n')}`)); q.fb = fb; q.state = 'ready'; KV.save('terris', null, { kind: 'ask', q: 'Quiz: ' + q.qs.join(' | '), a: fb, at: new Date().toISOString(), view: 'readings' }); }
+    try { const fb = await KV.sampleText(sazedPrompt(`Mark the user's answers. For each: right / partly / wrong, one line why, and the key point. End with one line on what to revisit. Base it on the readings context.\n\nContext:\n${q.ctx}\n\n${q.qs.map((x, i) => `Q${i + 1}: ${x}\nA: ${q.ans[i] || '(blank)'}`).join('\n\n')}`)); q.fb = fb; q.state = 'ready'; KV.save('terris', null, { kind: 'ask', q: 'Quiz: ' + q.qs.join(' | '), a: fb, at: new Date().toISOString(), view: 'readings' }); }
     catch (e) { q.fb = 'Could not mark this time.'; q.state = 'ready'; }
     KV.openDetail('quiz', 'x');
   };
