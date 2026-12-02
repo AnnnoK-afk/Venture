@@ -1,9 +1,106 @@
 {
- "updatedAt": "2026-12-01T21:40:00Z",
+ "updatedAt": "2026-12-02T04:54:34Z",
  "items": [
+  {
+   "id": "lapelyte-candy-shop-cac-vilnius",
+   "title": "Lina Lapelytė: Candy Shop - The Circus",
+   "title_lt": "Lina Lapelytė: „Candy Shop - The Circus“",
+   "kind": "exhibition",
+   "countries": [
+    "LTU"
+   ],
+   "lat": 54.68,
+   "lon": 25.28,
+   "date": "2026-12-16",
+   "note": "A 45-minute performance at the Contemporary Art Centre in Vilnius on 16 December, staged as an opera for seven women performers, a men's choir, a drummer and a marching band with electronics and video. It accompanies her solo show \"Gatherings\", on view until 10 January 2027.",
+   "note_lt": "45 minučių performansas Šiuolaikinio meno centre Vilniuje gruodžio 16 d. - opera septynioms atlikėjoms, vyrų chorui, būgnininkui ir žygio orkestrui su elektronika ir vaizdo projekcijomis. Jis lydi personalinę menininkės parodą „Gatherings“, veikiančią iki 2027 m. sausio 10 d.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/candy-shop-the-circus-a-performance-by-lina-lapelyte-at-the-contemporary-art-centre/"
+  },
+  {
+   "id": "lapelyte-critical-proximity-cac",
+   "title": "Critical Proximity: talk by Lina Lapelytė",
+   "title_lt": "„Kritinis artumas“: Linos Lapelytės pokalbis",
+   "kind": "news",
+   "countries": [
+    "LTU"
+   ],
+   "lat": 54.68,
+   "lon": 25.28,
+   "date": "2026-12-17",
+   "note": "The fifth talk in the lecture series takes place in the Contemporary Art Centre Reading Room in Vilnius on 17 December at 6 pm. It is held in Lithuanian, entry is free and places are limited.",
+   "note_lt": "Penktasis paskaitų ciklo susitikimas vyks Šiuolaikinio meno centro skaitykloje Vilniuje gruodžio 17 d. 18 val. Renginys vyks lietuvių kalba, įėjimas nemokamas, vietų skaičius ribotas.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/lecture-series-critical-proximity-lina-lapelyte-at-the-contemporary-art-centre/"
+  },
+  {
+   "id": "rothko-museum-winter-season",
+   "title": "Rothko Museum winter exhibition season",
+   "title_lt": "Rothko muziejaus žiemos parodų sezonas",
+   "kind": "museum",
+   "countries": [
+    "LVA"
+   ],
+   "lat": 55.87,
+   "lon": 26.52,
+   "date": "2026-12-11",
+   "note": "Six exhibitions open in Daugavpils on 11 December and run to 21 February 2027, including Latvian painting, South Korean painter Wonkun Jun and a glass show with 20 Latvian and Lithuanian artists.",
+   "note_lt": "Gruodžio 11 d. Daugpilyje atidaromos šešios parodos, veiksiančios iki 2027 m. vasario 21 d. - tarp jų Latvijos tapyba, Pietų Korėjos tapytojas Wonkun Jun ir stiklo paroda su 20 Latvijos ir Lietuvos menininkų.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/rothko-museum-announces-winter-exhibition-season-2/"
+  },
+  {
+   "id": "malle-stardust-riga",
+   "title": "Laimdota Malle: Stardust",
+   "title_lt": "Laimdota Malle: „Žvaigždžių dulkės“",
+   "kind": "exhibition",
+   "countries": [
+    "LVA"
+   ],
+   "lat": 56.95,
+   "lon": 24.11,
+   "date": "2026-11-28",
+   "note": "Seven connected installations in wax and translucent materials about growth, decay and the transformation of matter, with a soundscape by Sarma Gabrēna. Cupola Hall of the Latvian National Museum of Art, Riga, until 21 February 2027.",
+   "note_lt": "Septynios tarpusavyje susijusios instaliacijos iš vaško ir permatomų medžiagų apie augimą, irimą ir materijos virsmą, su Sarmos Gabrēnos garso takeliu. Latvijos nacionalinio dailės muziejaus Kupolo salė Rygoje, iki 2027 m. vasario 21 d.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/exhibition-stardust-by-laimdota-malle-the-cupola-hall-of-the-main-building-of-the-latvian-national-museum-of-art/"
+  },
+  {
+   "id": "kulm-daydreams-viljandi",
+   "title": "Neeme Külm: Daydreams and Incomings",
+   "title_lt": "Neeme Külm: „Daydreams and Incomings“",
+   "kind": "exhibition",
+   "countries": [
+    "EST"
+   ],
+   "lat": 58.36,
+   "lon": 25.59,
+   "date": "2026-11-21",
+   "note": "Minimalist, site-specific sculpture and installation at Rüki Gallery in Viljandi, on view until 2 January 2027.",
+   "note_lt": "Minimalistinė, konkrečiai erdvei sukurta skulptūra ir instaliacija „Rüki“ galerijoje Viljandyje, veikia iki 2027 m. sausio 2 d.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/exhibition-daydreams-and-incomings-by-neeme-kulm-at-the-ruki-gallery/"
+  },
+  {
+   "id": "kaisen-island-beyond-sea-tallinn",
+   "title": "Jane Jin Kaisen: Island Beyond the Sea",
+   "title_lt": "Jane Jin Kaisen: „Sala už jūros“",
+   "kind": "exhibition",
+   "countries": [
+    "EST"
+   ],
+   "lat": 59.44,
+   "lon": 24.75,
+   "date": "2026-10-17",
+   "note": "The Danish-Korean artist's first solo show in the Baltics brings seven video works about Jeju Island, projected at architectural scale, to Kai Art Center in Tallinn. On view until 21 February 2027.",
+   "note_lt": "Pirmoji Danijos ir Korėjos menininkės personalinė paroda Baltijos šalyse - septyni vaizdo darbai apie Čedžu salą, rodomi architektūrinio mastelio projekcijomis „Kai“ meno centre Taline. Veikia iki 2027 m. vasario 21 d.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/jane-jin-kaisens-major-video-exhibition-island-beyond-the-sea-at-the-kai-art-center/"
+  },
   {
    "id": "art-basel-miami-2026",
    "title": "Art Basel Miami Beach",
+   "title_lt": "Art Basel Miami Beach",
    "kind": "fair",
    "countries": [
     "USA"
@@ -12,12 +109,14 @@
    "lon": -80.13,
    "date": "2026-12-04",
    "note": "The December fair brings together work from 272 international galleries, 4 to 6 December.",
+   "note_lt": "Gruodžio mugėje pristatomi 272 tarptautinių galerijų darbai, gruodžio 4-6 d.",
    "source": "Wanted",
    "url": "https://www.wantedonline.co.za/culture/2026-11-30-december-2026-culture-guide-what-to-see-do-and-experience/"
   },
   {
    "id": "design-miami-2026",
    "title": "Design Miami, 22nd edition",
+   "title_lt": "Design Miami, 22-asis leidimas",
    "kind": "fair",
    "countries": [
     "USA"
@@ -26,12 +125,14 @@
    "lon": -80.19,
    "date": "2026-12-01",
    "note": "More than 70 exhibitors of collectable design under the theme \"Unveiling\", 1 to 6 December.",
+   "note_lt": "Daugiau nei 70 kolekcinio dizaino dalyvių, tema „Unveiling“, gruodžio 1-6 d.",
    "source": "Wanted",
    "url": "https://www.wantedonline.co.za/culture/2026-11-30-december-2026-culture-guide-what-to-see-do-and-experience/"
   },
   {
    "id": "bio-29-ljubljana",
    "title": "BIO 29, Biennial of Design",
+   "title_lt": "BIO 29, dizaino bienalė",
    "kind": "biennial",
    "countries": [
     "SVN"
@@ -40,12 +141,14 @@
    "lon": 14.51,
    "date": "2026-12-01",
    "note": "The 29th Biennial of Design in Ljubljana, organised by the Museum of Architecture and Design and the Centre for Creativity.",
+   "note_lt": "29-oji dizaino bienalė Liublianoje, kurią rengia Architektūros ir dizaino muziejus bei Kūrybiškumo centras.",
    "source": "Wanted",
    "url": "https://www.wantedonline.co.za/culture/2026-11-30-december-2026-culture-guide-what-to-see-do-and-experience/"
   },
   {
    "id": "guggenheim-abu-dhabi-opens",
    "title": "Guggenheim Abu Dhabi opens",
+   "title_lt": "Atidaromas Abu Dabio Guggenheimo muziejus",
    "kind": "museum",
    "countries": [
     "ARE"
@@ -54,12 +157,14 @@
    "lon": 54.4,
    "date": "2026-12-11",
    "note": "After about two decades of planning and controversy the museum is due to open on 11 December.",
+   "note_lt": "Po maždaug dviejų dešimtmečių planavimo ir ginčų muziejus turėtų atsidaryti gruodžio 11 d.",
    "source": "ARTnews",
    "url": "https://www.artnews.com/list/art-news/news/winter-art-preview-1234807456/"
   },
   {
    "id": "shigeru-ban-pompidou-metz",
    "title": "Shigeru Ban: Building a Better World",
+   "title_lt": "Shigeru Ban: kuriant geresnį pasaulį",
    "kind": "exhibition",
    "countries": [
     "FRA"
@@ -68,12 +173,14 @@
    "lon": 6.18,
    "date": "2026-12-05",
    "note": "Centre Pompidou-Metz, 5 December 2026 to 30 August 2027.",
+   "note_lt": "Pompidou centras Mece, nuo 2026 m. gruodžio 5 d. iki 2027 m. rugpjūčio 30 d.",
    "source": "designboom",
    "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
   },
   {
    "id": "pop-after-pop-singapore",
    "title": "Pop after Pop: Art around Us",
+   "title_lt": "Popmenas po popmeno: menas aplink mus",
    "kind": "exhibition",
    "countries": [
     "SGP"
@@ -82,12 +189,14 @@
    "lon": 103.85,
    "date": "2026-12-11",
    "note": "Group exhibition at National Gallery Singapore, 11 December 2026 to 4 April 2027.",
+   "note_lt": "Grupinė paroda Singapūro nacionalinėje galerijoje, nuo 2026 m. gruodžio 11 d. iki 2027 m. balandžio 4 d.",
    "source": "designboom",
    "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
   },
   {
    "id": "quantum-effect-turin",
    "title": "The Quantum Effect",
+   "title_lt": "Kvantinis efektas",
    "kind": "exhibition",
    "countries": [
     "ITA"
@@ -96,12 +205,14 @@
    "lon": 7.66,
    "date": "2026-10-31",
    "note": "Group exhibition at OGR Torino, on until 25 February 2027.",
+   "note_lt": "Grupinė paroda „OGR Torino“, veikia iki 2027 m. vasario 25 d.",
    "source": "designboom",
    "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
   },
   {
    "id": "okada-phantom-horse-tokyo",
    "title": "Atsushi Okada, The Phantom Horse: Yururi Island 1950-2026",
+   "title_lt": "Atsushi Okada, „Vaiduokliškas žirgas: Yururi sala 1950-2026“",
    "kind": "exhibition",
    "countries": [
     "JPN"
@@ -110,12 +221,14 @@
    "lon": 139.71,
    "date": "2026-12-01",
    "note": "Tokyo Photographic Art Museum, 1 December 2026 to 17 January 2027.",
+   "note_lt": "Tokijo fotografijos meno muziejus, nuo 2026 m. gruodžio 1 d. iki 2027 m. sausio 17 d.",
    "source": "Ocula",
    "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
   },
   {
    "id": "da-corte-the-party-buffalo",
    "title": "Alex Da Corte: The Party",
+   "title_lt": "Alex Da Corte: „The Party“",
    "kind": "exhibition",
    "countries": [
     "USA"
@@ -124,12 +237,14 @@
    "lon": -78.87,
    "date": "2026-12-11",
    "note": "Buffalo AKG Art Museum, 11 December 2026 to 3 May 2027.",
+   "note_lt": "Bafalo AKG meno muziejus, nuo 2026 m. gruodžio 11 d. iki 2027 m. gegužės 3 d.",
    "source": "Ocula",
    "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
   },
   {
    "id": "nordenhake-mexico-city",
    "title": "Malashchuk and Khimei with Francis Alÿs at Galerie Nordenhake",
+   "title_lt": "Malashchuk ir Khimei su Francisu Alÿsu galerijoje „Nordenhake“",
    "kind": "exhibition",
    "countries": [
     "MEX"
@@ -138,12 +253,14 @@
    "lon": -99.17,
    "date": "2026-12-04",
    "note": "\"We Sleep Among the Ruins, We Will Awaken in the Snow\", Mexico City, 4 December 2026 to 16 January 2027.",
+   "note_lt": "„We Sleep Among the Ruins, We Will Awaken in the Snow“, Meksikas, nuo 2026 m. gruodžio 4 d. iki 2027 m. sausio 16 d.",
    "source": "Ocula",
    "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
   },
   {
    "id": "seca-art-award-2026",
    "title": "2026 SECA Art Award exhibition",
+   "title_lt": "2026 m. SECA meno premijos paroda",
    "kind": "prize",
    "countries": [
     "USA"
@@ -152,8 +269,41 @@
    "lon": -122.4,
    "date": "2026-12-12",
    "note": "Opens at SFMOMA on 12 December with free admission.",
+   "note_lt": "Atidaroma SFMOMA gruodžio 12 d., įėjimas nemokamas.",
    "source": "Mission Local",
    "url": "https://missionlocal.org/2026/12/whats-on-now-at-san-francisco-museums-december-2026/"
+  },
+  {
+   "id": "turner-prize-2026-winner",
+   "title": "Turner Prize 2026",
+   "title_lt": "2026 m. Turnerio premija",
+   "kind": "prize",
+   "countries": [
+    "GBR"
+   ],
+   "lat": 54.57,
+   "lon": -1.23,
+   "date": "2026-12-10",
+   "note": "The winner is to be announced on 10 December. Simeon Barclay, Kira Freije, Marguerite Humeau and Tanoa Sasraku are shortlisted, and their exhibition at MIMA in Middlesbrough runs until 29 March 2027.",
+   "note_lt": "Laureatas bus paskelbtas gruodžio 10 d. Į trumpąjį sąrašą pateko Simeon Barclay, Kira Freije, Marguerite Humeau ir Tanoa Sasraku, o jų paroda MIMA muziejuje Midlsbro mieste veiks iki 2027 m. kovo 29 d.",
+   "source": "Tate",
+   "url": "https://www.tate.org.uk/press/press-releases/turner-prize-2026-opens-in-middlesbrough"
+  },
+  {
+   "id": "ngv-triennial-2026",
+   "title": "NGV Triennial 2026",
+   "title_lt": "NGV trienalė 2026",
+   "kind": "exhibition",
+   "countries": [
+    "AUS"
+   ],
+   "lat": -37.82,
+   "lon": 144.97,
+   "date": "2026-12-13",
+   "note": "The fourth edition opens at NGV International in Melbourne on 13 December with free entry and more than eighty projects, from video and installation to fashion and design. Artists include Jenny Holzer, Wolfgang Tillmans, Zanele Muholi and Sarah Sze.",
+   "note_lt": "Ketvirtoji trienalė atidaroma gruodžio 13 d. „NGV International“ Melburne - įėjimas nemokamas, daugiau nei aštuoniasdešimt projektų nuo vaizdo meno ir instaliacijų iki mados ir dizaino. Tarp menininkų - Jenny Holzer, Wolfgang Tillmans, Zanele Muholi ir Sarah Sze.",
+   "source": "Art Collector",
+   "url": "https://artcollector.net.au/the-2026-ngv-triennial-opens-in-melbourne-this-december/"
   }
  ],
  "sources": [
