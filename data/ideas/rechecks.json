@@ -1,0 +1,1813 @@
+{
+"v": "recheck-2026-12-04",
+"note": "Academic sources (books and journal articles) in place of Wikipedia and encyclopedia checks. Every reference was confirmed to exist in OpenAlex on 2026-12-04.",
+"skipOrigins": [
+"reading",
+"daily",
+"mine"
+],
+"checked": {
+"acemoglu-robinson-inclusive-institutions": {
+"on": "2026-12-04",
+"name": "Acemoglu, D., Johnson, S., & Robinson, J. A. (2001) The colonial origins of comparative development: An emp...",
+"url": "https://doi.org/10.1257/aer.91.5.1369",
+"apa": "Acemoglu, D., Johnson, S., & Robinson, J. A. (2001). The colonial origins of comparative development: An empirical investigation. American Economic Review.",
+"kind": "academic"
+},
+"allport-contact-hypothesis": {
+"on": "2026-12-04",
+"name": "Pettigrew, T. F., & Tropp, L. R. (2006) A meta-analytic test of intergroup contact theory",
+"url": "https://doi.org/10.1037/0022-3514.90.5.751",
+"apa": "Pettigrew, T. F., & Tropp, L. R. (2006). A meta-analytic test of intergroup contact theory. Journal of Personality and Social Psychology.",
+"kind": "academic"
+},
+"ambedkar-annihilation-of-caste": {
+"on": "2026-12-04",
+"name": "Mukherjee, A. P. (2009) B",
+"url": "https://doi.org/10.1353/nlh.0.0083",
+"apa": "Mukherjee, A. P. (2009). B. R. Ambedkar, John Dewey, and the meaning of democracy. New Literary History.",
+"kind": "academic"
+},
+"arendt-right-to-have-rights": {
+"on": "2026-12-04",
+"name": "Benhabib, S. (2004) The rights of others: Aliens, residents, and citizens",
+"url": "https://doi.org/10.1017/cbo9780511790799",
+"apa": "Benhabib, S. (2004). The rights of others: Aliens, residents, and citizens. Cambridge University Press.",
+"kind": "academic"
+},
+"barthes-death-of-the-author": {
+"on": "2026-12-04",
+"name": "Burke, S. (1992) The death and return of the author: Criticism and subjectivity in Barthes, Foucault and De...",
+"url": "https://openalex.org/W2125981062",
+"apa": "Burke, S. (1992). The death and return of the author: Criticism and subjectivity in Barthes, Foucault and Derrida. Edinburgh University Press.",
+"kind": "academic"
+},
+"barthes-mythologies": {
+"on": "2026-12-04",
+"name": "Culler, J. (2002) Barthes: A very short introduction",
+"url": "https://doi.org/10.1093/actrade/9780192801593.001.0001",
+"apa": "Culler, J. (2002). Barthes: A very short introduction. Oxford University Press.",
+"kind": "academic"
+},
+"bauman-modernity-and-holocaust": {
+"on": "2026-12-04",
+"name": "Bauman, Z. (1988) Sociology after the Holocaust",
+"url": "https://doi.org/10.2307/590497",
+"apa": "Bauman, Z. (1988). Sociology after the Holocaust. British Journal of Sociology.",
+"kind": "academic"
+},
+"beccaria-crimes-and-punishments": {
+"on": "2026-12-04",
+"name": "Harcourt, B. E. (2014) Beccaria's On Crimes and Punishments: A mirror on the history of the foundations of...",
+"url": "https://doi.org/10.1093/acprof:oso/9780199673612.003.0003",
+"apa": "Harcourt, B. E. (2014). Beccaria's On Crimes and Punishments: A mirror on the history of the foundations of modern criminal law. In Foundational texts in modern criminal law. Oxford University Press.",
+"kind": "academic"
+},
+"berger-luckmann-social-construction": {
+"on": "2026-12-04",
+"name": "Vera, H. (2016) Rebuilding a classic: The Social Construction of Reality at 50",
+"url": "https://doi.org/10.1177/1749975515617489",
+"apa": "Vera, H. (2016). Rebuilding a classic: The Social Construction of Reality at 50. Cultural Sociology.",
+"kind": "academic"
+},
+"bourdieu-habitus-distinction": {
+"on": "2026-12-04",
+"name": "Swartz, D. (1997) Culture and power: The sociology of Pierre Bourdieu",
+"url": "https://doi.org/10.7208/chicago/9780226161655.001.0001",
+"apa": "Swartz, D. (1997). Culture and power: The sociology of Pierre Bourdieu. University of Chicago Press.",
+"kind": "academic"
+},
+"braun-clarke-thematic-analysis": {
+"on": "2026-12-04",
+"name": "Braun, V., & Clarke, V. (2006) Using thematic analysis in psychology",
+"url": "https://doi.org/10.1191/1478088706qp063oa",
+"apa": "Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77-101.",
+"kind": "academic",
+"primary": true
+},
+"cialdini-influence": {
+"on": "2026-12-04",
+"name": "Cialdini, R. B., & Goldstein, N. J. (2004) Social influence: Compliance and conformity",
+"url": "https://doi.org/10.1146/annurev.psych.55.090902.142015",
+"apa": "Cialdini, R. B., & Goldstein, N. J. (2004). Social influence: Compliance and conformity. Annual Review of Psychology.",
+"kind": "academic"
+},
+"clark-gacaca-justice-without-lawyers": {
+"on": "2026-12-04",
+"name": "Clark, P. (2010) The gacaca courts, post-genocide justice and reconciliation in Rwanda: Justice without law...",
+"url": "https://doi.org/10.1017/cbo9780511761584",
+"apa": "Clark, P. (2010). The gacaca courts, post-genocide justice and reconciliation in Rwanda: Justice without lawyers. Cambridge University Press.",
+"kind": "academic",
+"primary": true
+},
+"confucius-rectification-of-names": {
+"on": "2026-12-04",
+"name": "Loy, H.-C. (2003) Analects 13.3 and the doctrine of \"correcting names\"",
+"url": "https://doi.org/10.1080/02549948.2003.11731389",
+"apa": "Loy, H.-C. (2003). Analects 13.3 and the doctrine of \"correcting names\". Monumenta Serica.",
+"kind": "academic"
+},
+"cox-theory-is-for-someone": {
+"on": "2026-12-04",
+"name": "Cox, R. W. (1981) Social forces, states and world orders: Beyond international relations theory",
+"url": "https://doi.org/10.1177/03058298810100020501",
+"apa": "Cox, R. W. (1981). Social forces, states and world orders: Beyond international relations theory. Millennium, 10(2), 126-155.",
+"kind": "academic",
+"primary": true
+},
+"downs-median-voter": {
+"on": "2026-12-04",
+"name": "Downs, A. (1957) An economic theory of political action in a democracy",
+"url": "https://doi.org/10.1086/257897",
+"apa": "Downs, A. (1957). An economic theory of political action in a democracy. Journal of Political Economy.",
+"kind": "academic"
+},
+"eagly-karau-role-congruity": {
+"on": "2026-12-04",
+"name": "Eagly, A. H., & Karau, S. J. (2002) Role congruity theory of prejudice toward female leaders",
+"url": "https://doi.org/10.1037/0033-295x.109.3.573",
+"apa": "Eagly, A. H., & Karau, S. J. (2002). Role congruity theory of prejudice toward female leaders. Psychological Review, 109(3), 573-598.",
+"kind": "academic",
+"primary": true
+},
+"enloe-bananas-beaches-bases": {
+"on": "2026-12-04",
+"name": "Enloe, C. (2014) Bananas, beaches and bases: Making feminist sense of international politics (2nd ed.)",
+"url": "https://doi.org/10.1525/9780520957282",
+"apa": "Enloe, C. (2014). Bananas, beaches and bases: Making feminist sense of international politics (2nd ed.). University of California Press.",
+"kind": "academic"
+},
+"entman-framing": {
+"on": "2026-12-04",
+"name": "Entman, R. M. (1993) Framing: Toward clarification of a fractured paradigm",
+"url": "https://doi.org/10.1111/j.1460-2466.1993.tb01304.x",
+"apa": "Entman, R. M. (1993). Framing: Toward clarification of a fractured paradigm. Journal of Communication, 43(4), 51-58.",
+"kind": "academic",
+"primary": true
+},
+"fama-efficient-markets": {
+"on": "2026-12-04",
+"name": "Fama, E. F. (1970) Efficient capital markets: A review of theory and empirical work",
+"url": "https://doi.org/10.1111/j.1540-6261.1970.tb00518.x",
+"apa": "Fama, E. F. (1970). Efficient capital markets: A review of theory and empirical work. The Journal of Finance, 25(2), 383-417.",
+"kind": "academic",
+"primary": true
+},
+"gandhi-satyagraha": {
+"on": "2026-12-04",
+"name": "Mantena, K. (2012) Another realism: The politics of Gandhian nonviolence",
+"url": "https://doi.org/10.1017/s000305541200010x",
+"apa": "Mantena, K. (2012). Another realism: The politics of Gandhian nonviolence. American Political Science Review.",
+"kind": "academic"
+},
+"gellner-nations-and-nationalism": {
+"on": "2026-12-04",
+"name": "O'Leary, B. (1997) On the nature of nationalism: An appraisal of Ernest Gellner's writings on nationalism",
+"url": "https://doi.org/10.1017/s0007123497000112",
+"apa": "O'Leary, B. (1997). On the nature of nationalism: An appraisal of Ernest Gellner's writings on nationalism. British Journal of Political Science.",
+"kind": "academic"
+},
+"george-bennett-process-tracing": {
+"on": "2026-12-04",
+"name": "Collier, D. (2011) Understanding process tracing",
+"url": "https://doi.org/10.1017/s1049096511001429",
+"apa": "Collier, D. (2011). Understanding process tracing. PS: Political Science & Politics.",
+"kind": "academic"
+},
+"giddens-ontological-security": {
+"on": "2026-12-04",
+"name": "Kinnvall, C. (2004) Globalization and religious nationalism: Self, identity, and the search for ontological...",
+"url": "https://doi.org/10.1111/j.1467-9221.2004.00396.x",
+"apa": "Kinnvall, C. (2004). Globalization and religious nationalism: Self, identity, and the search for ontological security. Political Psychology.",
+"kind": "academic"
+},
+"goodhart-campbell-law": {
+"on": "2026-12-04",
+"name": "Campbell, D. T. (1979) Assessing the impact of planned social change",
+"url": "https://doi.org/10.1016/0149-7189(79)90048-x",
+"apa": "Campbell, D. T. (1979). Assessing the impact of planned social change. Evaluation and Program Planning, 2(1), 67-90.",
+"kind": "academic",
+"primary": true
+},
+"halbwachs-collective-memory": {
+"on": "2026-12-04",
+"name": "Olick, J. K., & Robbins, J. (1998) Social memory studies: From \"collective memory\" to the historical sociol...",
+"url": "https://doi.org/10.1146/annurev.soc.24.1.105",
+"apa": "Olick, J. K., & Robbins, J. (1998). Social memory studies: From \"collective memory\" to the historical sociology of mnemonic practices. Annual Review of Sociology.",
+"kind": "academic"
+},
+"hall-encoding-decoding": {
+"on": "2026-12-04",
+"name": "Morley, D. (1993) Active audience theory: Pendulums and pitfalls",
+"url": "https://doi.org/10.1111/j.1460-2466.1993.tb01299.x",
+"apa": "Morley, D. (1993). Active audience theory: Pendulums and pitfalls. Journal of Communication.",
+"kind": "academic"
+},
+"havel-power-of-the-powerless": {
+"on": "2026-12-04",
+"name": "Tucker, A. (2000) The philosophy and politics of Czech dissidence from Patocka to Havel",
+"url": "https://doi.org/10.2307/j.ctt7zwb82",
+"apa": "Tucker, A. (2000). The philosophy and politics of Czech dissidence from Patocka to Havel. University of Pittsburgh Press.",
+"kind": "academic"
+},
+"heilmann-experimentation-under-hierarchy": {
+"on": "2026-12-04",
+"name": "Heilmann, S. (2008) Policy experimentation in China's economic rise",
+"url": "https://doi.org/10.1007/s12116-007-9014-4",
+"apa": "Heilmann, S. (2008). Policy experimentation in China's economic rise. Studies in Comparative International Development, 43(1), 1-26.",
+"kind": "academic",
+"primary": true
+},
+"hirschman-exit-voice-loyalty": {
+"on": "2026-12-04",
+"name": "Dowding, K., John, P., Mergoupis, T., & Van Vugt, M. (2000) Exit, voice and loyalty: Analytic and empirical...",
+"url": "https://doi.org/10.1111/1475-6765.00522",
+"apa": "Dowding, K., John, P., Mergoupis, T., & Van Vugt, M. (2000). Exit, voice and loyalty: Analytic and empirical developments. European Journal of Political Research.",
+"kind": "academic"
+},
+"hooks-margin-to-center": {
+"on": "2026-12-04",
+"name": "hooks, b. (2014) Feminist theory: From margin to center (3rd ed.)",
+"url": "https://doi.org/10.4324/9781315743172",
+"apa": "hooks, b. (2014). Feminist theory: From margin to center (3rd ed.). Routledge.",
+"kind": "academic"
+},
+"jervis-security-dilemma": {
+"on": "2026-12-04",
+"name": "Jervis, R. (1978) Cooperation under the security dilemma",
+"url": "https://doi.org/10.2307/2009958",
+"apa": "Jervis, R. (1978). Cooperation under the security dilemma. World Politics, 30(2), 167-214.",
+"kind": "academic",
+"primary": true
+},
+"kautilya-mandala": {
+"on": "2026-12-04",
+"name": "Boesche, R. (2003) Kautilya's Arthasastra on war and diplomacy in ancient India",
+"url": "https://doi.org/10.1353/jmh.2003.0006",
+"apa": "Boesche, R. (2003). Kautilya's Arthasastra on war and diplomacy in ancient India. The Journal of Military History.",
+"kind": "academic"
+},
+"knight-risk-and-uncertainty": {
+"on": "2026-12-04",
+"name": "LeRoy, S. F., & Singell, L. D. (1987) Knight on risk and uncertainty",
+"url": "https://doi.org/10.1086/261461",
+"apa": "LeRoy, S. F., & Singell, L. D. (1987). Knight on risk and uncertainty. Journal of Political Economy.",
+"kind": "academic"
+},
+"kruger-dunning-effect": {
+"on": "2026-12-04",
+"name": "Kruger, J., & Dunning, D. (1999) Unskilled and unaware of it: How difficulties in recognizing one's own inc...",
+"url": "https://doi.org/10.1037/0022-3514.77.6.1121",
+"apa": "Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121-1134.",
+"kind": "academic",
+"primary": true
+},
+"la-boetie-voluntary-servitude": {
+"on": "2026-12-04",
+"name": "Keohane, N. O. (1977) The radical humanism of Etienne de La Boetie",
+"url": "https://doi.org/10.2307/2708844",
+"apa": "Keohane, N. O. (1977). The radical humanism of Etienne de La Boetie. Journal of the History of Ideas.",
+"kind": "academic"
+},
+"lipset-social-requisites": {
+"on": "2026-12-04",
+"name": "Lipset, S. M. (1959) Some social requisites of democracy: Economic development and political legitimacy",
+"url": "https://doi.org/10.2307/1951731",
+"apa": "Lipset, S. M. (1959). Some social requisites of democracy: Economic development and political legitimacy. American Political Science Review, 53(1), 69-105.",
+"kind": "academic",
+"primary": true
+},
+"lowi-policy-types": {
+"on": "2026-12-04",
+"name": "Lowi, T. J. (1972) Four systems of policy, politics, and choice",
+"url": "https://doi.org/10.2307/974990",
+"apa": "Lowi, T. J. (1972). Four systems of policy, politics, and choice. Public Administration Review, 32(4), 298-310.",
+"kind": "academic",
+"primary": true
+},
+"lukes-three-faces-of-power": {
+"on": "2026-12-04",
+"name": "Digeser, P. (1992) The fourth face of power",
+"url": "https://doi.org/10.2307/2132105",
+"apa": "Digeser, P. (1992). The fourth face of power. The Journal of Politics.",
+"kind": "academic"
+},
+"markowitz-diversification": {
+"on": "2026-12-04",
+"name": "Markowitz, H. (1952) Portfolio selection",
+"url": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
+"apa": "Markowitz, H. (1952). Portfolio selection. The Journal of Finance, 7(1), 77-91.",
+"kind": "academic",
+"primary": true
+},
+"mccombs-shaw-agenda-setting": {
+"on": "2026-12-04",
+"name": "McCombs, M. E., & Shaw, D. L. (1972) The agenda-setting function of mass media",
+"url": "https://doi.org/10.1086/267990",
+"apa": "McCombs, M. E., & Shaw, D. L. (1972). The agenda-setting function of mass media. Public Opinion Quarterly, 36(2), 176-187.",
+"kind": "academic",
+"primary": true
+},
+"merton-self-fulfilling-prophecy": {
+"on": "2026-12-04",
+"name": "Merton, R. K. (1948) The self-fulfilling prophecy",
+"url": "https://doi.org/10.2307/4609267",
+"apa": "Merton, R. K. (1948). The self-fulfilling prophecy. The Antioch Review, 8(2), 193-210.",
+"kind": "academic",
+"primary": true
+},
+"milgram-obedience": {
+"on": "2026-12-04",
+"name": "Milgram, S. (1963) Behavioral study of obedience",
+"url": "https://doi.org/10.1037/h0040525",
+"apa": "Milgram, S. (1963). Behavioral study of obedience. Journal of Abnormal and Social Psychology, 67(4), 371-378.",
+"kind": "academic",
+"primary": true
+},
+"mudde-populist-zeitgeist": {
+"on": "2026-12-04",
+"name": "Mudde, C. (2004) The populist zeitgeist",
+"url": "https://doi.org/10.1111/j.1477-7053.2004.00135.x",
+"apa": "Mudde, C. (2004). The populist zeitgeist. Government and Opposition, 39(4), 541-563.",
+"kind": "academic",
+"primary": true
+},
+"nguyen-echo-chambers": {
+"on": "2026-12-04",
+"name": "Nguyen, C. T. (2020) Echo chambers and epistemic bubbles",
+"url": "https://doi.org/10.1017/epi.2018.32",
+"apa": "Nguyen, C. T. (2020). Echo chambers and epistemic bubbles. Episteme, 17(2), 141-161.",
+"kind": "academic",
+"primary": true
+},
+"noelle-neumann-spiral-of-silence": {
+"on": "2026-12-04",
+"name": "Noelle-Neumann, E. (1974) The spiral of silence: A theory of public opinion",
+"url": "https://doi.org/10.1111/j.1460-2466.1974.tb00367.x",
+"apa": "Noelle-Neumann, E. (1974). The spiral of silence: A theory of public opinion. Journal of Communication, 24(2), 43-51.",
+"kind": "academic",
+"primary": true
+},
+"nye-soft-power": {
+"on": "2026-12-04",
+"name": "Nye, J. S. (1990) Soft power",
+"url": "https://doi.org/10.2307/1148580",
+"apa": "Nye, J. S. (1990). Soft power. Foreign Policy, (80), 153-171.",
+"kind": "academic",
+"primary": true
+},
+"pierson-path-dependence": {
+"on": "2026-12-04",
+"name": "Pierson, P. (2000) Increasing returns, path dependence, and the study of politics",
+"url": "https://doi.org/10.2307/2586011",
+"apa": "Pierson, P. (2000). Increasing returns, path dependence, and the study of politics. American Political Science Review, 94(2), 251-267.",
+"kind": "academic",
+"primary": true
+},
+"pressman-wildavsky-implementation": {
+"on": "2026-12-04",
+"name": "Matland, R. E. (1995) Synthesizing the implementation literature: The ambiguity-conflict model of policy im...",
+"url": "https://doi.org/10.1093/oxfordjournals.jpart.a037242",
+"apa": "Matland, R. E. (1995). Synthesizing the implementation literature: The ambiguity-conflict model of policy implementation. Journal of Public Administration Research and Theory.",
+"kind": "academic"
+},
+"radbruch-formula": {
+"on": "2026-12-04",
+"name": "Radbruch, G. (2006) Statutory lawlessness and supra-statutory law (B",
+"url": "https://doi.org/10.1093/ojls/gqi041",
+"apa": "Radbruch, G. (2006). Statutory lawlessness and supra-statutory law (B. L. Paulson & S. L. Paulson, Trans.). Oxford Journal of Legal Studies, 26(1), 1-11. (Original work published 1946)",
+"kind": "academic",
+"primary": true
+},
+"rittel-webber-wicked-problems": {
+"on": "2026-12-04",
+"name": "Rittel, H. W. J., & Webber, M. M. (1973) Dilemmas in a general theory of planning",
+"url": "https://doi.org/10.1007/bf01405730",
+"apa": "Rittel, H. W. J., & Webber, M. M. (1973). Dilemmas in a general theory of planning. Policy Sciences, 4(2), 155-169.",
+"kind": "academic",
+"primary": true
+},
+"sartori-concept-stretching": {
+"on": "2026-12-04",
+"name": "Sartori, G. (1970) Concept misformation in comparative politics",
+"url": "https://doi.org/10.2307/1958356",
+"apa": "Sartori, G. (1970). Concept misformation in comparative politics. American Political Science Review, 64(4), 1033-1053.",
+"kind": "academic",
+"primary": true
+},
+"saussure-arbitrary-sign": {
+"on": "2026-12-04",
+"name": "Culler, J. (1977) Ferdinand de Saussure",
+"url": "https://openalex.org/W2040714828",
+"apa": "Culler, J. (1977). Ferdinand de Saussure. Fontana.",
+"kind": "academic"
+},
+"scott-seeing-like-a-state": {
+"on": "2026-12-04",
+"name": "Li, T. M. (2005) Beyond \"the state\" and failed schemes",
+"url": "https://doi.org/10.1525/aa.2005.107.3.383",
+"apa": "Li, T. M. (2005). Beyond \"the state\" and failed schemes. American Anthropologist.",
+"kind": "academic"
+},
+"seneca-shortness-of-life": {
+"on": "2026-12-04",
+"name": "Williams, G. D. (Ed.). (2003) Seneca: De otio; De brevitate vitae",
+"url": "https://openalex.org/W651023936",
+"apa": "Williams, G. D. (Ed.). (2003). Seneca: De otio; De brevitate vitae. Cambridge University Press.",
+"kind": "academic"
+},
+"stag-hunt": {
+"on": "2026-12-04",
+"name": "Skyrms, B. (2001) The stag hunt",
+"url": "https://doi.org/10.2307/3218711",
+"apa": "Skyrms, B. (2001). The stag hunt. Proceedings and Addresses of the American Philosophical Association.",
+"kind": "academic"
+},
+"taleb-black-swan": {
+"on": "2026-12-04",
+"name": "Taleb, N. N. (2007) Black swans and the domains of statistics",
+"url": "https://doi.org/10.1198/000313007x219996",
+"apa": "Taleb, N. N. (2007). Black swans and the domains of statistics. The American Statistician.",
+"kind": "academic"
+},
+"tetlock-foxes-and-hedgehogs": {
+"on": "2026-12-04",
+"name": "Tetlock, P. E. (1999) Theory-driven reasoning about plausible pasts and probable futures in world politics:...",
+"url": "https://doi.org/10.2307/2991798",
+"apa": "Tetlock, P. E. (1999). Theory-driven reasoning about plausible pasts and probable futures in world politics: Are we prisoners of our preconceptions? American Journal of Political Science.",
+"kind": "academic"
+},
+"veblen-conspicuous-consumption": {
+"on": "2026-12-04",
+"name": "Bagwell, L. S., & Bernheim, B. D. (1996) Veblen effects in a theory of conspicuous consumption",
+"url": "https://openalex.org/W1514683506",
+"apa": "Bagwell, L. S., & Bernheim, B. D. (1996). Veblen effects in a theory of conspicuous consumption. American Economic Review.",
+"kind": "academic"
+},
+"wang-never-forget-humiliation": {
+"on": "2026-12-04",
+"name": "Wang, Z. (2008) National humiliation, history education, and the politics of historical memory: Patriotic e...",
+"url": "https://doi.org/10.1111/j.1468-2478.2008.00526.x",
+"apa": "Wang, Z. (2008). National humiliation, history education, and the politics of historical memory: Patriotic education campaign in China. International Studies Quarterly.",
+"kind": "academic"
+},
+"wedeen-acting-as-if": {
+"on": "2026-12-04",
+"name": "Wedeen, L. (1998) Acting \"as if\": Symbolic politics and social control in Syria",
+"url": "https://doi.org/10.1017/s0010417598001388",
+"apa": "Wedeen, L. (1998). Acting \"as if\": Symbolic politics and social control in Syria. Comparative Studies in Society and History.",
+"kind": "academic"
+},
+"zuboff-surveillance-capitalism": {
+"on": "2026-12-04",
+"name": "Zuboff, S. (2015) Big other: Surveillance capitalism and the prospects of an information civilization",
+"url": "https://doi.org/10.1057/jit.2015.5",
+"apa": "Zuboff, S. (2015). Big other: Surveillance capitalism and the prospects of an information civilization. Journal of Information Technology.",
+"kind": "academic"
+},
+"festinger-cognitive-dissonance": {
+"on": "2026-12-04",
+"name": "Festinger, L., & Carlsmith, J. M. (1959) Cognitive consequences of forced compliance",
+"url": "https://doi.org/10.1037/h0041593",
+"apa": "Festinger, L., & Carlsmith, J. M. (1959). Cognitive consequences of forced compliance. Journal of Abnormal and Social Psychology.",
+"kind": "academic"
+},
+"hardin-tragedy-of-the-commons": {
+"on": "2026-12-04",
+"name": "Hardin, G. (1968) The tragedy of the commons",
+"url": "https://doi.org/10.1126/science.162.3859.1243",
+"apa": "Hardin, G. (1968). The tragedy of the commons. Science, 162(3859), 1243-1248.",
+"kind": "academic",
+"primary": true
+},
+"michels-iron-law-of-oligarchy": {
+"on": "2026-12-04",
+"name": "Leach, D. K. (2005) The iron law of what again?",
+"url": "https://doi.org/10.1111/j.0735-2751.2005.00256.x",
+"apa": "Leach, D. K. (2005). The iron law of what again? Conceptualizing oligarchy across organizational forms. Sociological Theory.",
+"kind": "academic"
+},
+"amery-resentments": {
+"on": "2026-12-04",
+"name": "Brudholm, T. (2008) Resentment's virtue: Jean Amery and the refusal to forgive",
+"url": "https://openalex.org/W2798555300",
+"apa": "Brudholm, T. (2008). Resentment's virtue: Jean Amery and the refusal to forgive. Temple University Press.",
+"kind": "academic"
+},
+"bazin-photographic-image": {
+"on": "2026-12-04",
+"name": "Morgan, D. (2006) Rethinking Bazin: Ontology and realist aesthetics",
+"url": "https://doi.org/10.2307/3651512",
+"apa": "Morgan, D. (2006). Rethinking Bazin: Ontology and realist aesthetics. Critical Inquiry.",
+"kind": "academic"
+},
+"katzenstein-small-states": {
+"on": "2026-12-04",
+"name": "Katzenstein, P. J. (2003) Small states and small states revisited",
+"url": "https://doi.org/10.1080/1356346032000078705",
+"apa": "Katzenstein, P. J. (2003). Small states and small states revisited. New Political Economy.",
+"kind": "academic"
+},
+"kuik-hedging": {
+"on": "2026-12-04",
+"name": "Kuik, C.-C. (2008) The essence of hedging: Malaysia and Singapore's response to a rising China",
+"url": "https://doi.org/10.1355/cs30-2a",
+"apa": "Kuik, C.-C. (2008). The essence of hedging: Malaysia and Singapore's response to a rising China. Contemporary Southeast Asia, 30(2), 159-185.",
+"kind": "academic",
+"primary": true
+},
+"kvale-miner-and-traveller": {
+"on": "2026-12-04",
+"name": "Kvale, S. (2007) Doing interviews",
+"url": "https://doi.org/10.4135/9781849208963",
+"apa": "Kvale, S. (2007). Doing interviews. Sage.",
+"kind": "academic"
+},
+"schneider-ingram-target-populations": {
+"on": "2026-12-04",
+"name": "Schneider, A., & Ingram, H. (1993) Social construction of target populations: Implications for politics and...",
+"url": "https://doi.org/10.2307/2939044",
+"apa": "Schneider, A., & Ingram, H. (1993). Social construction of target populations: Implications for politics and policy. American Political Science Review, 87(2), 334-347.",
+"kind": "academic",
+"primary": true
+},
+"agamben-state-of-exception": {
+"on": "2026-12-04",
+"name": "Humphreys, S. (2006) Legalizing lawlessness: On Giorgio Agamben's State of Exception",
+"url": "https://doi.org/10.1093/ejil/chl020",
+"apa": "Humphreys, S. (2006). Legalizing lawlessness: On Giorgio Agamben's State of Exception. European Journal of International Law.",
+"kind": "academic"
+},
+"durkheim-anomie": {
+"on": "2026-12-04",
+"name": "Marks, S. R. (1974) Durkheim's theory of anomie",
+"url": "https://doi.org/10.1086/225803",
+"apa": "Marks, S. R. (1974). Durkheim's theory of anomie. American Journal of Sociology.",
+"kind": "academic"
+},
+"fanon-colonial-violence": {
+"on": "2026-12-04",
+"name": "Frazer, E., & Hutchings, K. (2008) On politics and violence: Arendt contra Fanon",
+"url": "https://doi.org/10.1057/palgrave.cpt.9300328",
+"apa": "Frazer, E., & Hutchings, K. (2008). On politics and violence: Arendt contra Fanon. Contemporary Political Theory.",
+"kind": "academic"
+},
+"foucault-parrhesia": {
+"on": "2026-12-04",
+"name": "Luxon, N. (2008) Ethics and subjectivity: Practices of self-governance in the late lectures of Michel Foucault",
+"url": "https://doi.org/10.1177/0090591708315143",
+"apa": "Luxon, N. (2008). Ethics and subjectivity: Practices of self-governance in the late lectures of Michel Foucault. Political Theory.",
+"kind": "academic"
+},
+"freud-unconscious": {
+"on": "2026-12-04",
+"name": "Lear, J. (2005) Freud",
+"url": "https://doi.org/10.4324/9780203508053",
+"apa": "Lear, J. (2005). Freud. Routledge.",
+"kind": "academic"
+},
+"fricker-epistemic-injustice": {
+"on": "2026-12-04",
+"name": "Fricker, M. (2007) Epistemic injustice: Power and the ethics of knowing",
+"url": "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001",
+"apa": "Fricker, M. (2007). Epistemic injustice: Power and the ethics of knowing. Oxford University Press.",
+"kind": "academic",
+"primary": true
+},
+"gita-action-without-attachment": {
+"on": "2026-12-04",
+"name": "Framarin, C. G. (2009) Desire and motivation in Indian philosophy",
+"url": "https://doi.org/10.4324/9780203883679",
+"apa": "Framarin, C. G. (2009). Desire and motivation in Indian philosophy. Routledge.",
+"kind": "academic"
+},
+"tutu-ubuntu": {
+"on": "2026-12-04",
+"name": "Wilson, R. A. (2001) The politics of truth and reconciliation in South Africa: Legitimizing the post-aparth...",
+"url": "https://doi.org/10.1017/cbo9780511522291",
+"apa": "Wilson, R. A. (2001). The politics of truth and reconciliation in South Africa: Legitimizing the post-apartheid state. Cambridge University Press.",
+"kind": "academic"
+},
+"akerlof-market-for-lemons": {
+"on": "2026-12-04",
+"name": "Akerlof, G. A. (1970) The market for \"lemons\": Quality uncertainty and the market mechanism",
+"url": "https://doi.org/10.2307/1879431",
+"apa": "Akerlof, G. A. (1970). The market for \"lemons\": Quality uncertainty and the market mechanism. The Quarterly Journal of Economics, 84(3), 488-500.",
+"kind": "academic",
+"primary": true
+},
+"frankfurt-on-bullshit": {
+"on": "2026-12-04",
+"name": "Frankfurt, H. G. (2005) On bullshit",
+"url": "https://doi.org/10.1515/9781400826537",
+"apa": "Frankfurt, H. G. (2005). On bullshit. Princeton University Press. (Original work published 1986)",
+"kind": "academic",
+"primary": true
+},
+"fukuyama-end-of-history": {
+"on": "2026-12-04",
+"name": "Fukuyama, F. (1995) Reflections on the end of history, five years later",
+"url": "https://doi.org/10.2307/2505433",
+"apa": "Fukuyama, F. (1995). Reflections on the end of history, five years later. History and Theory.",
+"kind": "academic"
+},
+"goffman-presentation-of-self": {
+"on": "2026-12-04",
+"name": "Tseelon, E. (1992) Is the presented self sincere?",
+"url": "https://doi.org/10.1177/026327692009002006",
+"apa": "Tseelon, E. (1992). Is the presented self sincere? Goffman, impression management and the postmodern self. Theory, Culture & Society.",
+"kind": "academic"
+},
+"jaspers-question-of-guilt": {
+"on": "2026-12-04",
+"name": "Rabinbach, A. (1997) In the shadow of catastrophe: German intellectuals between apocalypse and enlightenment",
+"url": "https://doi.org/10.1525/9780520926257",
+"apa": "Rabinbach, A. (1997). In the shadow of catastrophe: German intellectuals between apocalypse and enlightenment. University of California Press.",
+"kind": "academic"
+},
+"mouffe-agonistic-pluralism": {
+"on": "2026-12-04",
+"name": "Erman, E. (2009) What is wrong with agonistic pluralism?",
+"url": "https://doi.org/10.1177/0191453709343385",
+"apa": "Erman, E. (2009). What is wrong with agonistic pluralism? Reflections on conflict in democratic theory. Philosophy & Social Criticism.",
+"kind": "academic"
+},
+"obrien-li-rightful-resistance": {
+"on": "2026-12-04",
+"name": "O'Brien, K. J. (1996) Rightful resistance",
+"url": "https://doi.org/10.1353/wp.1996.0022",
+"apa": "O'Brien, K. J. (1996). Rightful resistance. World Politics.",
+"kind": "academic"
+},
+"west-zimmerman-doing-gender": {
+"on": "2026-12-04",
+"name": "West, C., & Zimmerman, D. H. (1987) Doing gender",
+"url": "https://doi.org/10.1177/0891243287001002002",
+"apa": "West, C., & Zimmerman, D. H. (1987). Doing gender. Gender & Society, 1(2), 125-151.",
+"kind": "academic",
+"primary": true
+},
+"winch-idea-of-social-science": {
+"on": "2026-12-04",
+"name": "Hutchinson, P., Read, R., & Sharrock, W. (2008) There is no such thing as a social science: In defence of P...",
+"url": "https://doi.org/10.4324/9781315551135",
+"apa": "Hutchinson, P., Read, R., & Sharrock, W. (2008). There is no such thing as a social science: In defence of Peter Winch. Ashgate.",
+"kind": "academic"
+},
+"christie-conflicts-as-property": {
+"on": "2026-12-04",
+"name": "Christie, N. (1977) Conflicts as property",
+"url": "https://doi.org/10.1093/oxfordjournals.bjc.a046783",
+"apa": "Christie, N. (1977). Conflicts as property. The British Journal of Criminology, 17(1), 1-15.",
+"kind": "academic",
+"primary": true
+},
+"lemkin-genocide": {
+"on": "2026-12-04",
+"name": "Moses, A. D. (2010) Raphael Lemkin, culture, and the concept of genocide",
+"url": "https://doi.org/10.1093/oxfordhb/9780199232116.013.0002",
+"apa": "Moses, A. D. (2010). Raphael Lemkin, culture, and the concept of genocide. In The Oxford handbook of genocide studies. Oxford University Press.",
+"kind": "academic"
+},
+"berger-ways-of-seeing": {
+"on": "2026-12-04",
+"name": "Conlin, J. (2020) Lost in transmission?",
+"url": "https://doi.org/10.1093/hwj/dbaa020",
+"apa": "Conlin, J. (2020). Lost in transmission? John Berger and the origins of Ways of Seeing (1972). History Workshop Journal.",
+"kind": "academic"
+},
+"frankl-will-to-meaning": {
+"on": "2026-12-04",
+"name": "Frankl, V. E. (1966) Self-transcendence as a human phenomenon",
+"url": "https://doi.org/10.1177/002216786600600201",
+"apa": "Frankl, V. E. (1966). Self-transcendence as a human phenomenon. Journal of Humanistic Psychology.",
+"kind": "academic"
+},
+"aristotle-rhetoric": {
+"on": "2026-12-04",
+"name": "Garver, E. (1994) Aristotle's Rhetoric: An art of character",
+"url": "https://openalex.org/W1978549988",
+"apa": "Garver, E. (1994). Aristotle's Rhetoric: An art of character. University of Chicago Press.",
+"kind": "academic"
+},
+"axelrod-evolution-of-cooperation": {
+"on": "2026-12-04",
+"name": "Axelrod, R., & Hamilton, W. D. (1981) The evolution of cooperation",
+"url": "https://doi.org/10.1126/science.7466396",
+"apa": "Axelrod, R., & Hamilton, W. D. (1981). The evolution of cooperation. Science.",
+"kind": "academic"
+},
+"baumgartner-jones-punctuated-equilibrium": {
+"on": "2026-12-04",
+"name": "Jones, B. D., & Baumgartner, F. R. (2012) From there to here: Punctuated equilibrium to the general punctua...",
+"url": "https://doi.org/10.1111/j.1541-0072.2011.00431.x",
+"apa": "Jones, B. D., & Baumgartner, F. R. (2012). From there to here: Punctuated equilibrium to the general punctuation thesis to a theory of government information processing. Policy Studies Journal.",
+"kind": "academic"
+},
+"benjamin-aura-reproduction": {
+"on": "2026-12-04",
+"name": "Hansen, M. B. (2008) Benjamin's aura",
+"url": "https://doi.org/10.1086/529060",
+"apa": "Hansen, M. B. (2008). Benjamin's aura. Critical Inquiry.",
+"kind": "academic"
+},
+"bernays-engineering-consent": {
+"on": "2026-12-04",
+"name": "Bernays, E. L. (1947) The engineering of consent",
+"url": "https://doi.org/10.1177/000271624725000116",
+"apa": "Bernays, E. L. (1947). The engineering of consent. The Annals of the American Academy of Political and Social Science.",
+"kind": "academic"
+},
+"clausewitz-war-as-politics": {
+"on": "2026-12-04",
+"name": "Paret, P. (1985) Clausewitz and the state: The man, his theories, and his times",
+"url": "https://doi.org/10.1515/9780691186566",
+"apa": "Paret, P. (1985). Clausewitz and the state: The man, his theories, and his times. Princeton University Press.",
+"kind": "academic"
+},
+"coase-transaction-costs": {
+"on": "2026-12-04",
+"name": "Coase, R. H. (1937) The nature of the firm",
+"url": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x",
+"apa": "Coase, R. H. (1937). The nature of the firm. Economica.",
+"kind": "academic",
+"primary": true
+},
+"connell-hegemonic-masculinity": {
+"on": "2026-12-04",
+"name": "Connell, R. W., & Messerschmidt, J. W. (2005) Hegemonic masculinity: Rethinking the concept",
+"url": "https://doi.org/10.1177/0891243205278639",
+"apa": "Connell, R. W., & Messerschmidt, J. W. (2005). Hegemonic masculinity: Rethinking the concept. Gender & Society.",
+"kind": "academic"
+},
+"crenshaw-intersectionality": {
+"on": "2026-12-04",
+"name": "Crenshaw, K. (1991) Mapping the margins: Intersectionality, identity politics, and violence against women o...",
+"url": "https://doi.org/10.2307/1229039",
+"apa": "Crenshaw, K. (1991). Mapping the margins: Intersectionality, identity politics, and violence against women of color. Stanford Law Review.",
+"kind": "academic"
+},
+"deleuze-societies-of-control": {
+"on": "2026-12-04",
+"name": "Galloway, A. R. (2004) Protocol: How control exists after decentralization",
+"url": "https://doi.org/10.7551/mitpress/5658.001.0001",
+"apa": "Galloway, A. R. (2004). Protocol: How control exists after decentralization. MIT Press.",
+"kind": "academic"
+},
+"flyvbjerg-case-study": {
+"on": "2026-12-04",
+"name": "Flyvbjerg, B. (2006) Five misunderstandings about case-study research",
+"url": "https://doi.org/10.1177/1077800405284363",
+"apa": "Flyvbjerg, B. (2006). Five misunderstandings about case-study research. Qualitative Inquiry, 12(2), 219-245.",
+"kind": "academic",
+"primary": true
+},
+"taylor-interpretation": {
+"on": "2026-12-04",
+"name": "Taylor, C. (1985) Philosophy and the human sciences: Philosophical papers 2",
+"url": "https://doi.org/10.1017/cbo9781139173490",
+"apa": "Taylor, C. (1985). Philosophy and the human sciences: Philosophical papers 2. Cambridge University Press.",
+"kind": "academic"
+},
+"doyle-democratic-peace": {
+"on": "2026-12-04",
+"name": "Doyle, M. W. (1986) Liberalism and world politics",
+"url": "https://doi.org/10.1017/s0003055400185041",
+"apa": "Doyle, M. W. (1986). Liberalism and world politics. American Political Science Review.",
+"kind": "academic"
+},
+"foot-trolley-double-effect": {
+"on": "2026-12-04",
+"name": "Thomson, J. J. (1985) The trolley problem",
+"url": "https://doi.org/10.2307/796133",
+"apa": "Thomson, J. J. (1985). The trolley problem. The Yale Law Journal.",
+"kind": "academic"
+},
+"gettier-problem": {
+"on": "2026-12-04",
+"name": "Gettier, E. L. (1963) Is justified true belief knowledge?",
+"url": "https://doi.org/10.1093/analys/23.6.121",
+"apa": "Gettier, E. L. (1963). Is justified true belief knowledge? Analysis.",
+"kind": "academic",
+"primary": true
+},
+"habermas-public-sphere": {
+"on": "2026-12-04",
+"name": "Fraser, N. (1990) Rethinking the public sphere: A contribution to the critique of actually existing democracy",
+"url": "https://doi.org/10.2307/466240",
+"apa": "Fraser, N. (1990). Rethinking the public sphere: A contribution to the critique of actually existing democracy. Social Text.",
+"kind": "academic"
+},
+"kahneman-tversky-prospect-theory": {
+"on": "2026-12-04",
+"name": "Kahneman, D., & Tversky, A. (1979) Prospect theory: An analysis of decision under risk",
+"url": "https://doi.org/10.2307/1914185",
+"apa": "Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica.",
+"kind": "academic",
+"primary": true
+},
+"keynes-effective-demand": {
+"on": "2026-12-04",
+"name": "Hicks, J. R. (1937) Mr",
+"url": "https://doi.org/10.2307/1907242",
+"apa": "Hicks, J. R. (1937). Mr. Keynes and the \"classics\": A suggested interpretation. Econometrica.",
+"kind": "academic"
+},
+"kuhn-paradigm-shifts": {
+"on": "2026-12-04",
+"name": "Bird, A. (2000) Thomas Kuhn",
+"url": "https://doi.org/10.1017/upo9781844653065",
+"apa": "Bird, A. (2000). Thomas Kuhn. Acumen.",
+"kind": "academic"
+},
+"lakatos-research-programmes": {
+"on": "2026-12-04",
+"name": "Lakatos, I. (1970) Falsification and the methodology of scientific research programmes",
+"url": "https://doi.org/10.1017/cbo9781139171434.009",
+"apa": "Lakatos, I. (1970). Falsification and the methodology of scientific research programmes. In I. Lakatos & A. Musgrave (Eds.), Criticism and the growth of knowledge. Cambridge University Press.",
+"kind": "academic",
+"primary": true
+},
+"locke-property-consent": {
+"on": "2026-12-04",
+"name": "Tully, J. (1980) A discourse on property: John Locke and his adversaries",
+"url": "https://doi.org/10.1017/cbo9780511558641",
+"apa": "Tully, J. (1980). A discourse on property: John Locke and his adversaries. Cambridge University Press.",
+"kind": "academic"
+},
+"nagel-moral-luck": {
+"on": "2026-12-04",
+"name": "Nagel, T. (1979) Moral luck",
+"url": "https://doi.org/10.1017/cbo9781107341050.005",
+"apa": "Nagel, T. (1979). Moral luck. In Mortal questions. Cambridge University Press.",
+"kind": "academic"
+},
+"nathan-authoritarian-resilience": {
+"on": "2026-12-04",
+"name": "Nathan, A. J. (2003) Authoritarian resilience",
+"url": "https://doi.org/10.1353/jod.2003.0019",
+"apa": "Nathan, A. J. (2003). Authoritarian resilience. Journal of Democracy.",
+"kind": "academic",
+"primary": true
+},
+"nozick-entitlement-theory": {
+"on": "2026-12-04",
+"name": "Cohen, G. A. (1995) Self-ownership, freedom, and equality",
+"url": "https://doi.org/10.1017/cbo9780511521270",
+"apa": "Cohen, G. A. (1995). Self-ownership, freedom, and equality. Cambridge University Press.",
+"kind": "academic"
+},
+"olson-collective-action": {
+"on": "2026-12-04",
+"name": "Oliver, P. E. (1993) Formal models of collective action",
+"url": "https://doi.org/10.1146/annurev.so.19.080193.001415",
+"apa": "Oliver, P. E. (1993). Formal models of collective action. Annual Review of Sociology.",
+"kind": "academic"
+},
+"popper-falsification": {
+"on": "2026-12-04",
+"name": "Popper, K. (2002) The logic of scientific discovery",
+"url": "https://doi.org/10.4324/9780203994627",
+"apa": "Popper, K. (2002). The logic of scientific discovery. Routledge. (Original work published 1959)",
+"kind": "academic"
+},
+"prisoners-dilemma": {
+"on": "2026-12-04",
+"name": "Rapoport, A., & Chammah, A. M. (1965) Prisoner's dilemma: A study in conflict and cooperation",
+"url": "https://doi.org/10.3998/mpub.20269",
+"apa": "Rapoport, A., & Chammah, A. M. (1965). Prisoner's dilemma: A study in conflict and cooperation. University of Michigan Press.",
+"kind": "academic"
+},
+"quine-web-of-belief": {
+"on": "2026-12-04",
+"name": "Quine, W. V. O. (1951) Two dogmas of empiricism",
+"url": "https://doi.org/10.2307/2181906",
+"apa": "Quine, W. V. O. (1951). Two dogmas of empiricism. The Philosophical Review.",
+"kind": "academic",
+"primary": true
+},
+"ricardo-comparative-advantage": {
+"on": "2026-12-04",
+"name": "Ruffin, R. J. (2002) David Ricardo's discovery of comparative advantage",
+"url": "https://doi.org/10.1215/00182702-34-4-727",
+"apa": "Ruffin, R. J. (2002). David Ricardo's discovery of comparative advantage. History of Political Economy.",
+"kind": "academic"
+},
+"schmitt-friend-enemy": {
+"on": "2026-12-04",
+"name": "Sartori, G. (1989) The essence of the political in Carl Schmitt",
+"url": "https://doi.org/10.1177/0951692889001001005",
+"apa": "Sartori, G. (1989). The essence of the political in Carl Schmitt. Journal of Theoretical Politics.",
+"kind": "academic"
+},
+"schumpeter-competitive-elitism": {
+"on": "2026-12-04",
+"name": "Mackie, G. (2009) Schumpeter's leadership democracy",
+"url": "https://doi.org/10.1177/0090591708326642",
+"apa": "Mackie, G. (2009). Schumpeter's leadership democracy. Political Theory.",
+"kind": "academic"
+},
+"sen-capabilities": {
+"on": "2026-12-04",
+"name": "Robeyns, I. (2005) The capability approach: A theoretical survey",
+"url": "https://doi.org/10.1080/146498805200034266",
+"apa": "Robeyns, I. (2005). The capability approach: A theoretical survey. Journal of Human Development.",
+"kind": "academic"
+},
+"sun-tzu-winning-without-fighting": {
+"on": "2026-12-04",
+"name": "Yuen, D. M. C. (2008) Deciphering Sun Tzu",
+"url": "https://doi.org/10.1080/01495930801944727",
+"apa": "Yuen, D. M. C. (2008). Deciphering Sun Tzu. Comparative Strategy.",
+"kind": "academic"
+},
+"waltz-structural-realism": {
+"on": "2026-12-04",
+"name": "Waltz, K. N. (1988) The origins of war in neorealist theory",
+"url": "https://doi.org/10.2307/204817",
+"apa": "Waltz, K. N. (1988). The origins of war in neorealist theory. The Journal of Interdisciplinary History.",
+"kind": "academic"
+},
+"finnemore-sikkink-norm-cascade": {
+"on": "2026-12-04",
+"name": "Finnemore, M., & Sikkink, K. (1998) International norm dynamics and political change",
+"url": "https://doi.org/10.1162/002081898550789",
+"apa": "Finnemore, M., & Sikkink, K. (1998). International norm dynamics and political change. International Organization.",
+"kind": "academic",
+"primary": true
+},
+"glaser-strauss-grounded-theory": {
+"on": "2026-12-04",
+"name": "Glaser, B. G. (1965) The constant comparative method of qualitative analysis",
+"url": "https://doi.org/10.2307/798843",
+"apa": "Glaser, B. G. (1965). The constant comparative method of qualitative analysis. Social Problems.",
+"kind": "academic"
+},
+"herman-chomsky-propaganda-model": {
+"on": "2026-12-04",
+"name": "Klaehn, J. (2002) A critical review and assessment of Herman and Chomsky's \"propaganda model\"",
+"url": "https://doi.org/10.1177/0267323102017002691",
+"apa": "Klaehn, J. (2002). A critical review and assessment of Herman and Chomsky's \"propaganda model\". European Journal of Communication.",
+"kind": "academic"
+},
+"kelly-criterion": {
+"on": "2026-12-04",
+"name": "Kelly, J. L. (1956) A new interpretation of information rate",
+"url": "https://doi.org/10.1002/j.1538-7305.1956.tb03809.x",
+"apa": "Kelly, J. L. (1956). A new interpretation of information rate. Bell System Technical Journal.",
+"kind": "academic",
+"primary": true
+},
+"keohane-after-hegemony": {
+"on": "2026-12-04",
+"name": "Keohane, R. O. (1982) The demand for international regimes",
+"url": "https://doi.org/10.1017/s002081830001897x",
+"apa": "Keohane, R. O. (1982). The demand for international regimes. International Organization.",
+"kind": "academic"
+},
+"kkv-designing-social-inquiry": {
+"on": "2026-12-04",
+"name": "King, G., Keohane, R. O., & Verba, S. (1995) The importance of research design in political science",
+"url": "https://doi.org/10.2307/2082445",
+"apa": "King, G., Keohane, R. O., & Verba, S. (1995). The importance of research design in political science. American Political Science Review.",
+"kind": "academic"
+},
+"lieberthal-fragmented-authoritarianism": {
+"on": "2026-12-04",
+"name": "Mertha, A. (2009) \"Fragmented authoritarianism 2.0\": Political pluralization in the Chinese policy process",
+"url": "https://doi.org/10.1017/s0305741009990592",
+"apa": "Mertha, A. (2009). \"Fragmented authoritarianism 2.0\": Political pluralization in the Chinese policy process. The China Quarterly.",
+"kind": "academic"
+},
+"linz-perils-of-presidentialism": {
+"on": "2026-12-04",
+"name": "Linz, J. J. (1990) The perils of presidentialism",
+"url": "https://doi.org/10.1353/jod.2005.0026",
+"apa": "Linz, J. J. (1990). The perils of presidentialism. Journal of Democracy.",
+"kind": "academic",
+"primary": true
+},
+"lipsky-street-level-bureaucracy": {
+"on": "2026-12-04",
+"name": "Maynard-Moody, S., & Musheno, M. (2000) State agent or citizen agent: Two narratives of discretion",
+"url": "https://doi.org/10.1093/oxfordjournals.jpart.a024272",
+"apa": "Maynard-Moody, S., & Musheno, M. (2000). State agent or citizen agent: Two narratives of discretion. Journal of Public Administration Research and Theory.",
+"kind": "academic"
+},
+"okin-multiculturalism-women": {
+"on": "2026-12-04",
+"name": "Okin, S. M. (1998) Feminism and multiculturalism: Some tensions",
+"url": "https://doi.org/10.1086/233846",
+"apa": "Okin, S. M. (1998). Feminism and multiculturalism: Some tensions. Ethics.",
+"kind": "academic"
+},
+"polanyi-double-movement": {
+"on": "2026-12-04",
+"name": "Block, F. (2003) Karl Polanyi and the writing of The Great Transformation",
+"url": "https://doi.org/10.1023/a:1024420102334",
+"apa": "Block, F. (2003). Karl Polanyi and the writing of The Great Transformation. Theory and Society.",
+"kind": "academic"
+},
+"putnam-social-capital": {
+"on": "2026-12-04",
+"name": "Putnam, R. D. (1995) Bowling alone: America's declining social capital",
+"url": "https://doi.org/10.1353/jod.1995.0002",
+"apa": "Putnam, R. D. (1995). Bowling alone: America's declining social capital. Journal of Democracy.",
+"kind": "academic"
+},
+"sabatier-implementation": {
+"on": "2026-12-04",
+"name": "Sabatier, P. A. (1986) Top-down and bottom-up approaches to implementation research: A critical analysis an...",
+"url": "https://doi.org/10.1017/s0143814x00003846",
+"apa": "Sabatier, P. A. (1986). Top-down and bottom-up approaches to implementation research: A critical analysis and suggested synthesis. Journal of Public Policy.",
+"kind": "academic"
+},
+"sandel-unencumbered-self": {
+"on": "2026-12-04",
+"name": "Sandel, M. J. (1984) The procedural republic and the unencumbered self",
+"url": "https://doi.org/10.1177/0090591784012001005",
+"apa": "Sandel, M. J. (1984). The procedural republic and the unencumbered self. Political Theory.",
+"kind": "academic",
+"primary": true
+},
+"simon-bounded-rationality": {
+"on": "2026-12-04",
+"name": "Simon, H. A. (1955) A behavioral model of rational choice",
+"url": "https://doi.org/10.2307/1884852",
+"apa": "Simon, H. A. (1955). A behavioral model of rational choice. The Quarterly Journal of Economics.",
+"kind": "academic",
+"primary": true
+},
+"ostrom-governing-commons": {
+"on": "2026-12-04",
+"name": "Ostrom, E. (2010) Beyond markets and states: Polycentric governance of complex economic systems",
+"url": "https://doi.org/10.1257/aer.100.3.641",
+"apa": "Ostrom, E. (2010). Beyond markets and states: Polycentric governance of complex economic systems. American Economic Review.",
+"kind": "academic"
+},
+"ibn-sina-floating-man": {
+"on": "2026-12-04",
+"name": "Marmura, M. E. (1986) Avicenna's \"flying man\" in context",
+"url": "https://doi.org/10.5840/monist198669328",
+"apa": "Marmura, M. E. (1986). Avicenna's \"flying man\" in context. The Monist.",
+"kind": "academic"
+},
+"adorno-horkheimer-culture-industry": {
+"on": "2026-12-04",
+"name": "Adorno, T. W. (1975) Culture industry reconsidered (A",
+"url": "https://doi.org/10.2307/487650",
+"apa": "Adorno, T. W. (1975). Culture industry reconsidered (A. G. Rabinbach, Trans.). New German Critique.",
+"kind": "academic"
+},
+"al-farabi-virtuous-city": {
+"on": "2026-12-04",
+"name": "Mahdi, M. S. (2001) Alfarabi and the foundation of Islamic political philosophy",
+"url": "https://doi.org/10.7208/chicago/9780226774664.001.0001",
+"apa": "Mahdi, M. S. (2001). Alfarabi and the foundation of Islamic political philosophy. University of Chicago Press.",
+"kind": "academic"
+},
+"al-ghazali-occasionalism": {
+"on": "2026-12-04",
+"name": "Griffel, F. (2009) Al-Ghazali's philosophical theology",
+"url": "https://doi.org/10.1093/acprof:oso/9780195331622.001.0001",
+"apa": "Griffel, F. (2009). Al-Ghazali's philosophical theology. Oxford University Press.",
+"kind": "academic"
+},
+"althusser-interpellation": {
+"on": "2026-12-04",
+"name": "Montag, W. (2013) Althusser and his contemporaries: Philosophy's perpetual war",
+"url": "https://doi.org/10.2307/j.ctv120qt5x",
+"apa": "Montag, W. (2013). Althusser and his contemporaries: Philosophy's perpetual war. Duke University Press.",
+"kind": "academic"
+},
+"anscombe-modern-moral-philosophy": {
+"on": "2026-12-04",
+"name": "Anscombe, G. E. M. (1958) Modern moral philosophy",
+"url": "https://doi.org/10.1017/s0031819100037943",
+"apa": "Anscombe, G. E. M. (1958). Modern moral philosophy. Philosophy, 33(124), 1-19.",
+"kind": "academic",
+"primary": true
+},
+"anselm-ontological-argument": {
+"on": "2026-12-04",
+"name": "Malcolm, N. (1960) Anselm's ontological arguments",
+"url": "https://doi.org/10.2307/2182266",
+"apa": "Malcolm, N. (1960). Anselm's ontological arguments. The Philosophical Review.",
+"kind": "academic"
+},
+"aquinas-five-ways": {
+"on": "2026-12-04",
+"name": "Kenny, A. (1969) The five ways: St Thomas Aquinas' proofs of God's existence",
+"url": "https://openalex.org/W1967007966",
+"apa": "Kenny, A. (1969). The five ways: St Thomas Aquinas' proofs of God's existence. Routledge & Kegan Paul.",
+"kind": "academic"
+},
+"arendt-truth-and-politics": {
+"on": "2026-12-04",
+"name": "Nelson, J. S. (1978) Politics and truth: Arendt's problematic",
+"url": "https://doi.org/10.2307/2110617",
+"apa": "Nelson, J. S. (1978). Politics and truth: Arendt's problematic. American Journal of Political Science.",
+"kind": "academic"
+},
+"aristotle-catharsis": {
+"on": "2026-12-04",
+"name": "Lear, J. (1988) Katharsis",
+"url": "https://doi.org/10.1163/156852888x00216",
+"apa": "Lear, J. (1988). Katharsis. Phronesis.",
+"kind": "academic"
+},
+"aristotle-four-causes": {
+"on": "2026-12-04",
+"name": "Hocutt, M. (1974) Aristotle's four becauses",
+"url": "https://doi.org/10.1017/s0031819100063324",
+"apa": "Hocutt, M. (1974). Aristotle's four becauses. Philosophy.",
+"kind": "academic"
+},
+"aristotle-political-animal": {
+"on": "2026-12-04",
+"name": "Mulgan, R. G. (1974) Aristotle's doctrine that man is a political animal",
+"url": "https://openalex.org/W3130671821",
+"apa": "Mulgan, R. G. (1974). Aristotle's doctrine that man is a political animal. Hermes.",
+"kind": "academic"
+},
+"arrow-impossibility": {
+"on": "2026-12-04",
+"name": "Sen, A. (1999) The possibility of social choice",
+"url": "https://doi.org/10.1257/aer.89.3.349",
+"apa": "Sen, A. (1999). The possibility of social choice. American Economic Review.",
+"kind": "academic"
+},
+"augustine-two-cities": {
+"on": "2026-12-04",
+"name": "Markus, R. A. (1970) Saeculum: History and society in the theology of St Augustine",
+"url": "https://doi.org/10.1017/cbo9780511555275",
+"apa": "Markus, R. A. (1970). Saeculum: History and society in the theology of St Augustine. Cambridge University Press.",
+"kind": "academic"
+},
+"ayer-verification-principle": {
+"on": "2026-12-04",
+"name": "Hempel, C. G. (1950) Problems and changes in the empiricist criterion of meaning",
+"url": "https://openalex.org/W3131613368",
+"apa": "Hempel, C. G. (1950). Problems and changes in the empiricist criterion of meaning. Revue Internationale de Philosophie.",
+"kind": "academic"
+},
+"bacon-idols-of-the-mind": {
+"on": "2026-12-04",
+"name": "Zagorin, P. (1998) Francis Bacon",
+"url": "https://doi.org/10.1515/9780691221625",
+"apa": "Zagorin, P. (1998). Francis Bacon. Princeton University Press.",
+"kind": "academic"
+},
+"bayes-theorem": {
+"on": "2026-12-04",
+"name": "Bayes, T. (1763) An essay towards solving a problem in the doctrine of chances",
+"url": "https://doi.org/10.1098/rstl.1763.0053",
+"apa": "Bayes, T. (1763). An essay towards solving a problem in the doctrine of chances. Philosophical Transactions of the Royal Society of London, 53, 370-418.",
+"kind": "academic",
+"primary": true
+},
+"bentham-felicific-calculus": {
+"on": "2026-12-04",
+"name": "Schofield, P. (2006) Utility and democracy: The political thought of Jeremy Bentham",
+"url": "https://doi.org/10.1093/acprof:oso/9780198208563.001.0001",
+"apa": "Schofield, P. (2006). Utility and democracy: The political thought of Jeremy Bentham. Oxford University Press.",
+"kind": "academic"
+},
+"bernoulli-st-petersburg": {
+"on": "2026-12-04",
+"name": "Bernoulli, D. (1954) Exposition of a new theory on the measurement of risk (L",
+"url": "https://doi.org/10.2307/1909829",
+"apa": "Bernoulli, D. (1954). Exposition of a new theory on the measurement of risk (L. Sommer, Trans.). Econometrica, 22(1), 23-36. (Original work published 1738)",
+"kind": "academic",
+"primary": true
+},
+"bloor-strong-programme": {
+"on": "2026-12-04",
+"name": "Bloor, D. (1973) Wittgenstein and Mannheim on the sociology of mathematics",
+"url": "https://doi.org/10.1016/0039-3681(73)90003-4",
+"apa": "Bloor, D. (1973). Wittgenstein and Mannheim on the sociology of mathematics. Studies in History and Philosophy of Science.",
+"kind": "academic"
+},
+"buddha-four-noble-truths": {
+"on": "2026-12-04",
+"name": "Gethin, R. (1998) The foundations of Buddhism",
+"url": "https://openalex.org/W1570565400",
+"apa": "Gethin, R. (1998). The foundations of Buddhism. Oxford University Press.",
+"kind": "academic"
+},
+"buddha-no-self": {
+"on": "2026-12-04",
+"name": "Collins, S. (1982) Selfless persons: Imagery and thought in Theravada Buddhism",
+"url": "https://doi.org/10.1017/cbo9780511621499",
+"apa": "Collins, S. (1982). Selfless persons: Imagery and thought in Theravada Buddhism. Cambridge University Press.",
+"kind": "academic"
+},
+"burke-reflections": {
+"on": "2026-12-04",
+"name": "Bourke, R. (2015) Empire and revolution: The political life of Edmund Burke",
+"url": "https://doi.org/10.23943/princeton/9780691175652.001.0001",
+"apa": "Bourke, R. (2015). Empire and revolution: The political life of Edmund Burke. Princeton University Press.",
+"kind": "academic"
+},
+"burke-sublime": {
+"on": "2026-12-04",
+"name": "Ryan, V. L. (2001) The physiological sublime: Burke's critique of reason",
+"url": "https://doi.org/10.2307/3654358",
+"apa": "Ryan, V. L. (2001). The physiological sublime: Burke's critique of reason. Journal of the History of Ideas.",
+"kind": "academic"
+},
+"camus-absurd": {
+"on": "2026-12-04",
+"name": "Foley, J. (2008) Albert Camus: From the absurd to revolt",
+"url": "https://doi.org/10.1017/upo9781844654130",
+"apa": "Foley, J. (2008). Albert Camus: From the absurd to revolt. Acumen.",
+"kind": "academic"
+},
+"carr-twenty-years-crisis": {
+"on": "2026-12-04",
+"name": "Wilson, P. (1998) The myth of the \"first great debate\"",
+"url": "https://doi.org/10.1017/s0260210598000011",
+"apa": "Wilson, P. (1998). The myth of the \"first great debate\". Review of International Studies.",
+"kind": "academic"
+},
+"clark-chalmers-extended-mind": {
+"on": "2026-12-04",
+"name": "Clark, A., & Chalmers, D. (1998) The extended mind",
+"url": "https://doi.org/10.1093/analys/58.1.7",
+"apa": "Clark, A., & Chalmers, D. (1998). The extended mind. Analysis, 58(1), 7-19.",
+"kind": "academic",
+"primary": true
+},
+"derrida-differance": {
+"on": "2026-12-04",
+"name": "Culler, J. (1982) On deconstruction: Theory and criticism after structuralism",
+"url": "https://doi.org/10.7591/9780801455926",
+"apa": "Culler, J. (1982). On deconstruction: Theory and criticism after structuralism. Cornell University Press.",
+"kind": "academic"
+},
+"donnellan-referential-attributive": {
+"on": "2026-12-04",
+"name": "Donnellan, K. S. (1966) Reference and definite descriptions",
+"url": "https://doi.org/10.2307/2183143",
+"apa": "Donnellan, K. S. (1966). Reference and definite descriptions. The Philosophical Review, 75(3), 281-304.",
+"kind": "academic",
+"primary": true
+},
+"dworkin-rights-as-trumps": {
+"on": "2026-12-04",
+"name": "Waldron, J. (2000) Pildes on Dworkin's theory of rights",
+"url": "https://doi.org/10.1086/468072",
+"apa": "Waldron, J. (2000). Pildes on Dworkin's theory of rights. The Journal of Legal Studies.",
+"kind": "academic"
+},
+"epicurus-ataraxia": {
+"on": "2026-12-04",
+"name": "Annas, J. (1993) The morality of happiness",
+"url": "https://doi.org/10.1093/0195096525.001.0001",
+"apa": "Annas, J. (1993). The morality of happiness. Oxford University Press.",
+"kind": "academic"
+},
+"foucault-biopower": {
+"on": "2026-12-04",
+"name": "Rabinow, P., & Rose, N. (2006) Biopower today",
+"url": "https://doi.org/10.1017/s1745855206040014",
+"apa": "Rabinow, P., & Rose, N. (2006). Biopower today. BioSocieties.",
+"kind": "academic"
+},
+"foucault-discourse-episteme": {
+"on": "2026-12-04",
+"name": "Gutting, G. (1989) Michel Foucault's archaeology of scientific reason",
+"url": "https://doi.org/10.1017/cbo9781139172141",
+"apa": "Gutting, G. (1989). Michel Foucault's archaeology of scientific reason. Cambridge University Press.",
+"kind": "academic"
+},
+"foucault-genealogy": {
+"on": "2026-12-04",
+"name": "Koopman, C. (2013) Genealogy as critique: Foucault and the problems of modernity",
+"url": "https://doi.org/10.2979/6546.0",
+"apa": "Koopman, C. (2013). Genealogy as critique: Foucault and the problems of modernity. Indiana University Press.",
+"kind": "academic"
+},
+"foucault-power-is-productive": {
+"on": "2026-12-04",
+"name": "Taylor, C. (1984) Foucault on freedom and truth",
+"url": "https://doi.org/10.1177/0090591784012002002",
+"apa": "Taylor, C. (1984). Foucault on freedom and truth. Political Theory.",
+"kind": "academic"
+},
+"fuller-inner-morality-of-law": {
+"on": "2026-12-04",
+"name": "Fuller, L. L. (1958) Positivism and fidelity to law: A reply to Professor Hart",
+"url": "https://doi.org/10.2307/1338226",
+"apa": "Fuller, L. L. (1958). Positivism and fidelity to law: A reply to Professor Hart. Harvard Law Review.",
+"kind": "academic"
+},
+"gigerenzer-fast-and-frugal": {
+"on": "2026-12-04",
+"name": "Gigerenzer, G., & Goldstein, D. G. (1996) Reasoning the fast and frugal way: Models of bounded rationality",
+"url": "https://doi.org/10.1037/0033-295x.103.4.650",
+"apa": "Gigerenzer, G., & Goldstein, D. G. (1996). Reasoning the fast and frugal way: Models of bounded rationality. Psychological Review.",
+"kind": "academic"
+},
+"gilligan-different-voice": {
+"on": "2026-12-04",
+"name": "Gilligan, C. (1977) In a different voice: Women's conceptions of self and of morality",
+"url": "https://doi.org/10.17763/haer.47.4.g6167429416hg5l0",
+"apa": "Gilligan, C. (1977). In a different voice: Women's conceptions of self and of morality. Harvard Educational Review.",
+"kind": "academic"
+},
+"gramsci-hegemony": {
+"on": "2026-12-04",
+"name": "Lears, T. J. J. (1985) The concept of cultural hegemony: Problems and possibilities",
+"url": "https://doi.org/10.1086/ahr/90.3.567",
+"apa": "Lears, T. J. J. (1985). The concept of cultural hegemony: Problems and possibilities. The American Historical Review.",
+"kind": "academic"
+},
+"grice-implicature": {
+"on": "2026-12-04",
+"name": "Grice, H. P. (1975) Logic and conversation",
+"url": "https://doi.org/10.1163/9789004368811_003",
+"apa": "Grice, H. P. (1975). Logic and conversation. In P. Cole & J. L. Morgan (Eds.), Syntax and semantics: Vol. 3. Speech acts (pp. 41-58). Academic Press.",
+"kind": "academic",
+"primary": true
+},
+"hacking-looping-kinds": {
+"on": "2026-12-04",
+"name": "Hacking, I. (2007) Kinds of people: Moving targets",
+"url": "https://doi.org/10.5871/bacad/9780197264249.003.0010",
+"apa": "Hacking, I. (2007). Kinds of people: Moving targets. Proceedings of the British Academy.",
+"kind": "academic"
+},
+"hart-rule-of-recognition": {
+"on": "2026-12-04",
+"name": "Hart, H. L. A. (1958) Positivism and the separation of law and morals",
+"url": "https://doi.org/10.2307/1338225",
+"apa": "Hart, H. L. A. (1958). Positivism and the separation of law and morals. Harvard Law Review.",
+"kind": "academic"
+},
+"heidegger-enframing": {
+"on": "2026-12-04",
+"name": "Thomson, I. (2000) From the question concerning technology to the quest for a democratic technology: Heideg...",
+"url": "https://doi.org/10.1080/002017400407753",
+"apa": "Thomson, I. (2000). From the question concerning technology to the quest for a democratic technology: Heidegger, Marcuse, Feenberg. Inquiry.",
+"kind": "academic"
+},
+"heraclitus-parmenides": {
+"on": "2026-12-04",
+"name": "Kirk, G. S., Raven, J. E., & Schofield, M. (1983) The presocratic philosophers: A critical history with a s...",
+"url": "https://doi.org/10.1017/cbo9780511813375",
+"apa": "Kirk, G. S., Raven, J. E., & Schofield, M. (1983). The presocratic philosophers: A critical history with a selection of texts (2nd ed.). Cambridge University Press.",
+"kind": "academic",
+"primary": true
+},
+"hierocles-concentric-circles": {
+"on": "2026-12-04",
+"name": "Long, A. A., & Sedley, D. N. (1987) The Hellenistic philosophers: Vol",
+"url": "https://doi.org/10.1017/cbo9781139165907",
+"apa": "Long, A. A., & Sedley, D. N. (1987). The Hellenistic philosophers: Vol. 1. Translations of the principal sources with philosophical commentary. Cambridge University Press.",
+"kind": "academic",
+"primary": true
+},
+"hume-bundle-self": {
+"on": "2026-12-04",
+"name": "Penelhum, T. (1955) Hume on personal identity",
+"url": "https://doi.org/10.2307/2182635",
+"apa": "Penelhum, T. (1955). Hume on personal identity. The Philosophical Review.",
+"kind": "academic"
+},
+"hume-is-ought-sentiment": {
+"on": "2026-12-04",
+"name": "MacIntyre, A. C. (1959) Hume on \"is\" and \"ought\"",
+"url": "https://doi.org/10.2307/2182491",
+"apa": "MacIntyre, A. C. (1959). Hume on \"is\" and \"ought\". The Philosophical Review.",
+"kind": "academic"
+},
+"hume-on-miracles": {
+"on": "2026-12-04",
+"name": "Earman, J. (2000) Hume's abject failure: The argument against miracles",
+"url": "https://doi.org/10.1093/0195127382.001.0001",
+"apa": "Earman, J. (2000). Hume's abject failure: The argument against miracles. Oxford University Press.",
+"kind": "academic"
+},
+"hume-standard-of-taste": {
+"on": "2026-12-04",
+"name": "Kivy, P. (1967) Hume's standard of taste: Breaking the circle",
+"url": "https://doi.org/10.1093/bjaesthetics/7.1.57",
+"apa": "Kivy, P. (1967). Hume's standard of taste: Breaking the circle. The British Journal of Aesthetics.",
+"kind": "academic"
+},
+"ibn-rushd-decisive-treatise": {
+"on": "2026-12-04",
+"name": "Adamson, P., & Taylor, R. C. (Eds.). (2005) The Cambridge companion to Arabic philosophy",
+"url": "https://doi.org/10.1017/ccol0521817439",
+"apa": "Adamson, P., & Taylor, R. C. (Eds.). (2005). The Cambridge companion to Arabic philosophy. Cambridge University Press.",
+"kind": "academic"
+},
+"laozi-wu-wei": {
+"on": "2026-12-04",
+"name": "Slingerland, E. (2003) Effortless action: Wu-wei as conceptual metaphor and spiritual ideal in early China",
+"url": "https://doi.org/10.1093/oso/9780195138993.001.0001",
+"apa": "Slingerland, E. (2003). Effortless action: Wu-wei as conceptual metaphor and spiritual ideal in early China. Oxford University Press.",
+"kind": "academic"
+},
+"leibniz-sufficient-reason": {
+"on": "2026-12-04",
+"name": "Adams, R. M. (1994) Leibniz: Determinist, theist, idealist",
+"url": "https://doi.org/10.1093/0195126491.001.0001",
+"apa": "Adams, R. M. (1994). Leibniz: Determinist, theist, idealist. Oxford University Press.",
+"kind": "academic"
+},
+"levinas-face-of-the-other": {
+"on": "2026-12-04",
+"name": "Morgan, M. L. (2007) Discovering Levinas",
+"url": "https://doi.org/10.1017/cbo9780511805240",
+"apa": "Morgan, M. L. (2007). Discovering Levinas. Cambridge University Press.",
+"kind": "academic"
+},
+"lewis-possible-worlds": {
+"on": "2026-12-04",
+"name": "Stalnaker, R. C. (1976) Possible worlds",
+"url": "https://doi.org/10.2307/2214477",
+"apa": "Stalnaker, R. C. (1976). Possible worlds. Nous.",
+"kind": "academic"
+},
+"machiavelli-discourses-liberty": {
+"on": "2026-12-04",
+"name": "McCormick, J. P. (2001) Machiavellian democracy: Controlling elites with ferocious populism",
+"url": "https://doi.org/10.1017/s0003055401002027",
+"apa": "McCormick, J. P. (2001). Machiavellian democracy: Controlling elites with ferocious populism. American Political Science Review.",
+"kind": "academic"
+},
+"mackie-problem-of-evil": {
+"on": "2026-12-04",
+"name": "Mackie, J. L. (1955) Evil and omnipotence",
+"url": "https://doi.org/10.1093/mind/lxiv.254.200",
+"apa": "Mackie, J. L. (1955). Evil and omnipotence. Mind, 64(254), 200-212.",
+"kind": "academic",
+"primary": true
+},
+"maimonides-negative-theology": {
+"on": "2026-12-04",
+"name": "Davidson, H. A. (2005) Moses Maimonides: The man and his works",
+"url": "https://doi.org/10.1093/acprof:oso/9780195173215.001.0001",
+"apa": "Davidson, H. A. (2005). Moses Maimonides: The man and his works. Oxford University Press.",
+"kind": "academic"
+},
+"marx-historical-materialism": {
+"on": "2026-12-04",
+"name": "Cohen, G. A. (1978) Karl Marx's theory of history: A defence",
+"url": "https://openalex.org/W3135645142",
+"apa": "Cohen, G. A. (1978). Karl Marx's theory of history: A defence. Oxford University Press.",
+"kind": "academic"
+},
+"mearsheimer-offensive-realism": {
+"on": "2026-12-04",
+"name": "Snyder, G. H. (2002) Mearsheimer's world - offensive realism and the struggle for security: A review essay",
+"url": "https://doi.org/10.1162/016228802320231253",
+"apa": "Snyder, G. H. (2002). Mearsheimer's world - offensive realism and the struggle for security: A review essay. International Security.",
+"kind": "academic"
+},
+"mill-harm-principle": {
+"on": "2026-12-04",
+"name": "Brown, D. G. (1972) Mill on liberty and morality",
+"url": "https://doi.org/10.2307/2183990",
+"apa": "Brown, D. G. (1972). Mill on liberty and morality. The Philosophical Review.",
+"kind": "academic"
+},
+"mohanty-under-western-eyes": {
+"on": "2026-12-04",
+"name": "Mohanty, C. T. (1984) Under Western eyes: Feminist scholarship and colonial discourses",
+"url": "https://doi.org/10.2307/302821",
+"apa": "Mohanty, C. T. (1984). Under Western eyes: Feminist scholarship and colonial discourses. boundary 2, 12(3), 333-358.",
+"kind": "academic",
+"primary": true
+},
+"morgenthau-interest-as-power": {
+"on": "2026-12-04",
+"name": "Williams, M. C. (2004) Why ideas matter in international relations: Hans Morgenthau, classical realism, and...",
+"url": "https://doi.org/10.1017/s0020818304040202",
+"apa": "Williams, M. C. (2004). Why ideas matter in international relations: Hans Morgenthau, classical realism, and the moral construction of power politics. International Organization.",
+"kind": "academic"
+},
+"murdoch-attention": {
+"on": "2026-12-04",
+"name": "Antonaccio, M. (2000) Picturing the human: The moral thought of Iris Murdoch",
+"url": "https://doi.org/10.1093/oso/9780195131710.001.0001",
+"apa": "Antonaccio, M. (2000). Picturing the human: The moral thought of Iris Murdoch. Oxford University Press.",
+"kind": "academic"
+},
+"nagarjuna-emptiness": {
+"on": "2026-12-04",
+"name": "Westerhoff, J. (2009) Nagarjuna's Madhyamaka: A philosophical introduction",
+"url": "https://doi.org/10.1093/acprof:oso/9780195375213.001.0001",
+"apa": "Westerhoff, J. (2009). Nagarjuna's Madhyamaka: A philosophical introduction. Oxford University Press.",
+"kind": "academic"
+},
+"nagel-what-is-it-like-to-be-a-bat": {
+"on": "2026-12-04",
+"name": "Nagel, T. (1974) What is it like to be a bat?",
+"url": "https://doi.org/10.2307/2183914",
+"apa": "Nagel, T. (1974). What is it like to be a bat? The Philosophical Review, 83(4), 435-450.",
+"kind": "academic",
+"primary": true
+},
+"nash-equilibrium": {
+"on": "2026-12-04",
+"name": "Nash, J. F. (1950) Equilibrium points in n-person games",
+"url": "https://doi.org/10.1073/pnas.36.1.48",
+"apa": "Nash, J. F. (1950). Equilibrium points in n-person games. Proceedings of the National Academy of Sciences, 36(1), 48-49.",
+"kind": "academic",
+"primary": true
+},
+"nietzsche-apollonian-dionysian": {
+"on": "2026-12-04",
+"name": "Silk, M. S., & Stern, J. P. (1981) Nietzsche on tragedy",
+"url": "https://doi.org/10.1017/cbo9781316534786",
+"apa": "Silk, M. S., & Stern, J. P. (1981). Nietzsche on tragedy. Cambridge University Press.",
+"kind": "academic"
+},
+"nietzsche-eternal-recurrence": {
+"on": "2026-12-04",
+"name": "Nehamas, A. (1980) The eternal recurrence",
+"url": "https://doi.org/10.2307/2184393",
+"apa": "Nehamas, A. (1980). The eternal recurrence. The Philosophical Review.",
+"kind": "academic"
+},
+"nietzsche-perspectivism": {
+"on": "2026-12-04",
+"name": "Clark, M. (1990) Nietzsche on truth and philosophy",
+"url": "https://doi.org/10.1017/cbo9780511624728",
+"apa": "Clark, M. (1990). Nietzsche on truth and philosophy. Cambridge University Press.",
+"kind": "academic"
+},
+"parfit-personal-identity": {
+"on": "2026-12-04",
+"name": "Parfit, D. (1971) Personal identity",
+"url": "https://doi.org/10.2307/2184309",
+"apa": "Parfit, D. (1971). Personal identity. The Philosophical Review.",
+"kind": "academic"
+},
+"pascal-wager": {
+"on": "2026-12-04",
+"name": "Hajek, A. (2003) Waging war on Pascal's wager",
+"url": "https://doi.org/10.1215/00318108-112-1-27",
+"apa": "Hajek, A. (2003). Waging war on Pascal's wager. The Philosophical Review.",
+"kind": "academic"
+},
+"peirce-fixation-of-belief": {
+"on": "2026-12-04",
+"name": "Misak, C. (2004) Truth and the end of inquiry: A Peircean account of truth (Expanded ed.)",
+"url": "https://doi.org/10.1093/0199270597.001.0001",
+"apa": "Misak, C. (2004). Truth and the end of inquiry: A Peircean account of truth (Expanded ed.). Oxford University Press.",
+"kind": "academic"
+},
+"pitkin-concept-of-representation": {
+"on": "2026-12-04",
+"name": "Mansbridge, J. (2003) Rethinking representation",
+"url": "https://doi.org/10.1017/s0003055403000856",
+"apa": "Mansbridge, J. (2003). Rethinking representation. American Political Science Review.",
+"kind": "academic"
+},
+"plato-euthyphro-dilemma": {
+"on": "2026-12-04",
+"name": "Cohen, S. M. (1971) Socrates on the definition of piety: Euthyphro 10A-11B",
+"url": "https://doi.org/10.1353/hph.2008.1803",
+"apa": "Cohen, S. M. (1971). Socrates on the definition of piety: Euthyphro 10A-11B. Journal of the History of Philosophy.",
+"kind": "academic"
+},
+"plato-theory-of-forms": {
+"on": "2026-12-04",
+"name": "Cherniss, H. (1936) The philosophical economy of the theory of ideas",
+"url": "https://doi.org/10.2307/290396",
+"apa": "Cherniss, H. (1936). The philosophical economy of the theory of ideas. The American Journal of Philology.",
+"kind": "academic"
+},
+"putnam-twin-earth": {
+"on": "2026-12-04",
+"name": "Burge, T. (1979) Individualism and the mental",
+"url": "https://doi.org/10.1111/j.1475-4975.1979.tb00374.x",
+"apa": "Burge, T. (1979). Individualism and the mental. Midwest Studies in Philosophy.",
+"kind": "academic"
+},
+"quine-gavagai": {
+"on": "2026-12-04",
+"name": "Quine, W. V. (1970) On the reasons for indeterminacy of translation",
+"url": "https://doi.org/10.2307/2023887",
+"apa": "Quine, W. V. (1970). On the reasons for indeterminacy of translation. The Journal of Philosophy.",
+"kind": "academic"
+},
+"rawls-overlapping-consensus": {
+"on": "2026-12-04",
+"name": "Rawls, J. (1987) The idea of an overlapping consensus",
+"url": "https://doi.org/10.1093/ojls/7.1.1",
+"apa": "Rawls, J. (1987). The idea of an overlapping consensus. Oxford Journal of Legal Studies.",
+"kind": "academic"
+},
+"russell-theory-of-descriptions": {
+"on": "2026-12-04",
+"name": "Russell, B. (1905) On denoting",
+"url": "https://doi.org/10.1093/mind/xiv.4.479",
+"apa": "Russell, B. (1905). On denoting. Mind, 14(56), 479-493.",
+"kind": "academic",
+"primary": true
+},
+"sartre-existence-precedes-essence": {
+"on": "2026-12-04",
+"name": "Webber, J. (2009) The existentialism of Jean-Paul Sartre",
+"url": "https://doi.org/10.4324/9780203883174",
+"apa": "Webber, J. (2009). The existentialism of Jean-Paul Sartre. Routledge.",
+"kind": "academic"
+},
+"schmitt-sovereign-exception": {
+"on": "2026-12-04",
+"name": "McCormick, J. P. (1997) Carl Schmitt's critique of liberalism: Against politics as technology",
+"url": "https://doi.org/10.1017/cbo9780511608988",
+"apa": "McCormick, J. P. (1997). Carl Schmitt's critique of liberalism: Against politics as technology. Cambridge University Press.",
+"kind": "academic"
+},
+"searle-institutional-facts": {
+"on": "2026-12-04",
+"name": "Searle, J. R. (2005) What is an institution?",
+"url": "https://doi.org/10.1017/s1744137405000020",
+"apa": "Searle, J. R. (2005). What is an institution? Journal of Institutional Economics.",
+"kind": "academic"
+},
+"sextus-suspension-of-judgement": {
+"on": "2026-12-04",
+"name": "Annas, J., & Barnes, J. (1985) The modes of scepticism: Ancient texts and modern interpretations",
+"url": "https://doi.org/10.1017/cbo9780511586187",
+"apa": "Annas, J., & Barnes, J. (1985). The modes of scepticism: Ancient texts and modern interpretations. Cambridge University Press.",
+"kind": "academic"
+},
+"kierkegaard-leap-of-faith": {
+"on": "2026-12-04",
+"name": "Lippitt, J. (2003) Routledge philosophy guidebook to Kierkegaard and Fear and Trembling",
+"url": "https://doi.org/10.4324/9780203634271",
+"apa": "Lippitt, J. (2003). Routledge philosophy guidebook to Kierkegaard and Fear and Trembling. Routledge.",
+"kind": "academic"
+},
+"heidegger-being-toward-death": {
+"on": "2026-12-04",
+"name": "Mulhall, S. (2005) Routledge philosophy guidebook to Heidegger and Being and Time (2nd ed.)",
+"url": "https://doi.org/10.4324/9780203003084",
+"apa": "Mulhall, S. (2005). Routledge philosophy guidebook to Heidegger and Being and Time (2nd ed.). Routledge.",
+"kind": "academic"
+},
+"hegel-end-of-art": {
+"on": "2026-12-04",
+"name": "Houlgate, S. (1997) Hegel and the \"end\" of art",
+"url": "https://doi.org/10.5840/owl199729119",
+"apa": "Houlgate, S. (1997). Hegel and the \"end\" of art. The Owl of Minerva.",
+"kind": "academic"
+},
+"mencius-four-sprouts": {
+"on": "2026-12-04",
+"name": "Shun, K. (1997) Mencius and early Chinese thought",
+"url": "https://doi.org/10.1515/9781503616264",
+"apa": "Shun, K. (1997). Mencius and early Chinese thought. Stanford University Press.",
+"kind": "academic"
+},
+"ricoeur-hermeneutics-of-suspicion": {
+"on": "2026-12-04",
+"name": "Scott-Baumann, A. (2009) Ricoeur and the hermeneutics of suspicion",
+"url": "https://doi.org/10.5040/9781472547408",
+"apa": "Scott-Baumann, A. (2009). Ricoeur and the hermeneutics of suspicion. Continuum.",
+"kind": "academic"
+},
+"scanlon-contractualism": {
+"on": "2026-12-04",
+"name": "Scanlon, T. M. (1982) Contractualism and utilitarianism",
+"url": "https://doi.org/10.1017/cbo9780511611964.007",
+"apa": "Scanlon, T. M. (1982). Contractualism and utilitarianism. In A. Sen & B. Williams (Eds.), Utilitarianism and beyond. Cambridge University Press.",
+"kind": "academic"
+},
+"ship-of-theseus": {
+"on": "2026-12-04",
+"name": "Scaltsas, T. (1980) The ship of Theseus",
+"url": "https://doi.org/10.1093/analys/40.3.152",
+"apa": "Scaltsas, T. (1980). The ship of Theseus. Analysis.",
+"kind": "academic"
+},
+"socrates-no-one-errs-willingly": {
+"on": "2026-12-04",
+"name": "Santas, G. (1964) The Socratic paradoxes",
+"url": "https://doi.org/10.2307/2183333",
+"apa": "Santas, G. (1964). The Socratic paradoxes. The Philosophical Review.",
+"kind": "academic"
+},
+"strawson-reactive-attitudes": {
+"on": "2026-12-04",
+"name": "Strawson, P. F. (1962) Freedom and resentment",
+"url": "https://openalex.org/W2270772451",
+"apa": "Strawson, P. F. (1962). Freedom and resentment. Proceedings of the British Academy, 48, 1-25.",
+"kind": "academic",
+"primary": true
+},
+"thaler-sunstein-nudge": {
+"on": "2026-12-04",
+"name": "Thaler, R. H., & Sunstein, C. R. (2003) Libertarian paternalism",
+"url": "https://doi.org/10.1257/000282803321947001",
+"apa": "Thaler, R. H., & Sunstein, C. R. (2003). Libertarian paternalism. American Economic Review.",
+"kind": "academic"
+},
+"turing-imitation-game": {
+"on": "2026-12-04",
+"name": "Turing, A. M. (1950) Computing machinery and intelligence",
+"url": "https://doi.org/10.1093/mind/lix.236.433",
+"apa": "Turing, A. M. (1950). Computing machinery and intelligence. Mind, 59(236), 433-460.",
+"kind": "academic",
+"primary": true
+},
+"von-neumann-minimax": {
+"on": "2026-12-04",
+"name": "von Neumann, J. (1928) Zur Theorie der Gesellschaftsspiele",
+"url": "https://doi.org/10.1007/bf01448847",
+"apa": "von Neumann, J. (1928). Zur Theorie der Gesellschaftsspiele. Mathematische Annalen.",
+"kind": "academic"
+},
+"walzer-just-war": {
+"on": "2026-12-04",
+"name": "Orend, B. (2000) Michael Walzer on war and justice",
+"url": "https://doi.org/10.1515/9780773569423",
+"apa": "Orend, B. (2000). Michael Walzer on war and justice. McGill-Queen's University Press.",
+"kind": "academic"
+},
+"weber-disenchantment": {
+"on": "2026-12-04",
+"name": "Jenkins, R. (2000) Disenchantment, enchantment and re-enchantment: Max Weber at the millennium",
+"url": "https://openalex.org/W2188352588",
+"apa": "Jenkins, R. (2000). Disenchantment, enchantment and re-enchantment: Max Weber at the millennium. Max Weber Studies.",
+"kind": "academic"
+},
+"weber-protestant-ethic": {
+"on": "2026-12-04",
+"name": "Becker, S. O., & Woessmann, L. (2009) Was Weber wrong?",
+"url": "https://doi.org/10.1162/qjec.2009.124.2.531",
+"apa": "Becker, S. O., & Woessmann, L. (2009). Was Weber wrong? A human capital theory of Protestant economic history. The Quarterly Journal of Economics.",
+"kind": "academic"
+},
+"weber-three-types-of-authority": {
+"on": "2026-12-04",
+"name": "Spencer, M. E. (1970) Weber on legitimate norms and authority",
+"url": "https://doi.org/10.2307/588403",
+"apa": "Spencer, M. E. (1970). Weber on legitimate norms and authority. British Journal of Sociology.",
+"kind": "academic"
+},
+"weber-verstehen-ideal-type": {
+"on": "2026-12-04",
+"name": "Hekman, S. J. (1983) Weber's ideal type: A contemporary reassessment",
+"url": "https://doi.org/10.2307/3234525",
+"apa": "Hekman, S. J. (1983). Weber's ideal type: A contemporary reassessment. Polity.",
+"kind": "academic"
+},
+"wittgenstein-on-certainty": {
+"on": "2026-12-04",
+"name": "Moyal-Sharrock, D. (2004) Understanding Wittgenstein's On Certainty",
+"url": "https://doi.org/10.1057/9780230504462",
+"apa": "Moyal-Sharrock, D. (2004). Understanding Wittgenstein's On Certainty. Palgrave Macmillan.",
+"kind": "academic"
+},
+"wittgenstein-rule-following": {
+"on": "2026-12-04",
+"name": "Kripke, S. A. (1982) Wittgenstein on rules and private language: An elementary exposition",
+"url": "https://openalex.org/W2284904207",
+"apa": "Kripke, S. A. (1982). Wittgenstein on rules and private language: An elementary exposition. Harvard University Press.",
+"kind": "academic"
+},
+"zhuangzi-butterfly-dream": {
+"on": "2026-12-04",
+"name": "Moller, H.-G. (1999) Zhuangzi's \"Dream of the butterfly\": A Daoist interpretation",
+"url": "https://doi.org/10.2307/1399947",
+"apa": "Moller, H.-G. (1999). Zhuangzi's \"Dream of the butterfly\": A Daoist interpretation. Philosophy East and West.",
+"kind": "academic"
+},
+"taylor-politics-of-recognition": {
+"on": "2026-12-04",
+"name": "Taylor, C. (1992) The politics of recognition",
+"url": "https://openalex.org/W87068798",
+"apa": "Taylor, C. (1992). The politics of recognition. In A. Gutmann (Ed.), Multiculturalism and \"The politics of recognition\" (pp. 25-73). Princeton University Press.",
+"kind": "academic",
+"primary": true
+}
+},
+"fixes": [
+{
+"id": "frankl-will-to-meaning",
+"op": "rewhy",
+"to": "nietzsche-eternal-recurrence",
+"why": "Both make affirming one's life, suffering included, the test; Frankl repeatedly cites Nietzsche's line that one who has a why can bear almost any how."
+},
+{
+"id": "maimonides-negative-theology",
+"op": "rewhy",
+"to": "ibn-rushd-decisive-treatise",
+"why": "Both born in Córdoba, roughly a decade apart, and both hold that scripture must be interpreted where reason requires."
+},
+{
+"id": "mackie-problem-of-evil",
+"op": "rewhy",
+"to": "hume-on-miracles",
+"why": "Hume, the sceptic of the miracles essay, also restates Epicurus's old question about evil in the Dialogues; Mackie puts that question in logical form."
+}
+]
+}
