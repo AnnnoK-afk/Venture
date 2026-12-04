@@ -54,8 +54,10 @@
   const LK = Object.keys(LENSES); const TIERW = { c: 0, k: 1, x: 2 }; const TIERN = { c: 'core', k: 'kin', x: 'foil' };
   const lcol = k => LENSES[k].c[isDark() ? 1 : 0];
   let LDATA = null; // { lens: { ideaId: [tier, why] } } from data/ideas/lens-members.json; a doc's own `lenses` field wins
-  const lensOf = id => { const out = []; const doc = (KV.S.col.ideas || {})[id] || {}; LK.forEach(k => { const m = (doc.lenses && doc.lenses[k]) || ((LDATA || window.VA_LENSES) && (LDATA || window.VA_LENSES)[k] && (LDATA || window.VA_LENSES)[k][id]); if (m) out.push({ k, tier: TIERW[m[0]] != null ? m[0] : 'k', why: m[1] || '' }); }); return out.sort((a, b) => TIERW[a.tier] - TIERW[b.tier]); };
+  const lensOf = id => { const out = []; const doc = (KV.S.col.ideas || {})[id] || {}; LK.forEach(k => { const m = (doc.lenses && doc.lenses[k]) || ((LDATA || window.VA_LENSES) && (LDATA || window.VA_LENSES)[k] && (LDATA || window.VA_LENSES)[k][id]); if (m) out.push({ k, tier: TIERW[m[0]] != null ? m[0] : 'k', why: m[1] || '', basis: m[2] || '', src: m[4] ? { name: m[3] || '', url: m[4] } : null }); }); return out.sort((a, b) => TIERW[a.tier] - TIERW[b.tier]); };
   const lensLine = id => { const L = lensOf(id); return L.length ? `<div class="ltags">${L.map(l => `<button class="ltag ${l.tier}" data-act="mmLens" data-v="${l.k}" style="--lc:${lcol(l.k)}" title="${E(l.why)}">${E(LENSES[l.k].label)} · ${TIERN[l.tier]}</button>`).join('')}</div>` : ''; };
+  /* the tags plus, in plain sight, why each lens claims the idea and what that rests on */
+  const lensBlock = id => { const L = lensOf(id).filter(l => l.why || l.basis); return lensLine(id) + (L.length ? `<div class="lwhys">${L.map(l => `<div class="meta lwhy"><b style="color:var(--ink)">${E(LENSES[l.k].label)} · ${TIERN[l.tier]}</b>${btag(l.basis, LBASIS)}${l.why ? `<div>${E(l.why)}</div>` : ''}${srcLine(l.src)}</div>`).join('')}</div>` : ''); };
   const FKEYS = Object.keys(FIELDS);
   const mapOf = f => (FIELDS[f] && FIELDS[f].map) || 'core';
   const hasField = f => typeof f === 'string' && Object.prototype.hasOwnProperty.call(FIELDS, f);
@@ -72,13 +74,25 @@
   // suggested links live on each idea (idea.links: [{to,type,why}]); the 'links' collection only stores decisions (kept/dropped) and his own links
   let dlCache = { ideas: null, out: {} };
   const derivedLinks = () => { const col = KV.S.col.ideas || {}; if (dlCache.ideas === col && dlCache.rev === KV.rev) return dlCache.out; const out = {};
-    Object.entries(col).forEach(([id, d]) => { (Array.isArray(d && d.links) ? d.links : []).forEach(l => { if (!l || !l.to || l.to === id || !col[l.to]) return; const key = linkKey(id, l.to); if (out[key]) return; const [a, b] = id < l.to ? [id, l.to] : [l.to, id]; out[key] = { id: key, a, b, type: l.type || 'parallels', why: l.why || '', status: 'suggested', by: 'sazed', from: id }; }); });
+    Object.entries(col).forEach(([id, d]) => { (Array.isArray(d && d.links) ? d.links : []).forEach(l => { if (!l || !l.to || l.to === id || !col[l.to]) return; const key = linkKey(id, l.to); if (out[key]) { const o = out[key]; if (BW[l.basis] != null && (BW[o.basis] == null || BW[l.basis] < BW[o.basis])) o.basis = l.basis; if (!o.src && l.src && l.src.url) o.src = l.src; return; } const [a, b] = id < l.to ? [id, l.to] : [l.to, id]; out[key] = { id: key, a, b, type: l.type || 'parallels', why: l.why || '', status: 'suggested', by: 'sazed', from: id, basis: l.basis || '', src: l.src && l.src.url ? l.src : null }; }); });
     dlCache = { ideas: col, out, rev: KV.rev }; return out; };
   KV.linkOf = key => KV.S.col.links[key] || derivedLinks()[key] || null;
   const allLinks = () => { const stored = KV.S.col.links || {}; const m = Object.assign({}, derivedLinks()); Object.entries(stored).forEach(([k, l]) => { m[k] = Object.assign({ id: k }, m[k] || {}, l); }); return Object.values(m).filter(l => l.a && l.b && KV.S.col.ideas[l.a] && KV.S.col.ideas[l.b]); };
-  const linksOf = id => allLinks().filter(l => l.status !== 'rejected' && (l.a === id || l.b === id));
+  const lrank = l => l.status !== 'suggested' ? -1 : (BW[l.basis] != null ? BW[l.basis] : 2.5);
+  const linksOf = id => allLinks().filter(l => l.status !== 'rejected' && (l.a === id || l.b === id) && shown(l)).sort((x, y) => lrank(x) - lrank(y));
   const otherEnd = (l, id) => l.a === id ? l.b : l.a;
   const LTYPE = { 'builds-on': 'builds on', critiques: 'critiques', parallels: 'parallels', tension: 'in tension with', applies: 'applies' };
+  /* what a link rests on: t = the works themselves, l = the scholarship, o = the assistant's own comparison, w = loose. Lens memberships: c own idea, d direct tie, s sourced, f foil, p parallel only */
+  const BW = { t: 0, l: 1, o: 2, w: 3 };
+  const BASIS = { t: ['in the texts', 'One work cites, answers, extends or criticises the other, or both are by the same author.'], l: ['in the scholarship', 'Scholars draw this comparison. The two works do not cite each other.'], o: ["%A's comparison", 'A comparison drawn by %A. Reasonable, but no source makes it: keep it or drop it.'], w: ['loose', 'A thin link. Off the map unless you turn loose links on. Drop it if it does not earn its place.'] };
+  const LBASIS = { c: ['own idea', "The thinker's own work."], d: ['direct tie', 'Cites, extends, applies or answers the thinker in the text itself.'], s: ['sourced', 'A published study makes this reading.'], f: ['foil', 'What the lens argues against.'], p: ['parallel', 'A resemblance only. No line of descent from the thinker.'] };
+  const btag = (b, T) => T[b] ? `<span class="lbas ${b}" title="${E(T[b][1].replace(/%A/g, KV.names.assistant))}">${E(T[b][0].replace(/%A/g, KV.names.assistant))}</span>` : '';
+  const srcLine = s => s && s.url ? `<div class="meta lsrc">Source: <a href="${E(s.url)}" target="_blank" rel="noopener">${E(s.name || s.url)} ↗</a></div>` : '';
+  let linkDepth = +KV.lsGet('mmDepth', 1); if (!(linkDepth >= 0 && linkDepth <= 2)) linkDepth = 1; // 0 documented only, 1 + comparisons, 2 + loose
+  const shown = l => l.status !== 'suggested' || !l.basis || BW[l.basis] == null || BW[l.basis] <= 1 + linkDepth; // kept, own and ungraded links always show
+  const hiddenOf = id => allLinks().filter(l => l.status !== 'rejected' && (l.a === id || l.b === id) && !shown(l)).length;
+  const moreLinks = id => { const n = hiddenOf(id); return n ? `<div class="meta" style="padding-top:6px">${n} weaker link${n === 1 ? '' : 's'} hidden (${linkDepth ? 'loose' : 'comparisons and loose'}) · <a href="#" data-act="linkDepth" data-v="2">show</a></div>` : (linkDepth === 2 ? `<div class="meta" style="padding-top:6px"><a href="#" data-act="linkDepth" data-v="1">hide loose links</a></div>` : ''); };
+  KV.actions.linkDepth = el => { const v = el && el.dataset ? el.dataset.v : null; linkDepth = v != null && v !== '' ? +v : (linkDepth + 1) % 3; KV.lsSet('mmDepth', linkDepth); KV.render(); };
 
   // APA in-text citation from the stored APA reference
   function authorsOf(i) {
@@ -223,13 +237,13 @@
       ${i.oneLiner ? `<p class="ione" style="margin:0">${E(i.oneLiner)}</p>` : ''}
       ${actionsRow(i)}
       <div class="dtext" style="white-space:normal">${E(i.summary || '')}</div>
-      ${lensLine(i.id)}
+      ${lensBlock(i.id)}
       <div class="ailabel"><i></i><span>${i.origin === 'mine' ? 'Your own entry' : ((i.quotes || []).length ? `Written by ${E(KV.names.assistant)}; quotes checked word for word against the source` : (i.checked && i.checked.url ? `Written by ${E(KV.names.assistant)}. ${chk(i)}; no quotes yet` : `Written by ${E(KV.names.assistant)} from general knowledge of the work, not checked against the text; no quotes yet`))}</span></div>
       ${(i.keyClaims || []).length ? `<div><div class="label">Key claims</div><ul class="iclaims">${i.keyClaims.map(c => `<li>${E(c)}</li>`).join('')}</ul></div>` : ''}
       ${(i.quotes || []).length ? `<div><div class="label" style="margin-bottom:6px">Quotes</div>${quotesHtml(i)}</div>` : ''}
       ${(i.terms || []).length ? `<div><div class="label">Terms</div><div class="iterms">${i.terms.map(t => `<span class="tag">${E(t)}</span>`).join('')}</div></div>` : ''}
       ${i.question ? `<div class="iq"><span class="label">Think with it</span><div>${E(i.question)}</div></div>` : ''}
-      <div><div class="label" style="margin-bottom:4px">Connections · ${ls.length}</div>${ls.map(l => linkRow(l, id)).join('') || '<div class="meta">none yet</div>'}</div>
+      <div><div class="label" style="margin-bottom:4px">Connections · ${ls.length}</div>${ls.map(l => linkRow(l, id)).join('') || '<div class="meta">none yet</div>'}${moreLinks(id)}</div>
       <form class="form" data-form="ideaNote"><input type="hidden" name="id" value="${E(id)}"><label class="full"><span>My note</span><textarea class="in" name="note" rows="3">${E(i.note || '')}</textarea></label><button class="btn sm" style="justify-self:start">Save note</button></form>
       ${i.source && i.source.apa ? `<div class="meta">APA: ${E(i.source.apa)} <a href="#" data-act="ideaCopyRef" data-id="${E(id)}">copy</a></div>` : ''}
       ${i.source && i.source.url ? `<div class="meta"><a href="${E(KV.safeUrl(i.source.url))}" target="_blank" rel="noopener">source ↗</a></div>` : ''}
@@ -239,7 +253,7 @@
   function linkRow(l, id) {
     const o = KV.S.col.ideas[otherEnd(l, id)]; if (!o) return '';
     const dir = l.a === id ? (LTYPE[l.type] || 'connects to') : (LTYPE[l.type] || 'connects to');
-    return `<div class="lrow ${l.status === 'suggested' ? 'sug' : ''}"><div><a href="#" data-act="ideaOpen" data-id="${E(otherEnd(l, id))}"><i class="dot" style="background:${fcol(fieldOf(o))}"></i>${E(o.title)}</a> <span class="meta">${E(dir)}${l.status === 'suggested' ? ' · suggested' : l.status === 'mine' ? ' · yours' : ''}</span></div>${l.why ? `<div class="meta lwhy">${E(l.why)}</div>` : ''}
+    return `<div class="lrow ${l.status === 'suggested' ? 'sug' : ''}"><div><a href="#" data-act="ideaOpen" data-id="${E(otherEnd(l, id))}"><i class="dot" style="background:${fcol(fieldOf(o))}"></i>${E(o.title)}</a> <span class="meta">${E(dir)}${l.status === 'suggested' ? ' · suggested' : l.status === 'mine' ? ' · yours' : ''}</span>${btag(l.basis, BASIS)}</div>${l.why ? `<div class="meta lwhy">${E(l.why)}</div>` : ''}${srcLine(l.src)}
       <div class="lacts">${l.status === 'suggested' ? `<button class="btn x" data-act="linkSet" data-id="${E(linkKey(l.a, l.b))}" data-v="accepted">✓ keep</button><button class="btn x" data-act="linkSet" data-id="${E(linkKey(l.a, l.b))}" data-v="rejected">✕ drop</button>` : `<button class="btn x" data-act="linkSet" data-id="${E(linkKey(l.a, l.b))}" data-v="rejected" title="remove this connection">remove</button>`}</div></div>`;
   }
   KV.actions.linkSet = el => { const l0 = KV.linkOf(el.dataset.id); if (!l0) return; const l = Object.assign({}, l0); delete l.id; delete l.from; KV.save('links', el.dataset.id, Object.assign({}, l, { status: el.dataset.v, at: new Date().toISOString() })); KV.toast(el.dataset.v === 'accepted' ? 'Connection kept' : 'Connection dropped'); };
@@ -341,13 +355,13 @@
   // graph data sync (keeps positions)
   function syncGraph() {
     const xs = ideas(); const ls = allLinks();
-    const sig = xs.map(i => i.id + ':' + fieldOf(i)).sort().join('|') + '#' + ls.map(l => l.a + l.b + l.status).sort().join('|');
+    const sig = xs.map(i => i.id + ':' + fieldOf(i)).sort().join('|') + '#' + ls.map(l => l.a + l.b + l.status + (l.basis || '')).sort().join('|') + '#' + linkDepth;
     if (sig === MM.sig) return; const first = !MM.sig; MM.sig = sig;
     const seen = new Set();
     xs.forEach(i => { seen.add(i.id); const f = fieldOf(i); let n = MM.nodes.get(i.id); if (!n) { const r = rand(i.id); const a = ANCH[f]; n = { id: i.id, x: a[0] + (r() - 0.5) * 160, y: a[1] + (r() - 0.5) * 160, z: a[2] + (r() - 0.5) * 160, vx: 0, vy: 0, vz: 0 }; MM.nodes.set(i.id, n); }
       n.f = f; n.title = i.title || i.id; n.thinker = i.thinker || ''; n.origin = i.origin; });
     [...MM.nodes.keys()].forEach(k => { if (!seen.has(k)) MM.nodes.delete(k); });
-    MM.edges = ls.filter(l => l.status !== 'rejected').map(l => ({ a: MM.nodes.get(l.a), b: MM.nodes.get(l.b), sug: l.status === 'suggested', type: l.type, key: linkKey(l.a, l.b) })).filter(e => e.a && e.b); MM.edges.forEach(e => { e.cross = mapOf(e.a.f) !== mapOf(e.b.f); });
+    MM.edges = ls.filter(l => l.status !== 'rejected' && shown(l)).map(l => ({ a: MM.nodes.get(l.a), b: MM.nodes.get(l.b), sug: l.status === 'suggested', type: l.type, key: linkKey(l.a, l.b), soft: l.status === 'suggested' && BW[l.basis] >= 2 })).filter(e => e.a && e.b); MM.edges.forEach(e => { e.cross = mapOf(e.a.f) !== mapOf(e.b.f); });
     MM.nodes.forEach(n => { n.deg = 0; n.nb = new Set(); n.hub = false; }); MM.edges.forEach(e => { e.a.deg++; e.b.deg++; e.a.nb.add(e.b.id); e.b.nb.add(e.a.id); });
     { const byF = {}; MM.nodes.forEach(n => (byF[n.f] = byF[n.f] || []).push(n)); Object.values(byF).forEach(list => list.sort((x, y) => y.deg - x.deg || (x.title < y.title ? -1 : 1)).slice(0, 2).forEach(n => { if (n.deg > 0) n.hub = true; })); }
     const dl = document.getElementById('mmlist') || MM.wrap.querySelector('#mmlist'); if (dl) dl.innerHTML = [...MM.nodes.values()].sort(KV.by(n => n.title)).map(n => `<option value="${E(n.title)}">`).join('');
@@ -404,7 +418,7 @@
     ctx.lineCap = 'round';
     MM.edges.forEach(e => {
       if (e.sug && !MM.showSug) return; const pa = P.get(e.a.id), pb = P.get(e.b.id); if (!pa || !pb) return;
-      const hot = fN && (e.a.id === focus || e.b.id === focus); let a = Math.min(pa.a, pb.a) * (e.sug ? 0.2 : 0.62); if (fN) a *= hot ? (e.sug ? 3 : 1.6) : 0.25;
+      const hot = fN && (e.a.id === focus || e.b.id === focus); let a = Math.min(pa.a, pb.a) * (e.sug ? (e.soft ? 0.11 : 0.24) : 0.62); if (fN) a *= hot ? (e.sug ? 3 : 1.6) : 0.25;
       let ca = MM.fcol[e.a.f] || C.acc, cb = MM.fcol[e.b.f] || C.acc;
       if (LZ) { const ea = e.a.act || [], eb = e.b.act || []; const sh = ea.find(l => eb.some(m => m.k === l.k)); if (sh) ca = cb = MM.fcol['L:' + sh.k]; else { ca = cb = C.mute; a *= 0.2; } }
       if (a < 0.03 && !hot) return;
@@ -475,11 +489,11 @@
     const i = MM.sel ? idea(MM.sel) : null;
     if (!i) {
       if (MM.layer === 'lenses') { P.innerHTML = lensPanel(); return; }
-      const ls = allLinks(); const sugs = ls.filter(l => l.status === 'suggested'); const sug = sugs.length; const kept = MM.edges.length - MM.edges.filter(e => e.sug).length;
-      const sugRow = l => { const A = idea(l.a), B = idea(l.b); return A && B ? `<div class="lrow sug"><div><a href="#" data-act="mmSel" data-id="${E(l.a)}">${E(A.title)}</a> <span class="meta">${E(LTYPE[l.type] || 'and')}</span> <a href="#" data-act="mmSel" data-id="${E(l.b)}">${E(B.title)}</a></div>${l.why ? `<div class="meta lwhy">${E(l.why)}</div>` : ''}<div class="lacts"><button class="btn x" data-act="linkSet" data-id="${E(linkKey(l.a, l.b))}" data-v="accepted">✓ keep</button><button class="btn x" data-act="linkSet" data-id="${E(linkKey(l.a, l.b))}" data-v="rejected">✕ drop</button></div></div>` : ''; };
+      const ls = allLinks(); const sugs = ls.filter(l => l.status === 'suggested').sort((x, y) => lrank(y) - lrank(x)); const sug = sugs.length; const kept = MM.edges.length - MM.edges.filter(e => e.sug).length;
+      const sugRow = l => { const A = idea(l.a), B = idea(l.b); return A && B ? `<div class="lrow sug"><div><a href="#" data-act="mmSel" data-id="${E(l.a)}">${E(A.title)}</a> <span class="meta">${E(LTYPE[l.type] || 'and')}</span> <a href="#" data-act="mmSel" data-id="${E(l.b)}">${E(B.title)}</a>${btag(l.basis, BASIS)}</div>${l.why ? `<div class="meta lwhy">${E(l.why)}</div>` : ''}${srcLine(l.src)}<div class="lacts"><button class="btn x" data-act="linkSet" data-id="${E(linkKey(l.a, l.b))}" data-v="accepted">✓ keep</button><button class="btn x" data-act="linkSet" data-id="${E(linkKey(l.a, l.b))}" data-v="rejected">✕ drop</button></div></div>` : ''; };
       const open = P.querySelector('details') ? P.querySelector('details').open : false;
-      P.innerHTML = `<div class="strip"><span>Mind map</span><b>${MM.nodes.size} ideas · ${kept} kept link${kept === 1 ? '' : 's'} · <a href="#" data-act="mmPanel" style="color:inherit">hide</a></b></div><div class="body two"><div class="stack" style="gap:8px"><div class="meta">Each dot is an idea, in its field's colour; bigger dots have more connections. Coloured lines are links you kept or made. Faint dashed lines are ${E(KV.names.assistant)}'s suggestions.</div><div class="meta">Click a dot to open it, or a section name to fly there. Open the fields list to hide a field. Switch to Lenses to see which tradition claims which idea. Double-click empty space for the overview.</div></div>
-        <div>${sug ? `<details ${open ? 'open' : ''}><summary>${sug} suggested connection${sug === 1 ? '' : 's'} to review</summary>${sugs.slice(0, 5).map(sugRow).join('')}${sug > 5 ? `<div class="meta" style="padding-top:6px">Showing 5. The rest come up as you keep or drop these, or open an idea to see its own.</div>` : ''}</details>` : '<div class="meta">No suggestions waiting.</div>'}</div>
+      P.innerHTML = `<div class="strip"><span>Mind map</span><b>${MM.nodes.size} ideas · ${kept} kept link${kept === 1 ? '' : 's'} · <a href="#" data-act="mmPanel" style="color:inherit">hide</a></b></div><div class="body two"><div class="stack" style="gap:8px"><div class="meta">Each dot is an idea, in its field's colour; bigger dots have more connections. Coloured lines are links you kept or made. Faint dashed lines are ${E(KV.names.assistant)}'s suggestions, each marked by what it rests on: the texts, the scholarship, or only a comparison. Loose ones stay off the map unless you switch them on.</div><div class="meta">Click a dot to open it, or a section name to fly there. Open the fields list to hide a field. Switch to Lenses to see which tradition claims which idea. Double-click empty space for the overview.</div></div>
+        <div>${sug ? `<details ${open ? 'open' : ''}><summary>${sug} suggested connection${sug === 1 ? '' : 's'} to review</summary>${sugs.slice(0, 5).map(sugRow).join('')}${sug > 5 ? `<div class="meta" style="padding-top:6px">Showing 5, weakest first, so the flimsy ones can go first. The rest come up as you keep or drop these, or open an idea to see its own.</div>` : ''}</details>` : '<div class="meta">No suggestions waiting.</div>'}</div>
       </div>`;
       return;
     }
@@ -489,19 +503,19 @@
         ${i.oneLiner ? `<div class="ione" style="font-size:15.5px">${E(i.oneLiner)}</div>` : ''}
         <div class="isum" style="font-size:14px">${E(i.summary || '')}</div>
         ${quotesHtml(i, 2)}
-        ${lensLine(i.id)}
+        ${lensBlock(i.id)}
         <div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn sm" data-act="ideaOpen" data-id="${E(i.id)}">full idea</button><button class="btn ghost sm" data-act="mmConnect">+ connect</button></div></div>
-      <div><div class="label">Connections · ${ls.length}</div>${ls.map(l => linkRow(l, i.id).replace(/data-act="ideaOpen"/, 'data-act="mmSel"')).join('') || '<div class="meta">none yet. Use + connect.</div>'}</div>
+      <div><div class="label">Connections · ${ls.length}</div>${ls.map(l => linkRow(l, i.id).replace(/data-act="ideaOpen"/, 'data-act="mmSel"')).join('') || '<div class="meta">none yet. Use + connect.</div>'}${moreLinks(i.id)}</div>
     </div>`;
   }
   function lensPanel() {
     const on = LK.filter(k => MM.lensOn[k]); const mem = {}; LK.forEach(k => { mem[k] = { c: [], k: [], x: [] }; });
-    MM.nodes.forEach(n => (n.L || []).forEach(l => { mem[l.k][l.tier].push({ id: n.id, title: n.title, why: l.why }); }));
+    MM.nodes.forEach(n => (n.L || []).forEach(l => { mem[l.k][l.tier].push({ id: n.id, title: n.title, why: l.why, basis: l.basis, src: l.src }); }));
     const row = k => { const m = mem[k]; return `<button class="lensrow ${MM.lensOn[k] ? 'on' : ''}" data-act="mmLens" data-v="${k}"><i style="background:${lcol(k)}"></i><span><b>${E(LENSES[k].label)}</b><span class="meta">${E(LENSES[k].blurb)}</span></span><em>${m.c.length + m.k.length + m.x.length}</em></button>`; };
-    const list = (k, t) => mem[k][t].sort(KV.by(x => String(x.title).toLowerCase())).map(x => `<div class="lrow"><div><a href="#" data-act="mmSel" data-id="${E(x.id)}">${E(x.title)}</a></div>${x.why ? `<div class="meta lwhy">${E(x.why)}</div>` : ''}</div>`).join('');
+    const list = (k, t) => mem[k][t].sort(KV.by(x => String(x.title).toLowerCase())).map(x => `<div class="lrow"><div><a href="#" data-act="mmSel" data-id="${E(x.id)}">${E(x.title)}</a>${t === 'k' ? btag(x.basis, LBASIS) : ''}</div>${x.why ? `<div class="meta lwhy">${E(x.why)}</div>` : ''}${srcLine(x.src)}</div>`).join('');
     const one = on.length === 1 ? on[0] : null;
     return `<div class="strip"><span>Lenses</span><b>${on.length ? on.length + ' on' : 'all on'} · <a href="#" data-act="mmPanel" style="color:inherit">hide</a></b></div><div class="body two"><div class="stack" style="gap:2px">${(on.length ? on : LK).map(row).join('')}
-      <div class="meta" style="padding-top:8px">A lens lights up the ideas a tradition would claim. Ringed dot = core, the thinker's own idea. Plain dot = kin, builds on it or shares the approach. Hollow dot = foil, what the lens argues against. Split dots sit in more than one lens. The groupings are ${E(KV.names.assistant)}'s reading, so argue with them.</div></div>
+      <div class="meta" style="padding-top:8px">A lens lights up the ideas a tradition would claim. Ringed dot = core, the thinker's own idea. Plain dot = kin, builds on it or shares the approach. Hollow dot = foil, what the lens argues against. Split dots sit in more than one lens. Each kin entry says what it rests on: a direct tie in the text, a published study, or only a parallel. A parallel is a resemblance, not descent, so argue with it.</div></div>
       <div>${one ? ['c', 'k', 'x'].map(t => mem[one][t].length ? `<div class="label" style="margin-top:6px">${TIERN[t]} · ${mem[one][t].length}</div>${list(one, t)}` : '').join('') : '<div class="meta">Pick one lens to list its ideas here. Pick several to compare them on the map. Gather pulls each lens into its own constellation.</div>'}</div></div>`;
   }
   function paintChips() {
@@ -513,7 +527,7 @@
       mid = LK.map(k => `<button class="mmchip ${any && !MM.lensOn[k] ? 'dim' : ''}" data-act="mmLens" data-v="${k}" title="${E(LENSES[k].blurb)}"><i style="background:${lcol(k)}"></i><span>${E(LENSES[k].label)}</span><em>${lc[k] || 0}</em></button>`).join('') + (any ? '<button class="mmchip" data-act="mmLensClear"><span>all lenses</span></button>' : '') + `<button class="mmchip tog ${MM.gather ? 'on' : ''}" data-act="mmGather" title="pull each lens together into its own constellation"><span>gather</span></button>`; }
     else { const ks = FKEYS.filter(k => counts[k]); const hid = ks.filter(k => MM.hidden[k]).length;
       mid = `<button class="mmchip" data-act="mmChips" title="list the fields, click one to hide it"><span>${ks.length} fields${hid ? ' · ' + hid + ' hidden' : ''} ${MM.chipsOpen ? '▾' : '▸'}</span></button>` + (MM.chipsOpen ? ks.map(k => `<button class="mmchip ${MM.hidden[k] ? 'off' : ''}" data-act="mmField" data-v="${k}" title="${E(FIELDS[k].label)}"><i style="background:${fcol(k)}"></i><span>${E(FIELDS[k].label)}</span></button>`).join('') : ''); }
-    box.innerHTML = seg + mid + `<button class="mmchip ${MM.showSug ? '' : 'off'}" data-act="mmSug" title="show or hide suggested links"><i class="dash"></i><span>suggestions</span></button>${MM.reduced ? '' : `<button class="mmchip ${MM.orbit ? '' : 'off'}" data-act="mmOrbit" title="slow rotation while you are not touching it"><span>⟳ orbit</span></button>`}<button class="mmchip" data-act="mmReset"><span>reset view</span></button>`;
+    box.innerHTML = seg + mid + `<button class="mmchip ${MM.showSug ? '' : 'off'}" data-act="mmSug" title="show or hide suggested links"><i class="dash"></i><span>suggestions</span></button><button class="mmchip" data-act="linkDepth" title="which suggested links are drawn: documented ones only, plus ${E(KV.names.assistant)}'s own comparisons, plus loose ones"><span>${['documented only', '+ comparisons', '+ loose'][linkDepth]}</span></button>${MM.reduced ? '' : `<button class="mmchip ${MM.orbit ? '' : 'off'}" data-act="mmOrbit" title="slow rotation while you are not touching it"><span>⟳ orbit</span></button>`}<button class="mmchip" data-act="mmReset"><span>reset view</span></button>`;
   }
   KV.actions.mmFly = el => { const k = el.dataset.v; let x = 0, y = 0, z = 0, n = 0, r = 0; MM.nodes.forEach(nd => { if (nd.f === k) { x += nd.x; y += nd.y; z += nd.z; n++; } }); if (!n) { const a = ANCH[k]; if (!a) return; x = a[0]; y = a[1]; z = a[2]; n = 1; } x /= n; y /= n; z /= n; MM.nodes.forEach(nd => { if (nd.f === k) r = Math.max(r, Math.hypot(nd.x - x, nd.y - y, nd.z - z)); }); MM.hidden[k] = false; MM.sel = null; glide({ tx: x, ty: y, tz: z, dist: clamp(r * 2.6, 380, 900) }); paintChips(); };
   KV.actions.mmField = el => { const k = el.dataset.v; MM.hidden[k] = !MM.hidden[k]; paintChips(); };
@@ -733,14 +747,17 @@
       const have = KV.S.col.ideas || {}; if (Object.keys(have).length < 40) return;
       const skip = pack.skipOrigins || []; const todo = Object.keys(pack.checked).filter(id => { const d = have[id], c = pack.checked[id]; return d && c && c.url && skip.indexOf(d.origin) < 0 && !(d.checked && d.checked.url === c.url && d.checked.on === c.on); });
       for (let k = 0; k < todo.length; k += 6) { await Promise.all(todo.slice(k, k + 6).map(id => KV.S.col.ideas[id] ? KV.save('ideas', id, Object.assign({}, KV.S.col.ideas[id], { checked: pack.checked[id] })) : null)); await new Promise(r => setTimeout(r, 260)); }
-      let fixed = 0;
-      for (const f of (pack.fixes || [])) { const d = KV.S.col.ideas[f.id]; if (!d || !Array.isArray(d.links)) continue; let hit = false; let links = d.links.map(l => Object.assign({}, l));
-        if (f.op === 'rewhy') links.forEach(l => { if (l.to === f.to && l.why !== f.why) { l.why = f.why; hit = true; } });
-        if (f.op === 'retype') links.forEach(l => { if (l.to === f.to && l.type !== f.type) { l.type = f.type; hit = true; } });
-        if (f.op === 'unlink') { const n = links.length; links = links.filter(l => l.to !== f.to); hit = links.length !== n; }
-        if (hit) { await KV.save('ideas', f.id, Object.assign({}, KV.S.col.ideas[f.id], { links })); fixed++; } }
+      const work = {}; // one save per idea, however many fixes touch it
+      for (const f of (pack.fixes || [])) { const d = KV.S.col.ideas[f.id]; if (!d || !Array.isArray(d.links)) continue; const w = work[f.id] || (work[f.id] = { links: d.links.map(l => Object.assign({}, l)), hit: false });
+        if (f.op === 'rewhy') w.links.forEach(l => { if (l.to === f.to && l.why !== f.why) { l.why = f.why; w.hit = true; } });
+        if (f.op === 'retype') w.links.forEach(l => { if (l.to === f.to && l.type !== f.type) { l.type = f.type; w.hit = true; } });
+        if (f.op === 'src' && f.src && f.src.url) w.links.forEach(l => { if (l.to === f.to && !(l.src && l.src.url === f.src.url)) { l.src = f.src; w.hit = true; } });
+        if (f.op === 'basis' && f.map) w.links.forEach(l => { const b = f.map[l.to]; if (b && l.basis !== b) { l.basis = b; w.hit = true; } });
+        if (f.op === 'unlink') { const n = w.links.length; w.links = w.links.filter(l => l.to !== f.to); if (w.links.length !== n) w.hit = true; } }
+      const ids = Object.keys(work).filter(id => work[id].hit); const fixed = ids.length;
+      for (let k = 0; k < ids.length; k += 6) { await Promise.all(ids.slice(k, k + 6).map(id => KV.S.col.ideas[id] ? KV.save('ideas', id, Object.assign({}, KV.S.col.ideas[id], { links: work[id].links })) : null)); await new Promise(r => setTimeout(r, 260)); }
       await KV.setDoc('ideas/canon', Object.assign({}, KV.doc('ideas/canon'), { rechecks: Object.assign({}, st.rechecks || {}, { [pack.v]: { at: new Date().toISOString(), updated: todo.length } }) }));
-      if (todo.length || fixed) KV.toast(todo.length + ' ideas now cite academic sources' + (fixed ? ' · ' + fixed + ' link notes corrected' : ''));
+      if (todo.length || fixed) KV.toast([todo.length ? todo.length + ' ideas now cite academic sources' : '', fixed ? 'links on ' + fixed + ' ideas now say what they rest on' : ''].filter(Boolean).join(' · '));
     } catch (e) { console.warn('rechecks', e); } finally { applyRechecks.busy = false; }
   }
   setTimeout(applyRechecks, 9000);

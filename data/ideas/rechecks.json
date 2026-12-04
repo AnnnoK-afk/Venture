@@ -1,6 +1,6 @@
 {
-"v": "recheck-2026-12-04",
-"note": "Academic sources (books and journal articles) in place of Wikipedia and encyclopedia checks. Every reference was confirmed to exist in OpenAlex on 2026-12-04.",
+"v": "recheck-2026-12-04c",
+"note": "Academic sources (books and journal articles) in place of Wikipedia and encyclopedia checks. Every reference was confirmed to exist in OpenAlex on 2026-12-04. Each suggested link is graded by what it rests on: t = one work cites, answers or extends the other; l = the comparison is made in the scholarship; o = Sazed's own comparison; w = loose.",
 "skipOrigins": [
 "reading",
 "daily",
@@ -1808,6 +1808,2713 @@
 "op": "rewhy",
 "to": "hume-on-miracles",
 "why": "Hume, the sceptic of the miracles essay, also restates Epicurus's old question about evil in the Dialogues; Mackie puts that question in logical form."
+},
+{
+"id": "socrates-no-one-errs-willingly",
+"op": "basis",
+"map": {
+"socratic-ignorance": "t",
+"aristotle-akrasia": "t",
+"arendt-banality-of-evil": "l"
+}
+},
+{
+"id": "aristotle-akrasia",
+"op": "basis",
+"map": {
+"socrates-no-one-errs-willingly": "t",
+"aristotle-golden-mean": "t",
+"kahneman-tversky-prospect-theory": "o"
+}
+},
+{
+"id": "aristotle-eudaimonia-function",
+"op": "basis",
+"map": {
+"aristotle-golden-mean": "t",
+"epictetus-dichotomy-of-control": "l",
+"sen-capabilities": "t"
+}
+},
+{
+"id": "epicurus-ataraxia",
+"op": "basis",
+"map": {
+"epictetus-dichotomy-of-control": "l",
+"mill-higher-pleasures": "t",
+"han-psychopolitics": "w"
+}
+},
+{
+"id": "seneca-shortness-of-life",
+"op": "basis",
+"map": {
+"epictetus-dichotomy-of-control": "l",
+"marcus-aurelius-view-from-above": "l",
+"han-psychopolitics": "o"
+}
+},
+{
+"id": "hierocles-concentric-circles",
+"op": "basis",
+"map": {
+"singer-drowning-child": "l",
+"epictetus-dichotomy-of-control": "l",
+"kant-perpetual-peace": "l"
+}
+},
+{
+"id": "hume-is-ought-sentiment",
+"op": "basis",
+"map": {
+"hume-problem-of-induction": "o",
+"kant-categorical-imperative": "l",
+"stone-polis-paradox": "w"
+}
+},
+{
+"id": "bentham-felicific-calculus",
+"op": "basis",
+"map": {
+"mill-higher-pleasures": "t",
+"rawls-veil-of-ignorance": "t",
+"foucault-panopticon": "t"
+}
+},
+{
+"id": "anscombe-modern-moral-philosophy",
+"op": "basis",
+"map": {
+"aristotle-golden-mean": "t",
+"macintyre-narrative-self": "t",
+"kant-categorical-imperative": "t",
+"mill-higher-pleasures": "t"
+}
+},
+{
+"id": "murdoch-attention",
+"op": "basis",
+"map": {
+"anscombe-modern-moral-philosophy": "l",
+"plato-cave-allegory": "t",
+"sartre-existence-precedes-essence": "t"
+}
+},
+{
+"id": "scanlon-contractualism",
+"op": "basis",
+"map": {
+"rawls-veil-of-ignorance": "t",
+"singer-drowning-child": "l",
+"kant-categorical-imperative": "l"
+}
+},
+{
+"id": "plato-cave-allegory",
+"op": "basis",
+"map": {
+"plato-cave-philosopher-kings": "t",
+"ranciere-hatred-democracy": "t",
+"lippmann-pseudo-environment": "t",
+"plato-theory-of-forms": "t"
+}
+},
+{
+"id": "aristotle-political-animal",
+"op": "basis",
+"map": {
+"hobbes-state-of-nature": "t",
+"lipset-social-requisites": "t",
+"arendt-action-plurality": "t",
+"madison-federalist-10-faction": "o"
+}
+},
+{
+"id": "la-boetie-voluntary-servitude",
+"op": "basis",
+"map": {
+"havel-power-of-the-powerless": "o",
+"spin-dictators": "w",
+"arendt-action-plurality": "o",
+"gandhi-satyagraha": "l"
+}
+},
+{
+"id": "machiavelli-discourses-liberty",
+"op": "basis",
+"map": {
+"machiavelli-virtu-fortuna": "t",
+"pettit-non-domination": "t",
+"madison-federalist-10-faction": "l",
+"mouffe-agonistic-pluralism": "o"
+}
+},
+{
+"id": "burke-reflections",
+"op": "basis",
+"map": {
+"hayek-knowledge-problem": "t",
+"rousseau-general-will": "t",
+"incrementalism": "o",
+"peters-zombie-ideas": "w"
+}
+},
+{
+"id": "constant-ancients-moderns",
+"op": "basis",
+"map": {
+"berlin-two-liberties": "t",
+"rousseau-general-will": "t",
+"pettit-non-domination": "t",
+"schumpeter-competitive-elitism": "o"
+}
+},
+{
+"id": "mill-harm-principle",
+"op": "basis",
+"map": {
+"tocqueville-tyranny-majority": "t",
+"berlin-two-liberties": "t",
+"thaler-sunstein-nudge": "l",
+"mill-higher-pleasures": "t"
+}
+},
+{
+"id": "lukes-three-faces-of-power",
+"op": "src",
+"to": "foucault-power-is-productive",
+"src": {
+"name": "Digeser (1992). The fourth face of power. The Journal of Politics.",
+"url": "https://doi.org/10.2307/2132105"
+}
+},
+{
+"id": "lukes-three-faces-of-power",
+"op": "basis",
+"map": {
+"dahl-polyarchy": "t",
+"cobb-elder-agendas": "l",
+"gramsci-hegemony": "t",
+"foucault-power-is-productive": "l"
+}
+},
+{
+"id": "rawls-overlapping-consensus",
+"op": "basis",
+"map": {
+"rawls-veil-of-ignorance": "t",
+"sandel-unencumbered-self": "t",
+"ignatieff-rights-idolatry": "o",
+"mouffe-agonistic-pluralism": "t"
+}
+},
+{
+"id": "hegel-master-slave",
+"op": "basis",
+"map": {
+"hegel-ethical-life": "t",
+"beauvoir-woman-as-other": "t",
+"fanon-colonial-violence": "t",
+"fukuyama-end-of-history": "t",
+"marx-alienation": "t"
+}
+},
+{
+"id": "fukuyama-end-of-history",
+"op": "basis",
+"map": {
+"hegel-master-slave": "t",
+"ccp-performance-legitimacy": "o",
+"nietzsche-death-of-god": "t",
+"levitsky-way-competitive-authoritarianism": "l"
+}
+},
+{
+"id": "schmitt-sovereign-exception",
+"op": "basis",
+"map": {
+"schmitt-friend-enemy": "t",
+"agamben-state-of-exception": "t",
+"copenhagen-securitization": "l",
+"hart-rule-of-recognition": "o"
+}
+},
+{
+"id": "taylor-politics-of-recognition",
+"op": "basis",
+"map": {
+"hegel-master-slave": "t",
+"okin-multiculturalism-women": "l",
+"sandel-unencumbered-self": "l",
+"rawls-overlapping-consensus": "l"
+}
+},
+{
+"id": "montesquieu-separation-of-powers",
+"op": "basis",
+"map": {
+"madison-federalist-10-faction": "t",
+"locke-property-consent": "l",
+"levitsky-ziblatt-minority-rule": "o",
+"linz-perils-of-presidentialism": "l"
+}
+},
+{
+"id": "michels-iron-law-of-oligarchy",
+"op": "basis",
+"map": {
+"weber-ideal-bureaucracy": "l",
+"schumpeter-competitive-elitism": "l",
+"ranciere-hatred-democracy": "o",
+"olson-collective-action": "o"
+}
+},
+{
+"id": "arrow-impossibility",
+"op": "basis",
+"map": {
+"rousseau-general-will": "l",
+"schumpeter-competitive-elitism": "o",
+"sen-capabilities": "t",
+"cobb-elder-agendas": "o"
+}
+},
+{
+"id": "downs-median-voter",
+"op": "basis",
+"map": {
+"schumpeter-competitive-elitism": "t",
+"olson-collective-action": "l",
+"lippmann-pseudo-environment": "o",
+"simon-bounded-rationality": "o"
+}
+},
+{
+"id": "lipset-social-requisites",
+"op": "basis",
+"map": {
+"aristotle-political-animal": "t",
+"przeworski-losers-consent": "t",
+"ccp-performance-legitimacy": "o",
+"acemoglu-robinson-inclusive-institutions": "t"
+}
+},
+{
+"id": "mudde-populist-zeitgeist",
+"op": "basis",
+"map": {
+"moffitt-tormey-populism-style": "t",
+"rousseau-general-will": "t",
+"madison-federalist-10-faction": "l",
+"schmitt-friend-enemy": "l"
+}
+},
+{
+"id": "mouffe-agonistic-pluralism",
+"op": "basis",
+"map": {
+"schmitt-friend-enemy": "t",
+"rawls-overlapping-consensus": "t",
+"habermas-public-sphere": "t",
+"gramsci-hegemony": "t",
+"downs-median-voter": "o"
+}
+},
+{
+"id": "pitkin-concept-of-representation",
+"op": "basis",
+"map": {
+"dahlerup-quotas": "l",
+"wittgenstein-language-games": "t",
+"rousseau-general-will": "t",
+"kanter-tokenism": "o"
+}
+},
+{
+"id": "havel-power-of-the-powerless",
+"op": "basis",
+"map": {
+"la-boetie-voluntary-servitude": "o",
+"wedeen-acting-as-if": "t",
+"arendt-banality-of-evil": "o",
+"spin-dictators": "o"
+}
+},
+{
+"id": "wedeen-acting-as-if",
+"op": "basis",
+"map": {
+"havel-power-of-the-powerless": "t",
+"foucault-panopticon": "t",
+"ccp-performance-legitimacy": "o",
+"geertz-thick-description": "l"
+}
+},
+{
+"id": "carr-twenty-years-crisis",
+"op": "basis",
+"map": {
+"thucydides-melian-dialogue": "l",
+"bull-anarchical-society": "l",
+"race-world-order": "o",
+"cox-theory-is-for-someone": "t"
+}
+},
+{
+"id": "morgenthau-interest-as-power",
+"op": "basis",
+"map": {
+"waltz-structural-realism": "t",
+"weber-politics-vocation": "l",
+"thucydides-melian-dialogue": "l",
+"kant-perpetual-peace": "l"
+}
+},
+{
+"id": "mearsheimer-offensive-realism",
+"op": "basis",
+"map": {
+"waltz-structural-realism": "t",
+"kang-tributary-hierarchy": "l",
+"jervis-security-dilemma": "t",
+"small-state-shelter": "o"
+}
+},
+{
+"id": "jervis-security-dilemma",
+"op": "basis",
+"map": {
+"prisoners-dilemma": "t",
+"mitzen-ontological-security": "t",
+"stag-hunt": "t",
+"wendt-anarchy-social-construction": "t"
+}
+},
+{
+"id": "doyle-democratic-peace",
+"op": "basis",
+"map": {
+"kant-perpetual-peace": "t",
+"waltz-structural-realism": "l",
+"justice-as-peace": "o",
+"mearsheimer-offensive-realism": "l"
+}
+},
+{
+"id": "nye-soft-power",
+"op": "basis",
+"map": {
+"lukes-three-faces-of-power": "l",
+"gramsci-hegemony": "l",
+"keohane-after-hegemony": "t",
+"bernays-engineering-consent": "o"
+}
+},
+{
+"id": "putnam-two-level-games",
+"op": "basis",
+"map": {
+"schelling-commitment": "t",
+"waltz-structural-realism": "l",
+"multiple-streams": "w"
+}
+},
+{
+"id": "fearon-rationalist-war",
+"op": "basis",
+"map": {
+"clausewitz-war-as-politics": "l",
+"schelling-commitment": "t",
+"thucydides-melian-dialogue": "o",
+"transitional-justice-dilemmas": "w"
+}
+},
+{
+"id": "cox-theory-is-for-someone",
+"op": "basis",
+"map": {
+"waltz-structural-realism": "t",
+"gramsci-hegemony": "t",
+"global-ir-regional-worlds": "l",
+"keohane-after-hegemony": "l"
+}
+},
+{
+"id": "enloe-bananas-beaches-bases",
+"op": "basis",
+"map": {
+"james-feminisms": "o",
+"waltz-structural-realism": "l",
+"lugones-coloniality-gender": "o",
+"cox-theory-is-for-someone": "o"
+}
+},
+{
+"id": "katzenstein-small-states",
+"op": "basis",
+"map": {
+"small-state-shelter": "t",
+"polanyi-double-movement": "l",
+"lijphart-consociationalism": "l",
+"ricardo-comparative-advantage": "w"
+}
+},
+{
+"id": "walzer-just-war",
+"op": "basis",
+"map": {
+"thucydides-melian-dialogue": "t",
+"humanisation-of-security": "l",
+"clausewitz-war-as-politics": "t",
+"foot-trolley-double-effect": "l"
+}
+},
+{
+"id": "lowi-policy-types",
+"op": "basis",
+"map": {
+"olson-collective-action": "o",
+"cobb-elder-agendas": "o",
+"schneider-ingram-target-populations": "t",
+"stone-polis-paradox": "o"
+}
+},
+{
+"id": "pressman-wildavsky-implementation",
+"op": "basis",
+"map": {
+"sabatier-implementation": "t",
+"lipsky-street-level-bureaucracy": "l",
+"incrementalism": "l",
+"lieberthal-fragmented-authoritarianism": "o"
+}
+},
+{
+"id": "rittel-webber-wicked-problems",
+"op": "basis",
+"map": {
+"mcconnell-placebo-policy": "t",
+"stone-polis-paradox": "o",
+"simon-bounded-rationality": "l",
+"multiple-streams": "o"
+}
+},
+{
+"id": "thaler-sunstein-nudge",
+"op": "basis",
+"map": {
+"kahneman-tversky-prospect-theory": "t",
+"mill-harm-principle": "l",
+"foucault-governmentality": "l",
+"bernays-engineering-consent": "o"
+}
+},
+{
+"id": "schneider-ingram-target-populations",
+"op": "basis",
+"map": {
+"stone-polis-paradox": "l",
+"foucault-power-is-productive": "o",
+"pierson-path-dependence": "l",
+"lowi-policy-types": "t"
+}
+},
+{
+"id": "pierson-path-dependence",
+"op": "basis",
+"map": {
+"incrementalism": "o",
+"peters-zombie-ideas": "t",
+"baumgartner-jones-punctuated-equilibrium": "l",
+"putnam-social-capital": "l"
+}
+},
+{
+"id": "goodhart-campbell-law",
+"op": "basis",
+"map": {
+"ball-terrors-of-performativity": "o",
+"npm-steer-not-row": "l",
+"stone-polis-paradox": "o",
+"hacking-looping-kinds": "o"
+}
+},
+{
+"id": "scott-seeing-like-a-state",
+"op": "basis",
+"map": {
+"jansen-meantime": "t",
+"hayek-knowledge-problem": "t",
+"foucault-governmentality": "t",
+"burke-reflections": "o"
+}
+},
+{
+"id": "wollstonecraft-vindication",
+"op": "basis",
+"map": {
+"rousseau-general-will": "t",
+"beauvoir-woman-as-other": "l",
+"james-feminisms": "t",
+"mill-harm-principle": "l"
+}
+},
+{
+"id": "gilligan-different-voice",
+"op": "basis",
+"map": {
+"kant-categorical-imperative": "l",
+"erikson-feminine-ideals": "o",
+"rawls-veil-of-ignorance": "l",
+"butler-performativity": "l"
+}
+},
+{
+"id": "hooks-margin-to-center",
+"op": "basis",
+"map": {
+"crenshaw-intersectionality": "l",
+"james-feminisms": "t",
+"beauvoir-woman-as-other": "o",
+"mohanty-under-western-eyes": "l"
+}
+},
+{
+"id": "kanter-tokenism",
+"op": "basis",
+"map": {
+"dahlerup-quotas": "t",
+"erikson-feminine-ideals": "o",
+"aaldering-leader-stereotypes": "o",
+"eagly-karau-role-congruity": "l"
+}
+},
+{
+"id": "eagly-karau-role-congruity",
+"op": "basis",
+"map": {
+"erikson-feminine-ideals": "t",
+"aaldering-leader-stereotypes": "t",
+"connell-hegemonic-masculinity": "o",
+"ryan-haslam-glass-cliff": "t"
+}
+},
+{
+"id": "ryan-haslam-glass-cliff",
+"op": "basis",
+"map": {
+"eagly-karau-role-congruity": "t",
+"kanter-tokenism": "o",
+"dahlerup-quotas": "o",
+"mcconnell-policy-failure": "w"
+}
+},
+{
+"id": "west-zimmerman-doing-gender",
+"op": "basis",
+"map": {
+"butler-performativity": "l",
+"goffman-presentation-of-self": "t",
+"bartky-disciplined-body": "o",
+"beauvoir-woman-as-other": "l"
+}
+},
+{
+"id": "mohanty-under-western-eyes",
+"op": "basis",
+"map": {
+"said-orientalism": "t",
+"okin-multiculturalism-women": "o",
+"lugones-coloniality-gender": "o",
+"brubaker-groupism": "o"
+}
+},
+{
+"id": "laozi-wu-wei",
+"op": "basis",
+"map": {
+"confucian-mandate": "t",
+"hanfei-two-handles": "t",
+"hayek-knowledge-problem": "o",
+"sun-tzu-winning-without-fighting": "l"
+}
+},
+{
+"id": "zhuangzi-butterfly-dream",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "l",
+"sextus-suspension-of-judgement": "l",
+"nietzsche-perspectivism": "l",
+"confucian-mandate": "t"
+}
+},
+{
+"id": "mencius-four-sprouts",
+"op": "src",
+"to": "hume-is-ought-sentiment",
+"src": {
+"name": "Carey & Vitz (2019). Mencius, Hume, and the virtue of humanity. British Journal for the History of Philosophy.",
+"url": "https://doi.org/10.1080/09608788.2019.1671310"
+}
+},
+{
+"id": "mencius-four-sprouts",
+"op": "basis",
+"map": {
+"confucian-mandate": "l",
+"xunzi-human-nature-bad": "t",
+"locke-property-consent": "l",
+"hume-is-ought-sentiment": "l",
+"ccp-performance-legitimacy": "t"
+}
+},
+{
+"id": "xunzi-human-nature-bad",
+"op": "basis",
+"map": {
+"mencius-four-sprouts": "t",
+"hobbes-state-of-nature": "l",
+"hanfei-two-handles": "l",
+"aristotle-golden-mean": "o"
+}
+},
+{
+"id": "confucius-rectification-of-names",
+"op": "basis",
+"map": {
+"confucian-mandate": "t",
+"austin-performative-utterances": "o",
+"stone-polis-paradox": "o",
+"hacking-looping-kinds": "w"
+}
+},
+{
+"id": "obrien-li-rightful-resistance",
+"op": "basis",
+"map": {
+"lieberthal-fragmented-authoritarianism": "l",
+"nathan-authoritarian-resilience": "l",
+"mencius-four-sprouts": "o",
+"havel-power-of-the-powerless": "o"
+}
+},
+{
+"id": "heilmann-experimentation-under-hierarchy",
+"op": "basis",
+"map": {
+"deng-pragmatism": "t",
+"incrementalism": "o",
+"maoism-mass-line": "t",
+"sabatier-implementation": "o"
+}
+},
+{
+"id": "king-pan-roberts-censorship",
+"op": "basis",
+"map": {
+"olson-collective-action": "l",
+"spin-dictators": "l",
+"nathan-authoritarian-resilience": "o",
+"noelle-neumann-spiral-of-silence": "o"
+}
+},
+{
+"id": "wang-never-forget-humiliation",
+"op": "basis",
+"map": {
+"halbwachs-collective-memory": "l",
+"mitzen-ontological-security": "o",
+"anderson-imagined-communities": "l",
+"ccp-performance-legitimacy": "o",
+"china-ideology-xi": "o"
+}
+},
+{
+"id": "kuik-hedging",
+"op": "basis",
+"map": {
+"small-state-shelter": "o",
+"waltz-structural-realism": "t",
+"kang-tributary-hierarchy": "l",
+"putnam-two-level-games": "o"
+}
+},
+{
+"id": "weber-verstehen-ideal-type",
+"op": "basis",
+"map": {
+"weber-ideal-bureaucracy": "t",
+"geertz-thick-description": "t",
+"interpretive-research": "t",
+"kkv-designing-social-inquiry": "o"
+}
+},
+{
+"id": "winch-idea-of-social-science",
+"op": "basis",
+"map": {
+"wittgenstein-language-games": "t",
+"wittgenstein-rule-following": "t",
+"geertz-thick-description": "l",
+"kkv-designing-social-inquiry": "o",
+"wittgenstein-ethics-forms-of-life": "l"
+}
+},
+{
+"id": "taylor-interpretation",
+"op": "basis",
+"map": {
+"interpretive-research": "t",
+"kkv-designing-social-inquiry": "l",
+"winch-idea-of-social-science": "l",
+"hegel-ethical-life": "l"
+}
+},
+{
+"id": "flyvbjerg-case-study",
+"op": "basis",
+"map": {
+"kkv-designing-social-inquiry": "l",
+"popper-falsification": "t",
+"aristotle-golden-mean": "t",
+"geertz-thick-description": "l"
+}
+},
+{
+"id": "george-bennett-process-tracing",
+"op": "basis",
+"map": {
+"kkv-designing-social-inquiry": "t",
+"flyvbjerg-case-study": "o",
+"hume-problem-of-induction": "t",
+"interpretive-research": "o"
+}
+},
+{
+"id": "sartori-concept-stretching",
+"op": "basis",
+"map": {
+"levitsky-way-competitive-authoritarianism": "t",
+"dahl-polyarchy": "o",
+"wittgenstein-language-games": "l",
+"mudde-populist-zeitgeist": "t"
+}
+},
+{
+"id": "braun-clarke-thematic-analysis",
+"op": "basis",
+"map": {
+"glaser-strauss-grounded-theory": "t",
+"interpretive-research": "o",
+"geertz-thick-description": "o",
+"kvale-miner-and-traveller": "o"
+}
+},
+{
+"id": "kvale-miner-and-traveller",
+"op": "basis",
+"map": {
+"interpretive-research": "o",
+"kkv-designing-social-inquiry": "o",
+"braun-clarke-thematic-analysis": "o",
+"freire-banking-education": "o"
+}
+},
+{
+"id": "hacking-looping-kinds",
+"op": "basis",
+"map": {
+"foucault-power-is-productive": "t",
+"brubaker-groupism": "o",
+"schneider-ingram-target-populations": "o",
+"butler-performativity": "o"
+}
+},
+{
+"id": "searle-institutional-facts",
+"op": "basis",
+"map": {
+"austin-performative-utterances": "t",
+"stone-polis-paradox": "o",
+"wendt-anarchy-social-construction": "t",
+"berger-luckmann-social-construction": "l",
+"anderson-imagined-communities": "o"
+}
+},
+{
+"id": "ricoeur-hermeneutics-of-suspicion",
+"op": "basis",
+"map": {
+"nietzsche-master-slave-morality": "t",
+"marx-historical-materialism": "t",
+"freud-unconscious": "t",
+"geertz-thick-description": "o",
+"lukes-three-faces-of-power": "o"
+}
+},
+{
+"id": "veblen-conspicuous-consumption",
+"op": "src",
+"to": "bourdieu-habitus-distinction",
+"src": {
+"name": "Trigg (2001). Veblen, Bourdieu, and conspicuous consumption. Journal of Economic Issues.",
+"url": "https://doi.org/10.1080/00213624.2001.11506342"
+}
+},
+{
+"id": "veblen-conspicuous-consumption",
+"op": "basis",
+"map": {
+"bourdieu-habitus-distinction": "l",
+"smith-invisible-hand": "o",
+"bernays-engineering-consent": "o",
+"epicurus-ataraxia": "w"
+}
+},
+{
+"id": "hardin-tragedy-of-the-commons",
+"op": "basis",
+"map": {
+"ostrom-governing-commons": "t",
+"prisoners-dilemma": "l",
+"olson-collective-action": "l",
+"hobbes-state-of-nature": "l"
+}
+},
+{
+"id": "akerlof-market-for-lemons",
+"op": "basis",
+"map": {
+"hayek-knowledge-problem": "o",
+"coase-transaction-costs": "o",
+"smith-invisible-hand": "o",
+"veblen-conspicuous-consumption": "w"
+}
+},
+{
+"id": "hirschman-exit-voice-loyalty",
+"op": "basis",
+"map": {
+"npm-steer-not-row": "l",
+"olson-collective-action": "t",
+"obrien-li-rightful-resistance": "o",
+"putnam-social-capital": "o"
+}
+},
+{
+"id": "acemoglu-robinson-inclusive-institutions",
+"op": "basis",
+"map": {
+"lipset-social-requisites": "t",
+"pierson-path-dependence": "o",
+"deng-pragmatism": "t",
+"olson-collective-action": "o",
+"milanovic-global-inequality": "o"
+}
+},
+{
+"id": "minsky-financial-instability",
+"op": "basis",
+"map": {
+"keynes-effective-demand": "t",
+"fama-efficient-markets": "l",
+"kelly-criterion": "w",
+"taleb-black-swan": "o"
+}
+},
+{
+"id": "keynes-beauty-contest",
+"op": "basis",
+"map": {
+"keynes-effective-demand": "t",
+"fama-efficient-markets": "l",
+"schelling-commitment": "o",
+"knight-risk-and-uncertainty": "l",
+"minsky-financial-instability": "t"
+}
+},
+{
+"id": "fama-efficient-markets",
+"op": "basis",
+"map": {
+"hayek-knowledge-problem": "l",
+"kahneman-tversky-prospect-theory": "l",
+"kelly-criterion": "o",
+"markowitz-diversification": "l"
+}
+},
+{
+"id": "markowitz-diversification",
+"op": "basis",
+"map": {
+"kelly-criterion": "l",
+"taleb-black-swan": "t",
+"fama-efficient-markets": "l",
+"bernoulli-st-petersburg": "l"
+}
+},
+{
+"id": "bacon-idols-of-the-mind",
+"op": "basis",
+"map": {
+"kahneman-tversky-prospect-theory": "o",
+"plato-cave-allegory": "t",
+"wittgenstein-language-games": "o",
+"popper-falsification": "t"
+}
+},
+{
+"id": "sextus-suspension-of-judgement",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "l",
+"socratic-ignorance": "l",
+"epictetus-dichotomy-of-control": "l",
+"hume-problem-of-induction": "t"
+}
+},
+{
+"id": "peirce-fixation-of-belief",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "t",
+"interpretive-research": "t",
+"popper-falsification": "l",
+"peters-zombie-ideas": "w"
+}
+},
+{
+"id": "wittgenstein-on-certainty",
+"op": "rewhy",
+"to": "kuhn-paradigm-shifts",
+"why": "Kuhn knew Wittgenstein's later philosophy and uses family resemblance in Structure. On Certainty came out in 1969, after Structure, so the world-picture likeness is a parallel, not a source."
+},
+{
+"id": "wittgenstein-on-certainty",
+"op": "src",
+"to": "kuhn-paradigm-shifts",
+"src": {
+"name": "Kindi (2026). Kuhn's readings and misreadings of Wittgenstein. Perspectives on Science.",
+"url": "https://doi.org/10.1162/posc.a.591"
+}
+},
+{
+"id": "wittgenstein-on-certainty",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "l",
+"wittgenstein-language-games": "t",
+"kuhn-paradigm-shifts": "l",
+"quine-web-of-belief": "l",
+"wittgenstein-ethics-forms-of-life": "t"
+}
+},
+{
+"id": "ayer-verification-principle",
+"op": "basis",
+"map": {
+"hume-problem-of-induction": "t",
+"wittgenstein-picture-theory": "t",
+"popper-falsification": "t",
+"quine-web-of-belief": "t",
+"hume-is-ought-sentiment": "l"
+}
+},
+{
+"id": "goodman-new-riddle-of-induction",
+"op": "basis",
+"map": {
+"hume-problem-of-induction": "t",
+"wittgenstein-rule-following": "l",
+"rawls-veil-of-ignorance": "t"
+}
+},
+{
+"id": "rorty-mirror-of-nature",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "t",
+"quine-web-of-belief": "t",
+"wittgenstein-language-games": "t",
+"kuhn-paradigm-shifts": "t",
+"pojman-against-relativism": "o"
+}
+},
+{
+"id": "fricker-epistemic-injustice",
+"op": "basis",
+"map": {
+"crenshaw-intersectionality": "o",
+"foucault-power-is-productive": "t",
+"aaldering-leader-stereotypes": "o",
+"langton-silencing": "t"
+}
+},
+{
+"id": "kruger-dunning-effect",
+"op": "basis",
+"map": {
+"socratic-ignorance": "o",
+"kahneman-tversky-prospect-theory": "o",
+"tetlock-foxes-and-hedgehogs": "o",
+"peters-zombie-ideas": "w"
+}
+},
+{
+"id": "bloor-strong-programme",
+"op": "basis",
+"map": {
+"kuhn-paradigm-shifts": "t",
+"wittgenstein-rule-following": "t",
+"popper-falsification": "l",
+"pojman-against-relativism": "o"
+}
+},
+{
+"id": "cialdini-influence",
+"op": "basis",
+"map": {
+"aristotle-rhetoric": "o",
+"kahneman-tversky-prospect-theory": "o",
+"bernays-engineering-consent": "o",
+"simon-bounded-rationality": "o"
+}
+},
+{
+"id": "festinger-cognitive-dissonance",
+"op": "basis",
+"map": {
+"cialdini-influence": "t",
+"peters-zombie-ideas": "w",
+"havel-power-of-the-powerless": "o",
+"quine-web-of-belief": "w"
+}
+},
+{
+"id": "mccombs-shaw-agenda-setting",
+"op": "basis",
+"map": {
+"cobb-elder-agendas": "l",
+"lippmann-pseudo-environment": "t",
+"lukes-three-faces-of-power": "o",
+"herman-chomsky-propaganda-model": "o"
+}
+},
+{
+"id": "entman-framing",
+"op": "basis",
+"map": {
+"kahneman-tversky-prospect-theory": "t",
+"stone-polis-paradox": "o",
+"copenhagen-securitization": "l",
+"mccombs-shaw-agenda-setting": "t"
+}
+},
+{
+"id": "noelle-neumann-spiral-of-silence",
+"op": "basis",
+"map": {
+"tocqueville-tyranny-majority": "t",
+"havel-power-of-the-powerless": "o",
+"mill-harm-principle": "o",
+"nguyen-echo-chambers": "o"
+}
+},
+{
+"id": "hall-encoding-decoding",
+"op": "basis",
+"map": {
+"gramsci-hegemony": "t",
+"herman-chomsky-propaganda-model": "o",
+"debord-society-of-the-spectacle": "o",
+"barthes-mythologies": "t"
+}
+},
+{
+"id": "barthes-mythologies",
+"op": "basis",
+"map": {
+"saussure-arbitrary-sign": "t",
+"marx-commodity-fetishism": "l",
+"bernays-engineering-consent": "o",
+"gramsci-hegemony": "o"
+}
+},
+{
+"id": "zuboff-surveillance-capitalism",
+"op": "basis",
+"map": {
+"foucault-panopticon": "t",
+"han-psychopolitics": "o",
+"thaler-sunstein-nudge": "t",
+"marx-alienation": "l",
+"deleuze-societies-of-control": "o"
+}
+},
+{
+"id": "arendt-truth-and-politics",
+"op": "basis",
+"map": {
+"arendt-action-plurality": "t",
+"spin-dictators": "o",
+"lippmann-pseudo-environment": "o",
+"frankfurt-on-bullshit": "o",
+"havel-power-of-the-powerless": "o"
+}
+},
+{
+"id": "frankfurt-on-bullshit",
+"op": "basis",
+"map": {
+"arendt-truth-and-politics": "o",
+"socratic-ignorance": "o",
+"austin-performative-utterances": "o",
+"mcconnell-placebo-policy": "w"
+}
+},
+{
+"id": "nguyen-echo-chambers",
+"op": "basis",
+"map": {
+"lippmann-pseudo-environment": "o",
+"ging-manosphere": "o",
+"fricker-epistemic-injustice": "l",
+"descartes-method-of-doubt": "t"
+}
+},
+{
+"id": "von-neumann-minimax",
+"op": "basis",
+"map": {
+"nash-equilibrium": "t",
+"kahneman-tversky-prospect-theory": "t",
+"schelling-commitment": "t",
+"bernoulli-st-petersburg": "t"
+}
+},
+{
+"id": "nash-equilibrium",
+"op": "basis",
+"map": {
+"prisoners-dilemma": "l",
+"schelling-commitment": "t",
+"przeworski-losers-consent": "l",
+"waltz-structural-realism": "o"
+}
+},
+{
+"id": "stag-hunt",
+"op": "basis",
+"map": {
+"rousseau-general-will": "t",
+"prisoners-dilemma": "l",
+"putnam-social-capital": "o",
+"hobbes-state-of-nature": "l"
+}
+},
+{
+"id": "bernoulli-st-petersburg",
+"op": "basis",
+"map": {
+"kelly-criterion": "l",
+"kahneman-tversky-prospect-theory": "t",
+"von-neumann-minimax": "t",
+"singer-drowning-child": "o"
+}
+},
+{
+"id": "knight-risk-and-uncertainty",
+"op": "basis",
+"map": {
+"kelly-criterion": "o",
+"taleb-black-swan": "t",
+"keynes-beauty-contest": "l",
+"simon-bounded-rationality": "o"
+}
+},
+{
+"id": "taleb-black-swan",
+"op": "basis",
+"map": {
+"hume-problem-of-induction": "t",
+"popper-falsification": "t",
+"kelly-criterion": "l",
+"markowitz-diversification": "t",
+"machiavelli-virtu-fortuna": "w"
+}
+},
+{
+"id": "tetlock-foxes-and-hedgehogs",
+"op": "basis",
+"map": {
+"socratic-ignorance": "o",
+"kahneman-tversky-prospect-theory": "t",
+"bayes-theorem": "t",
+"lakatos-research-programmes": "l"
+}
+},
+{
+"id": "gigerenzer-fast-and-frugal",
+"op": "basis",
+"map": {
+"simon-bounded-rationality": "t",
+"kahneman-tversky-prospect-theory": "t",
+"cialdini-influence": "o",
+"scott-seeing-like-a-state": "o"
+}
+},
+{
+"id": "bayes-theorem",
+"op": "basis",
+"map": {
+"hume-problem-of-induction": "l",
+"kahneman-tversky-prospect-theory": "t",
+"kelly-criterion": "o",
+"popper-falsification": "t",
+"ramsey-dutch-book": "l"
+}
+},
+{
+"id": "ramsey-dutch-book",
+"op": "basis",
+"map": {
+"bayes-theorem": "l",
+"kelly-criterion": "o",
+"von-neumann-minimax": "l",
+"knight-risk-and-uncertainty": "l"
+}
+},
+{
+"id": "ryle-ghost-in-the-machine",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "t",
+"wittgenstein-private-language": "l",
+"geertz-thick-description": "t",
+"searle-chinese-room": "o"
+}
+},
+{
+"id": "turing-imitation-game",
+"op": "basis",
+"map": {
+"searle-chinese-room": "t",
+"ryle-ghost-in-the-machine": "l",
+"wittgenstein-language-games": "l",
+"nagel-what-is-it-like-to-be-a-bat": "o"
+}
+},
+{
+"id": "searle-chinese-room",
+"op": "basis",
+"map": {
+"turing-imitation-game": "t",
+"wittgenstein-rule-following": "o",
+"searle-institutional-facts": "o",
+"chalmers-hard-problem": "l"
+}
+},
+{
+"id": "nagel-what-is-it-like-to-be-a-bat",
+"op": "basis",
+"map": {
+"chalmers-hard-problem": "t",
+"nagel-moral-luck": "l",
+"geertz-thick-description": "w",
+"ryle-ghost-in-the-machine": "o"
+}
+},
+{
+"id": "chalmers-hard-problem",
+"op": "basis",
+"map": {
+"nagel-what-is-it-like-to-be-a-bat": "t",
+"descartes-method-of-doubt": "o",
+"searle-chinese-room": "o",
+"clark-chalmers-extended-mind": "t"
+}
+},
+{
+"id": "clark-chalmers-extended-mind",
+"op": "basis",
+"map": {
+"putnam-twin-earth": "t",
+"ryle-ghost-in-the-machine": "o",
+"mcluhan-medium-is-the-message": "o",
+"zuboff-surveillance-capitalism": "w"
+}
+},
+{
+"id": "hume-bundle-self",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "l",
+"buddha-no-self": "l",
+"parfit-personal-identity": "t",
+"macintyre-narrative-self": "t"
+}
+},
+{
+"id": "parfit-personal-identity",
+"op": "basis",
+"map": {
+"hume-bundle-self": "t",
+"buddha-no-self": "t",
+"rawls-veil-of-ignorance": "t",
+"ship-of-theseus": "l"
+}
+},
+{
+"id": "strawson-reactive-attitudes",
+"op": "src",
+"to": "amery-resentments",
+"src": {
+"name": "Brudholm (2008). Resentment's virtue: Jean Amery and the refusal to forgive. Temple University Press.",
+"url": "https://openalex.org/W2798555300"
+}
+},
+{
+"id": "strawson-reactive-attitudes",
+"op": "src",
+"to": "wittgenstein-on-certainty",
+"src": {
+"name": "Hyman & Thorne (Eds.) (2025). Scepticism and naturalism: Hume, Wittgenstein, Strawson. Brill.",
+"url": "https://doi.org/10.1163/9789004732889"
+}
+},
+{
+"id": "strawson-reactive-attitudes",
+"op": "src",
+"to": "hume-is-ought-sentiment",
+"src": {
+"name": "Hyman & Thorne (Eds.) (2025). Scepticism and naturalism: Hume, Wittgenstein, Strawson. Brill.",
+"url": "https://doi.org/10.1163/9789004732889"
+}
+},
+{
+"id": "strawson-reactive-attitudes",
+"op": "basis",
+"map": {
+"nagel-moral-luck": "l",
+"amery-resentments": "l",
+"wittgenstein-on-certainty": "l",
+"hume-is-ought-sentiment": "l"
+}
+},
+{
+"id": "wittgenstein-private-language",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "l",
+"wittgenstein-language-games": "t",
+"wittgenstein-rule-following": "t",
+"nagel-what-is-it-like-to-be-a-bat": "l"
+}
+},
+{
+"id": "freud-unconscious",
+"op": "basis",
+"map": {
+"bernays-engineering-consent": "t",
+"ricoeur-hermeneutics-of-suspicion": "t",
+"popper-falsification": "t",
+"nietzsche-master-slave-morality": "l",
+"descartes-method-of-doubt": "l"
+}
+},
+{
+"id": "russell-theory-of-descriptions",
+"op": "basis",
+"map": {
+"frege-sense-reference": "t",
+"kripke-rigid-designation": "t",
+"donnellan-referential-attributive": "t",
+"arrow-impossibility": "w"
+}
+},
+{
+"id": "donnellan-referential-attributive",
+"op": "basis",
+"map": {
+"russell-theory-of-descriptions": "t",
+"kripke-rigid-designation": "t",
+"frege-sense-reference": "o",
+"grice-implicature": "l"
+}
+},
+{
+"id": "putnam-twin-earth",
+"op": "basis",
+"map": {
+"kripke-rigid-designation": "t",
+"frege-sense-reference": "t",
+"clark-chalmers-extended-mind": "t",
+"wittgenstein-language-games": "o"
+}
+},
+{
+"id": "wittgenstein-picture-theory",
+"op": "src",
+"to": "nagarjuna-emptiness",
+"src": {
+"name": "Anderson (1985). Wittgenstein and Nagarjuna's paradox. Philosophy East and West.",
+"url": "https://doi.org/10.2307/1399048"
+}
+},
+{
+"id": "wittgenstein-picture-theory",
+"op": "basis",
+"map": {
+"wittgenstein-language-games": "t",
+"wittgenstein-ethics-forms-of-life": "t",
+"frege-sense-reference": "t",
+"ayer-verification-principle": "t",
+"nagarjuna-emptiness": "l"
+}
+},
+{
+"id": "wittgenstein-rule-following",
+"op": "src",
+"to": "hart-rule-of-recognition",
+"src": {
+"name": "Bix (2019). Waismann, Wittgenstein, Hart, and beyond: The developing idea of 'open texture' of language and law. Springer.",
+"url": "https://doi.org/10.1007/978-3-030-25008-9_11"
+}
+},
+{
+"id": "wittgenstein-rule-following",
+"op": "basis",
+"map": {
+"wittgenstein-language-games": "t",
+"hart-rule-of-recognition": "l",
+"zacka-street-level-moral-agency": "o",
+"goodman-new-riddle-of-induction": "l",
+"winch-idea-of-social-science": "t"
+}
+},
+{
+"id": "grice-implicature",
+"op": "basis",
+"map": {
+"austin-performative-utterances": "l",
+"frankfurt-on-bullshit": "o",
+"aristotle-rhetoric": "o",
+"spin-dictators": "w"
+}
+},
+{
+"id": "quine-gavagai",
+"op": "basis",
+"map": {
+"quine-web-of-belief": "t",
+"frege-sense-reference": "l",
+"geertz-thick-description": "o",
+"wittgenstein-rule-following": "l",
+"kripke-rigid-designation": "l"
+}
+},
+{
+"id": "saussure-arbitrary-sign",
+"op": "basis",
+"map": {
+"barthes-mythologies": "t",
+"derrida-differance": "t",
+"wittgenstein-language-games": "l",
+"frege-sense-reference": "o"
+}
+},
+{
+"id": "derrida-differance",
+"op": "basis",
+"map": {
+"saussure-arbitrary-sign": "t",
+"butler-performativity": "t",
+"austin-performative-utterances": "t",
+"wittgenstein-language-games": "l"
+}
+},
+{
+"id": "langton-silencing",
+"op": "basis",
+"map": {
+"austin-performative-utterances": "t",
+"fricker-epistemic-injustice": "t",
+"mill-harm-principle": "l",
+"butler-performativity": "t"
+}
+},
+{
+"id": "kierkegaard-leap-of-faith",
+"op": "basis",
+"map": {
+"hegel-ethical-life": "t",
+"kant-categorical-imperative": "l",
+"plato-euthyphro-dilemma": "l",
+"williams-integrity": "o",
+"camus-absurd": "t"
+}
+},
+{
+"id": "nietzsche-death-of-god",
+"op": "rewhy",
+"to": "weber-disenchantment",
+"why": "Weber's disenchanted world of warring values is often read as the sociological sequel; the extent of Nietzsche's influence on Weber is disputed."
+},
+{
+"id": "nietzsche-death-of-god",
+"op": "src",
+"to": "weber-disenchantment",
+"src": {
+"name": "Fleury (2005). Max Weber sur les traces de Nietzsche? Revue Française de Sociologie.",
+"url": "https://doi.org/10.3917/rfs.464.0807"
+}
+},
+{
+"id": "nietzsche-death-of-god",
+"op": "basis",
+"map": {
+"nietzsche-master-slave-morality": "l",
+"weber-disenchantment": "l",
+"anscombe-modern-moral-philosophy": "o",
+"macintyre-narrative-self": "t",
+"camus-absurd": "t"
+}
+},
+{
+"id": "nietzsche-eternal-recurrence",
+"op": "basis",
+"map": {
+"epictetus-dichotomy-of-control": "l",
+"marcus-aurelius-view-from-above": "l",
+"camus-absurd": "l",
+"seneca-shortness-of-life": "o"
+}
+},
+{
+"id": "nietzsche-perspectivism",
+"op": "basis",
+"map": {
+"nietzsche-master-slave-morality": "t",
+"foucault-power-is-productive": "t",
+"cox-theory-is-for-someone": "o",
+"interpretive-research": "o",
+"plato-theory-of-forms": "t"
+}
+},
+{
+"id": "heidegger-being-toward-death",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "t",
+"tocqueville-tyranny-majority": "w",
+"seneca-shortness-of-life": "o",
+"han-psychopolitics": "t",
+"sartre-existence-precedes-essence": "t"
+}
+},
+{
+"id": "heidegger-enframing",
+"op": "basis",
+"map": {
+"weber-disenchantment": "l",
+"mcluhan-medium-is-the-message": "o",
+"zuboff-surveillance-capitalism": "o",
+"scott-seeing-like-a-state": "o",
+"adorno-horkheimer-culture-industry": "l"
+}
+},
+{
+"id": "sartre-existence-precedes-essence",
+"op": "basis",
+"map": {
+"aristotle-eudaimonia-function": "l",
+"beauvoir-woman-as-other": "t",
+"kant-categorical-imperative": "t",
+"nagel-moral-luck": "o",
+"sandel-unencumbered-self": "o"
+}
+},
+{
+"id": "sartre-bad-faith",
+"op": "basis",
+"map": {
+"goffman-presentation-of-self": "t",
+"foucault-panopticon": "o",
+"bartky-disciplined-body": "l",
+"butler-performativity": "o",
+"beauvoir-woman-as-other": "t"
+}
+},
+{
+"id": "camus-absurd",
+"op": "basis",
+"map": {
+"kierkegaard-leap-of-faith": "t",
+"nietzsche-death-of-god": "t",
+"epictetus-dichotomy-of-control": "o",
+"frankl-will-to-meaning": "o"
+}
+},
+{
+"id": "levinas-face-of-the-other",
+"op": "basis",
+"map": {
+"heidegger-being-toward-death": "t",
+"murdoch-attention": "o",
+"sartre-bad-faith": "l",
+"arendt-banality-of-evil": "w",
+"zacka-street-level-moral-agency": "o"
+}
+},
+{
+"id": "frankl-will-to-meaning",
+"op": "basis",
+"map": {
+"epictetus-dichotomy-of-control": "o",
+"nietzsche-eternal-recurrence": "t",
+"amery-resentments": "o",
+"camus-absurd": "o"
+}
+},
+{
+"id": "marx-alienation",
+"op": "basis",
+"map": {
+"hegel-master-slave": "t",
+"aristotle-eudaimonia-function": "l",
+"han-psychopolitics": "t",
+"williams-integrity": "o",
+"weber-kafka-iron-cage": "l"
+}
+},
+{
+"id": "marx-historical-materialism",
+"op": "basis",
+"map": {
+"hegel-ethical-life": "t",
+"weber-protestant-ethic": "l",
+"gramsci-hegemony": "t",
+"acemoglu-robinson-inclusive-institutions": "o",
+"milanovic-global-inequality": "t"
+}
+},
+{
+"id": "marx-commodity-fetishism",
+"op": "basis",
+"map": {
+"smith-invisible-hand": "t",
+"debord-society-of-the-spectacle": "t",
+"barthes-mythologies": "l",
+"veblen-conspicuous-consumption": "o",
+"searle-institutional-facts": "o"
+}
+},
+{
+"id": "gramsci-hegemony",
+"op": "basis",
+"map": {
+"marx-historical-materialism": "t",
+"machiavelli-virtu-fortuna": "t",
+"connell-hegemonic-masculinity": "t",
+"herman-chomsky-propaganda-model": "o",
+"putnam-social-capital": "o"
+}
+},
+{
+"id": "adorno-horkheimer-culture-industry",
+"op": "basis",
+"map": {
+"benjamin-aura-reproduction": "t",
+"weber-disenchantment": "t",
+"hall-encoding-decoding": "l",
+"bernays-engineering-consent": "o",
+"han-psychopolitics": "o"
+}
+},
+{
+"id": "althusser-interpellation",
+"op": "basis",
+"map": {
+"gramsci-hegemony": "t",
+"butler-performativity": "t",
+"freire-banking-education": "o",
+"foucault-power-is-productive": "l",
+"cialdini-influence": "w"
+}
+},
+{
+"id": "foucault-power-is-productive",
+"op": "src",
+"to": "lukes-three-faces-of-power",
+"src": {
+"name": "Digeser (1992). The fourth face of power. The Journal of Politics.",
+"url": "https://doi.org/10.2307/2132105"
+}
+},
+{
+"id": "foucault-power-is-productive",
+"op": "basis",
+"map": {
+"foucault-panopticon": "t",
+"hobbes-state-of-nature": "t",
+"butler-performativity": "t",
+"han-psychopolitics": "t",
+"lukes-three-faces-of-power": "l"
+}
+},
+{
+"id": "foucault-biopower",
+"op": "basis",
+"map": {
+"foucault-panopticon": "t",
+"agamben-state-of-exception": "t",
+"scott-seeing-like-a-state": "l",
+"arendt-banality-of-evil": "o",
+"humanisation-of-security": "o"
+}
+},
+{
+"id": "foucault-governmentality",
+"op": "basis",
+"map": {
+"ball-terrors-of-performativity": "t",
+"npm-steer-not-row": "l",
+"jansen-meantime": "t",
+"han-psychopolitics": "t",
+"thaler-sunstein-nudge": "l"
+}
+},
+{
+"id": "foucault-discourse-episteme",
+"op": "basis",
+"map": {
+"kuhn-paradigm-shifts": "l",
+"said-orientalism": "t",
+"gupta-blurred-boundaries": "t",
+"skinner-meaning-in-context": "l",
+"wittgenstein-on-certainty": "o"
+}
+},
+{
+"id": "foucault-genealogy",
+"op": "basis",
+"map": {
+"nietzsche-master-slave-morality": "t",
+"foucault-panopticon": "t",
+"skinner-meaning-in-context": "l",
+"pierson-path-dependence": "w",
+"lugones-coloniality-gender": "o"
+}
+},
+{
+"id": "foucault-parrhesia",
+"op": "basis",
+"map": {
+"socratic-ignorance": "t",
+"havel-power-of-the-powerless": "o",
+"epictetus-dichotomy-of-control": "t",
+"arendt-truth-and-politics": "o",
+"foucault-power-is-productive": "t"
+}
+},
+{
+"id": "deleuze-societies-of-control",
+"op": "basis",
+"map": {
+"foucault-panopticon": "t",
+"han-psychopolitics": "t",
+"zuboff-surveillance-capitalism": "o",
+"ball-terrors-of-performativity": "o"
+}
+},
+{
+"id": "agamben-state-of-exception",
+"op": "basis",
+"map": {
+"schmitt-sovereign-exception": "t",
+"foucault-biopower": "t",
+"arendt-right-to-have-rights": "t",
+"copenhagen-securitization": "l",
+"lemkin-genocide": "w"
+}
+},
+{
+"id": "fanon-colonial-violence",
+"op": "src",
+"to": "arendt-action-plurality",
+"src": {
+"name": "Frazer & Hutchings (2008). On politics and violence: Arendt contra Fanon. Contemporary Political Theory.",
+"url": "https://doi.org/10.1057/palgrave.cpt.9300328"
+}
+},
+{
+"id": "fanon-colonial-violence",
+"op": "basis",
+"map": {
+"hegel-master-slave": "t",
+"race-world-order": "o",
+"arendt-action-plurality": "t",
+"gandhi-satyagraha": "l",
+"transitional-justice-dilemmas": "w"
+}
+},
+{
+"id": "said-orientalism",
+"op": "basis",
+"map": {
+"foucault-discourse-episteme": "t",
+"gramsci-hegemony": "t",
+"global-ir-regional-worlds": "l",
+"beauvoir-woman-as-other": "o",
+"race-world-order": "o"
+}
+},
+{
+"id": "du-bois-double-consciousness",
+"op": "basis",
+"map": {
+"sartre-bad-faith": "o",
+"hooks-margin-to-center": "o",
+"race-world-order": "l",
+"hegel-master-slave": "l",
+"crenshaw-intersectionality": "o"
+}
+},
+{
+"id": "durkheim-anomie",
+"op": "basis",
+"map": {
+"putnam-social-capital": "o",
+"epicurus-ataraxia": "w",
+"han-psychopolitics": "o",
+"brubaker-groupism": "o",
+"kkv-designing-social-inquiry": "w"
+}
+},
+{
+"id": "weber-protestant-ethic",
+"op": "basis",
+"map": {
+"marx-historical-materialism": "l",
+"weber-kafka-iron-cage": "t",
+"han-psychopolitics": "o",
+"seneca-shortness-of-life": "w",
+"weber-verstehen-ideal-type": "t"
+}
+},
+{
+"id": "weber-disenchantment",
+"op": "rewhy",
+"to": "nietzsche-death-of-god",
+"why": "Weber's warring gods are often read as what remains after the event Nietzsche announced; how far Nietzsche really shaped Weber is disputed."
+},
+{
+"id": "weber-disenchantment",
+"op": "src",
+"to": "nietzsche-death-of-god",
+"src": {
+"name": "Fleury (2005). Max Weber sur les traces de Nietzsche? Revue Française de Sociologie.",
+"url": "https://doi.org/10.3917/rfs.464.0807"
+}
+},
+{
+"id": "weber-disenchantment",
+"op": "basis",
+"map": {
+"nietzsche-death-of-god": "l",
+"hume-is-ought-sentiment": "l",
+"weber-politics-vocation": "t",
+"benjamin-aura-reproduction": "l",
+"macintyre-narrative-self": "t"
+}
+},
+{
+"id": "weber-three-types-of-authority",
+"op": "basis",
+"map": {
+"ccp-performance-legitimacy": "t",
+"weber-ideal-bureaucracy": "t",
+"moffitt-tormey-populism-style": "o",
+"michels-iron-law-of-oligarchy": "l",
+"confucian-mandate": "o"
+}
+},
+{
+"id": "goffman-presentation-of-self",
+"op": "basis",
+"map": {
+"sartre-bad-faith": "t",
+"butler-performativity": "l",
+"moffitt-tormey-populism-style": "l",
+"west-zimmerman-doing-gender": "t",
+"ball-terrors-of-performativity": "o"
+}
+},
+{
+"id": "berger-luckmann-social-construction",
+"op": "basis",
+"map": {
+"wendt-anarchy-social-construction": "t",
+"marx-commodity-fetishism": "t",
+"searle-institutional-facts": "l",
+"anderson-imagined-communities": "o",
+"burke-reflections": "w"
+}
+},
+{
+"id": "giddens-ontological-security",
+"op": "basis",
+"map": {
+"mitzen-ontological-security": "t",
+"macintyre-narrative-self": "o",
+"jansen-meantime": "o",
+"heidegger-being-toward-death": "l",
+"durkheim-anomie": "l"
+}
+},
+{
+"id": "bauman-modernity-and-holocaust",
+"op": "basis",
+"map": {
+"arendt-banality-of-evil": "t",
+"weber-ideal-bureaucracy": "t",
+"milgram-obedience": "t",
+"scott-seeing-like-a-state": "t",
+"mamdani-victims-become-killers": "o"
+}
+},
+{
+"id": "halbwachs-collective-memory",
+"op": "basis",
+"map": {
+"anderson-imagined-communities": "o",
+"transitional-justice-dilemmas": "o",
+"macintyre-narrative-self": "o",
+"gacaca-community-justice": "o",
+"durkheim-anomie": "t"
+}
+},
+{
+"id": "allport-contact-hypothesis",
+"op": "basis",
+"map": {
+"gacaca-community-justice": "o",
+"putnam-social-capital": "o",
+"brubaker-groupism": "o",
+"lijphart-consociationalism": "o",
+"clark-gacaca-justice-without-lawyers": "o"
+}
+},
+{
+"id": "milgram-obedience",
+"op": "basis",
+"map": {
+"arendt-banality-of-evil": "t",
+"bauman-modernity-and-holocaust": "t",
+"la-boetie-voluntary-servitude": "o",
+"zacka-street-level-moral-agency": "o",
+"nagel-moral-luck": "o"
+}
+},
+{
+"id": "bourdieu-habitus-distinction",
+"op": "src",
+"to": "veblen-conspicuous-consumption",
+"src": {
+"name": "Trigg (2001). Veblen, Bourdieu, and conspicuous consumption. Journal of Economic Issues.",
+"url": "https://doi.org/10.1080/00213624.2001.11506342"
+}
+},
+{
+"id": "bourdieu-habitus-distinction",
+"op": "basis",
+"map": {
+"veblen-conspicuous-consumption": "l",
+"hume-standard-of-taste": "o",
+"aristotle-golden-mean": "t",
+"erikson-feminine-ideals": "t",
+"freire-banking-education": "o",
+"lukes-three-faces-of-power": "l"
+}
+},
+{
+"id": "gellner-nations-and-nationalism",
+"op": "basis",
+"map": {
+"anderson-imagined-communities": "l",
+"brubaker-groupism": "l",
+"freire-banking-education": "w",
+"ibn-khaldun-asabiyya": "l",
+"wang-never-forget-humiliation": "o"
+}
+},
+{
+"id": "merton-self-fulfilling-prophecy",
+"op": "basis",
+"map": {
+"hacking-looping-kinds": "o",
+"jervis-security-dilemma": "o",
+"keynes-beauty-contest": "o",
+"wendt-anarchy-social-construction": "t",
+"minsky-financial-instability": "o"
+}
+},
+{
+"id": "plato-euthyphro-dilemma",
+"op": "basis",
+"map": {
+"socratic-ignorance": "t",
+"kierkegaard-leap-of-faith": "l",
+"wittgenstein-ethics-forms-of-life": "t",
+"hart-rule-of-recognition": "w"
+}
+},
+{
+"id": "anselm-ontological-argument",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "t",
+"hume-problem-of-induction": "l",
+"russell-theory-of-descriptions": "l",
+"aquinas-five-ways": "t"
+}
+},
+{
+"id": "aquinas-five-ways",
+"op": "basis",
+"map": {
+"aristotle-four-causes": "t",
+"ibn-rushd-decisive-treatise": "l",
+"radbruch-formula": "l",
+"hume-on-miracles": "l",
+"maimonides-negative-theology": "t"
+}
+},
+{
+"id": "pascal-wager",
+"op": "basis",
+"map": {
+"bernoulli-st-petersburg": "l",
+"kelly-criterion": "w",
+"ramsey-dutch-book": "l",
+"kierkegaard-leap-of-faith": "l",
+"peirce-fixation-of-belief": "o"
+}
+},
+{
+"id": "hume-on-miracles",
+"op": "basis",
+"map": {
+"hume-problem-of-induction": "l",
+"bayes-theorem": "l",
+"taleb-black-swan": "o",
+"fricker-epistemic-injustice": "o"
+}
+},
+{
+"id": "mackie-problem-of-evil",
+"op": "basis",
+"map": {
+"hume-on-miracles": "l",
+"leibniz-sufficient-reason": "l",
+"arendt-banality-of-evil": "w",
+"al-ghazali-occasionalism": "o"
+}
+},
+{
+"id": "feuerbach-projection",
+"op": "basis",
+"map": {
+"marx-alienation": "t",
+"marx-commodity-fetishism": "l",
+"nietzsche-death-of-god": "o",
+"freud-unconscious": "l",
+"hegel-master-slave": "t"
+}
+},
+{
+"id": "al-farabi-virtuous-city",
+"op": "basis",
+"map": {
+"plato-cave-allegory": "t",
+"ibn-rushd-decisive-treatise": "l",
+"confucian-mandate": "o",
+"ibn-khaldun-asabiyya": "o",
+"maimonides-negative-theology": "t"
+}
+},
+{
+"id": "ibn-sina-floating-man",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "l",
+"hume-bundle-self": "o",
+"aquinas-five-ways": "l",
+"al-ghazali-occasionalism": "t",
+"leibniz-sufficient-reason": "l"
+}
+},
+{
+"id": "al-ghazali-occasionalism",
+"op": "rewhy",
+"to": "hume-problem-of-induction",
+"why": "Often compared: both deny that we observe a necessary connection between cause and effect. Moad stresses the difference: al-Ghazali's denial serves occasionalism, which Hume rejects."
+},
+{
+"id": "al-ghazali-occasionalism",
+"op": "src",
+"to": "hume-problem-of-induction",
+"src": {
+"name": "Moad (2008). A significant difference between al-Ghazali and Hume on causation. Journal of Islamic Philosophy.",
+"url": "https://doi.org/10.5840/islamicphil200833"
+}
+},
+{
+"id": "al-ghazali-occasionalism",
+"op": "src",
+"to": "descartes-method-of-doubt",
+"src": {
+"name": "Akdogan (2003). Ghazali, Descartes, and Hume: The genealogy of some philosophical ideas. Islamic Studies.",
+"url": "https://doi.org/10.52541/isiri.v42i3.4833"
+}
+},
+{
+"id": "al-ghazali-occasionalism",
+"op": "basis",
+"map": {
+"hume-problem-of-induction": "l",
+"ibn-rushd-decisive-treatise": "t",
+"descartes-method-of-doubt": "l",
+"aristotle-four-causes": "t",
+"hume-on-miracles": "o"
+}
+},
+{
+"id": "ibn-rushd-decisive-treatise",
+"op": "basis",
+"map": {
+"al-ghazali-occasionalism": "t",
+"aristotle-rhetoric": "t",
+"aquinas-five-ways": "t",
+"rawls-overlapping-consensus": "w",
+"plato-cave-allegory": "o"
+}
+},
+{
+"id": "maimonides-negative-theology",
+"op": "basis",
+"map": {
+"ibn-rushd-decisive-treatise": "l",
+"wittgenstein-picture-theory": "o",
+"al-farabi-virtuous-city": "t",
+"aristotle-four-causes": "t",
+"russell-theory-of-descriptions": "w"
+}
+},
+{
+"id": "augustine-two-cities",
+"op": "basis",
+"map": {
+"plato-cave-philosopher-kings": "o",
+"hobbes-state-of-nature": "o",
+"schmitt-sovereign-exception": "o",
+"arendt-action-plurality": "t",
+"machiavelli-virtu-fortuna": "l"
+}
+},
+{
+"id": "hart-rule-of-recognition",
+"op": "src",
+"to": "fuller-inner-morality-of-law",
+"src": {
+"name": "Fuller (1958). Positivism and fidelity to law: A reply to Professor Hart. Harvard Law Review.",
+"url": "https://doi.org/10.2307/1338226"
+}
+},
+{
+"id": "hart-rule-of-recognition",
+"op": "rewhy",
+"to": "wittgenstein-rule-following",
+"why": "Hart's internal point of view and 'open texture' draw on the Oxford philosophy of rules of his day; open texture came to him through Waismann's use of Wittgenstein."
+},
+{
+"id": "hart-rule-of-recognition",
+"op": "src",
+"to": "wittgenstein-rule-following",
+"src": {
+"name": "Bix (2019). Waismann, Wittgenstein, Hart, and beyond: The developing idea of 'open texture' of language and law. Springer.",
+"url": "https://doi.org/10.1007/978-3-030-25008-9_11"
+}
+},
+{
+"id": "hart-rule-of-recognition",
+"op": "basis",
+"map": {
+"fuller-inner-morality-of-law": "t",
+"wittgenstein-rule-following": "l",
+"radbruch-formula": "t",
+"dworkin-rights-as-trumps": "t",
+"searle-institutional-facts": "o"
+}
+},
+{
+"id": "fuller-inner-morality-of-law",
+"op": "src",
+"to": "hart-rule-of-recognition",
+"src": {
+"name": "Fuller (1958). Positivism and fidelity to law: A reply to Professor Hart. Harvard Law Review.",
+"url": "https://doi.org/10.2307/1338226"
+}
+},
+{
+"id": "fuller-inner-morality-of-law",
+"op": "basis",
+"map": {
+"hart-rule-of-recognition": "t",
+"radbruch-formula": "t",
+"hanfei-two-handles": "o",
+"pettit-non-domination": "o",
+"levitsky-way-competitive-authoritarianism": "w"
+}
+},
+{
+"id": "radbruch-formula",
+"op": "basis",
+"map": {
+"hart-rule-of-recognition": "t",
+"transitional-justice-dilemmas": "l",
+"arendt-banality-of-evil": "o",
+"aquinas-five-ways": "l",
+"fuller-inner-morality-of-law": "t"
+}
+},
+{
+"id": "dworkin-rights-as-trumps",
+"op": "basis",
+"map": {
+"hart-rule-of-recognition": "t",
+"ignatieff-rights-idolatry": "t",
+"bentham-felicific-calculus": "t",
+"rawls-veil-of-ignorance": "l",
+"tocqueville-tyranny-majority": "o"
+}
+},
+{
+"id": "beccaria-crimes-and-punishments",
+"op": "basis",
+"map": {
+"bentham-felicific-calculus": "t",
+"foucault-panopticon": "t",
+"hobbes-state-of-nature": "l",
+"christie-conflicts-as-property": "o",
+"gacaca-community-justice": "w"
+}
+},
+{
+"id": "christie-conflicts-as-property",
+"op": "basis",
+"map": {
+"gacaca-community-justice": "o",
+"clark-gacaca-justice-without-lawyers": "o",
+"ostrom-governing-commons": "o",
+"weber-ideal-bureaucracy": "o",
+"tutu-ubuntu": "l"
+}
+},
+{
+"id": "lemkin-genocide",
+"op": "basis",
+"map": {
+"brubaker-groupism": "o",
+"humanisation-of-security": "l",
+"gacaca-community-justice": "o",
+"arendt-banality-of-evil": "o",
+"mamdani-victims-become-killers": "o"
+}
+},
+{
+"id": "jaspers-question-of-guilt",
+"op": "basis",
+"map": {
+"arendt-banality-of-evil": "t",
+"macintyre-narrative-self": "o",
+"gacaca-community-justice": "o",
+"transitional-justice-dilemmas": "l",
+"nagel-moral-luck": "o"
+}
+},
+{
+"id": "arendt-right-to-have-rights",
+"op": "basis",
+"map": {
+"ignatieff-rights-idolatry": "o",
+"arendt-action-plurality": "t",
+"agamben-state-of-exception": "t",
+"milanovic-global-inequality": "w",
+"humanisation-of-security": "o"
+}
+},
+{
+"id": "teitel-transitional-justice-genealogy",
+"op": "basis",
+"map": {
+"transitional-justice-dilemmas": "o",
+"gacaca-community-justice": "o",
+"finnemore-sikkink-norm-cascade": "l",
+"justice-as-peace": "o",
+"foucault-genealogy": "w"
+}
+},
+{
+"id": "mamdani-victims-become-killers",
+"op": "basis",
+"map": {
+"gacaca-community-justice": "o",
+"brubaker-groupism": "o",
+"lugones-coloniality-gender": "o",
+"fanon-colonial-violence": "t",
+"race-world-order": "o"
+}
+},
+{
+"id": "tutu-ubuntu",
+"op": "src",
+"to": "amery-resentments",
+"src": {
+"name": "Brudholm (2008). Resentment's virtue: Jean Amery and the refusal to forgive. Temple University Press.",
+"url": "https://openalex.org/W2798555300"
+}
+},
+{
+"id": "tutu-ubuntu",
+"op": "basis",
+"map": {
+"transitional-justice-dilemmas": "t",
+"amery-resentments": "l",
+"macintyre-narrative-self": "o",
+"gacaca-community-justice": "l",
+"christie-conflicts-as-property": "l"
+}
+},
+{
+"id": "amery-resentments",
+"op": "src",
+"to": "tutu-ubuntu",
+"src": {
+"name": "Brudholm (2008). Resentment's virtue: Jean Amery and the refusal to forgive. Temple University Press.",
+"url": "https://openalex.org/W2798555300"
+}
+},
+{
+"id": "amery-resentments",
+"op": "src",
+"to": "strawson-reactive-attitudes",
+"src": {
+"name": "Brudholm (2008). Resentment's virtue: Jean Amery and the refusal to forgive. Temple University Press.",
+"url": "https://openalex.org/W2798555300"
+}
+},
+{
+"id": "amery-resentments",
+"op": "basis",
+"map": {
+"nietzsche-master-slave-morality": "t",
+"tutu-ubuntu": "l",
+"strawson-reactive-attitudes": "l",
+"gacaca-community-justice": "o",
+"jaspers-question-of-guilt": "o"
+}
+},
+{
+"id": "clark-gacaca-justice-without-lawyers",
+"op": "basis",
+"map": {
+"gacaca-community-justice": "l",
+"christie-conflicts-as-property": "o",
+"justice-as-peace": "o",
+"mamdani-victims-become-killers": "l",
+"geertz-thick-description": "w"
+}
+},
+{
+"id": "aristotle-catharsis",
+"op": "basis",
+"map": {
+"plato-cave-allegory": "t",
+"aristotle-rhetoric": "t",
+"macintyre-narrative-self": "o",
+"nietzsche-apollonian-dionysian": "t"
+}
+},
+{
+"id": "hume-standard-of-taste",
+"op": "basis",
+"map": {
+"hume-is-ought-sentiment": "l",
+"mill-higher-pleasures": "o",
+"bourdieu-habitus-distinction": "o",
+"benedict-cultural-relativism": "o"
+}
+},
+{
+"id": "burke-sublime",
+"op": "basis",
+"map": {
+"burke-reflections": "l",
+"hume-standard-of-taste": "o",
+"aristotle-catharsis": "o",
+"hobbes-state-of-nature": "w"
+}
+},
+{
+"id": "hegel-end-of-art",
+"op": "basis",
+"map": {
+"benjamin-aura-reproduction": "o",
+"hegel-ethical-life": "t",
+"weber-disenchantment": "o",
+"fukuyama-end-of-history": "o"
+}
+},
+{
+"id": "nietzsche-apollonian-dionysian",
+"op": "basis",
+"map": {
+"aristotle-catharsis": "t",
+"socratic-ignorance": "t",
+"nietzsche-eternal-recurrence": "l",
+"camus-absurd": "o"
+}
+},
+{
+"id": "barthes-death-of-the-author",
+"op": "basis",
+"map": {
+"skinner-meaning-in-context": "l",
+"hall-encoding-decoding": "o",
+"derrida-differance": "l",
+"barthes-mythologies": "t",
+"sartre-existence-precedes-essence": "o"
+}
+},
+{
+"id": "berger-ways-of-seeing",
+"op": "basis",
+"map": {
+"benjamin-aura-reproduction": "t",
+"mulvey-male-gaze": "l",
+"bartky-disciplined-body": "o",
+"veblen-conspicuous-consumption": "o",
+"barthes-mythologies": "o"
+}
+},
+{
+"id": "mulvey-male-gaze",
+"op": "basis",
+"map": {
+"berger-ways-of-seeing": "l",
+"freud-unconscious": "t",
+"bartky-disciplined-body": "o",
+"sartre-bad-faith": "o",
+"aaldering-leader-stereotypes": "w"
+}
+},
+{
+"id": "bazin-photographic-image",
+"op": "rewhy",
+"to": "peirce-fixation-of-belief",
+"why": "The usual reading treats Bazin's photograph as an index in Peirce's sense, a sign caused by its object; Morgan argues that reading sells Bazin's realism short."
+},
+{
+"id": "bazin-photographic-image",
+"op": "src",
+"to": "peirce-fixation-of-belief",
+"src": {
+"name": "Morgan (2006). Rethinking Bazin: Ontology and realist aesthetics. Critical Inquiry.",
+"url": "https://doi.org/10.2307/3651512"
+}
+},
+{
+"id": "bazin-photographic-image",
+"op": "basis",
+"map": {
+"benjamin-aura-reproduction": "l",
+"mcluhan-medium-is-the-message": "w",
+"plato-cave-allegory": "o",
+"peirce-fixation-of-belief": "l"
+}
+},
+{
+"id": "heraclitus-parmenides",
+"op": "basis",
+"map": {
+"plato-theory-of-forms": "l",
+"marcus-aurelius-view-from-above": "t",
+"ship-of-theseus": "l",
+"buddha-no-self": "o",
+"kripke-rigid-designation": "w"
+}
+},
+{
+"id": "plato-theory-of-forms",
+"op": "basis",
+"map": {
+"plato-cave-allegory": "t",
+"wittgenstein-language-games": "l",
+"aristotle-four-causes": "t",
+"sartori-concept-stretching": "w",
+"heraclitus-parmenides": "l"
+}
+},
+{
+"id": "aristotle-four-causes",
+"op": "basis",
+"map": {
+"aristotle-eudaimonia-function": "t",
+"plato-theory-of-forms": "t",
+"hume-problem-of-induction": "l",
+"aquinas-five-ways": "t",
+"bacon-idols-of-the-mind": "t"
+}
+},
+{
+"id": "ship-of-theseus",
+"op": "basis",
+"map": {
+"parfit-personal-identity": "l",
+"buddha-no-self": "o",
+"kripke-rigid-designation": "o",
+"heraclitus-parmenides": "l",
+"burke-reflections": "w"
+}
+},
+{
+"id": "leibniz-sufficient-reason",
+"op": "basis",
+"map": {
+"mackie-problem-of-evil": "l",
+"hume-problem-of-induction": "l",
+"lewis-possible-worlds": "t",
+"ibn-sina-floating-man": "l",
+"spinoza-one-substance": "t"
+}
+},
+{
+"id": "spinoza-one-substance",
+"op": "src",
+"to": "epictetus-dichotomy-of-control",
+"src": {
+"name": "Miller (2015). Spinoza and the Stoics. Cambridge University Press.",
+"url": "https://doi.org/10.1017/cbo9780511732300"
+}
+},
+{
+"id": "spinoza-one-substance",
+"op": "basis",
+"map": {
+"descartes-method-of-doubt": "t",
+"epictetus-dichotomy-of-control": "l",
+"strawson-reactive-attitudes": "o",
+"maimonides-negative-theology": "t",
+"nietzsche-eternal-recurrence": "t"
+}
+},
+{
+"id": "lewis-possible-worlds",
+"op": "basis",
+"map": {
+"kripke-rigid-designation": "t",
+"leibniz-sufficient-reason": "t",
+"george-bennett-process-tracing": "o",
+"hume-problem-of-induction": "t",
+"fearon-rationalist-war": "w"
+}
+},
+{
+"id": "gita-action-without-attachment",
+"op": "basis",
+"map": {
+"epictetus-dichotomy-of-control": "o",
+"kant-categorical-imperative": "l",
+"weber-politics-vocation": "t",
+"gandhi-satyagraha": "t"
+}
+},
+{
+"id": "buddha-four-noble-truths",
+"op": "basis",
+"map": {
+"epicurus-ataraxia": "o",
+"epictetus-dichotomy-of-control": "o",
+"han-psychopolitics": "w",
+"aristotle-golden-mean": "o",
+"buddha-no-self": "t"
+}
+},
+{
+"id": "buddha-no-self",
+"op": "basis",
+"map": {
+"hume-bundle-self": "l",
+"parfit-personal-identity": "t",
+"ship-of-theseus": "o",
+"descartes-method-of-doubt": "o",
+"macintyre-narrative-self": "o"
+}
+},
+{
+"id": "nagarjuna-emptiness",
+"op": "src",
+"to": "wittgenstein-picture-theory",
+"src": {
+"name": "Anderson (1985). Wittgenstein and Nagarjuna's paradox. Philosophy East and West.",
+"url": "https://doi.org/10.2307/1399048"
+}
+},
+{
+"id": "nagarjuna-emptiness",
+"op": "basis",
+"map": {
+"buddha-no-self": "t",
+"sextus-suspension-of-judgement": "l",
+"wittgenstein-picture-theory": "l",
+"plato-theory-of-forms": "o",
+"brubaker-groupism": "w"
+}
+},
+{
+"id": "kautilya-mandala",
+"op": "basis",
+"map": {
+"machiavelli-virtu-fortuna": "l",
+"small-state-shelter": "o",
+"waltz-structural-realism": "l",
+"hanfei-two-handles": "l",
+"kang-tributary-hierarchy": "o"
+}
+},
+{
+"id": "gandhi-satyagraha",
+"op": "basis",
+"map": {
+"la-boetie-voluntary-servitude": "l",
+"fanon-colonial-violence": "l",
+"weber-politics-vocation": "l",
+"arendt-action-plurality": "o",
+"havel-power-of-the-powerless": "o"
+}
+},
+{
+"id": "ambedkar-annihilation-of-caste",
+"op": "basis",
+"map": {
+"gandhi-satyagraha": "t",
+"tocqueville-tyranny-majority": "o",
+"du-bois-double-consciousness": "l",
+"putnam-social-capital": "w",
+"crenshaw-intersectionality": "w"
+}
 }
 ]
 }
