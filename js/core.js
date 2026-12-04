@@ -729,7 +729,7 @@ window.KV = (function () {
         <label><span>Buffer around events (min)</span><input class="in" type="number" step="5" min="0" name="bufferMin" value="${KV.esc(st.bufferMin != null ? st.bufferMin : 15)}"></label>
         <label><span>Focus target (h / week)</span><input class="in" type="number" step="0.5" name="focusTarget" value="${KV.esc(st.focusTarget || 10)}"></label>
         <label><span>Synod task id</span><input class="in" name="coworkTriggerId" value="${KV.esc(st.coworkTriggerId || '')}" placeholder="trig_…"></label>
-        <label><span>${KV.hasPass() ? 'New passcode (blank = keep)' : 'Door passcode (4+ characters)'}</span><input class="in" type="password" name="passcode" value="" placeholder="${KV.hasPass() ? 'set · type to change' : 'not set'}" autocomplete="new-password"></label>
+        <label><span>${KV.hasPass() ? 'New passcode (blank = keep)' : 'Door passcode (6+ characters)'}</span><input class="in" type="password" name="passcode" value="" placeholder="${KV.hasPass() ? 'set · type to change' : 'not set'}" autocomplete="new-password"></label>
         ${KV.hasPass() ? '<label><span>Current passcode (to change or remove)</span><input class="in" type="password" name="passcurrent" value="" autocomplete="current-password"></label>' : ''}
         <label><span>Auto-lock after idle (min)</span><input class="in" type="number" min="1" max="720" name="lockAfter" value="${KV.esc(st.lockAfter || 15)}"></label>
         <details class="full"><summary class="meta" style="cursor:pointer">How to wire Synod and the refresh buttons (one-time)</summary><div class="meta" style="margin-top:6px">Sazed cannot create scheduled tasks from this chat (blocked by the approval setting). In the Claude app, create a scheduled task with no schedule named "Synod", prompt: "You are Sazed inside Venture (artifact QeqjcHVkEBRb2Bzo8aaa6A). Read the collection 'requests' with ArtifactData, do every request with done=false (refresh weather: Met Office Vilnius page → weather/now; refresh news: Chrome extension → ft.com, reuters.com, wsj.com, axios.com top headlines → news/latest; anything else: act on it), then mark each request done=true." Paste its id (trig_…) above. Then every ↻ and "Send to Synod" fires it.</div></details>
@@ -749,7 +749,8 @@ window.KV = (function () {
   KV.forms.settings = async d => { KV.names.system = d.systemName || 'Venture'; KV.names.assistant = d.assistantName || 'Sazed'; const patch = { systemName: d.systemName, assistantName: d.assistantName, semStart: d.semStart, semEnd: d.semEnd, examStart: d.examStart, hoursAvail: Number(d.hoursAvail) || 53, focusTarget: Number(d.focusTarget) || 10, bufferMin: d.bufferMin === '' ? 15 : Math.max(0, Number(d.bufferMin) || 0), coworkTriggerId: (d.coworkTriggerId || '').trim(), lockAfter: Math.max(1, Math.min(720, Math.round(Number(d.lockAfter)) || 15)) };
     let msg = 'Settings saved';
     if (d.passcode) {
-      if (d.passcode.length < 4) msg = 'Settings saved · passcode NOT set: use at least 4 characters';
+      const weak = KV.SEC ? KV.SEC.passProblem(d.passcode) : (d.passcode.length < 4 ? 'use at least 4 characters' : '');
+      if (weak) msg = 'Settings saved · passcode NOT set: ' + weak;
       else if (KV.hasPass() && !(await KV.checkPass(d.passcurrent || '', true))) msg = 'Settings saved · passcode NOT changed: current passcode is wrong';
       else { patch.passKdf = await KV.makePass(d.passcode); patch.passHash = ''; msg = 'Passcode set · Venture now locks after ' + patch.lockAfter + ' idle min'; }
     }
@@ -777,7 +778,7 @@ window.KV = (function () {
   KV.actions.unibreakdel = el => { const st = KV.doc('settings/app'); const b = (st.uniBreaks || []).slice(); b.splice(Number(el.dataset.id), 1); KV.patchDoc('settings/app', { uniBreaks: b }); };
   KV.actions.theme = KV.toggleTheme; KV.actions.tallToggle = () => KV.toggleTall();
   KV.actions.export = async () => {
-    const data = JSON.stringify({ exported: new Date().toISOString(), col: S.col, doc: S.doc }, null, 1);
+    const data = JSON.stringify(KV.SEC ? KV.SEC.payload() : { exported: new Date().toISOString(), col: S.col, doc: S.doc }, null, 1); // KV.SEC.payload leaves the passcode hash out
     const dl = window.claude && window.claude.use ? await window.claude.use('downloads').catch(() => null) : null;
     if (dl) { try { await dl.save({ filename: `venture-${KV.today()}.json`, data }); KV.toast('Backup offered'); } catch (e) { KV.toast('Download declined'); } }
     else { try { await navigator.clipboard.writeText(data); KV.toast('Backup copied to clipboard'); } catch (e) { KV.toast('Could not export here'); } }
@@ -808,16 +809,18 @@ window.KV = (function () {
 
   /* ---------- lock: passcode door, idle auto-lock, owner check ---------- */
   // While locked nothing is rendered (render() returns early), the open views are wiped, and keys do nothing.
-  // The passcode is stored as a salted PBKDF2 hash (310k rounds), so the stored value can't be reversed quickly.
+  // The passcode is stored as a salted PBKDF2 hash (KV.SEC.ITER rounds, 600k; older hashes are raised on the next unlock), so the stored value can't be reversed quickly.
+  // Wrong tries are counted in localStorage, so closing the tab or opening a new one doesn't reset the wait. guard.js adds the door log, privacy curtain and link guard.
   const ss = { get: k => { try { return sessionStorage.getItem('kv:' + k); } catch (e) { return null; } }, set: (k, v) => { try { if (v == null) sessionStorage.removeItem('kv:' + k); else sessionStorage.setItem('kv:' + k, String(v)); } catch (e) { /* storage blocked */ } } };
+  const lk = { get: k => { try { return localStorage.getItem('kv:' + k); } catch (e) { return ss.get(k); } }, set: (k, v) => { try { if (v == null) localStorage.removeItem('kv:' + k); else localStorage.setItem('kv:' + k, String(v)); } catch (e) { ss.set(k, v); } } };
   KV.locked = true;
   const hex = b => Array.from(new Uint8Array(b)).map(x => x.toString(16).padStart(2, '0')).join('');
   KV.kdf = async (pass, salt, iter) => { const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveBits']); return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: new TextEncoder().encode(salt), iterations: iter }, key, 256)); };
-  KV.makePass = async pass => { const salt = hex(crypto.getRandomValues(new Uint8Array(16))); const iter = 310000; return { v: 2, salt, iter, hash: await KV.kdf(pass, salt, iter) }; };
+  KV.makePass = async pass => { const salt = hex(crypto.getRandomValues(new Uint8Array(16))); const iter = (KV.SEC && KV.SEC.ITER) || 600000; return { v: 2, salt, iter, hash: await KV.kdf(pass, salt, iter) }; };
   KV.hasPass = () => { const st = KV.doc('settings/app'); return !!((st.passKdf && st.passKdf.hash) || st.passHash); };
   KV.checkPass = async function (input, noUpgrade) {
     const st = KV.doc('settings/app'); const k = st.passKdf;
-    if (k && k.hash) return (await KV.kdf(String(input), String(k.salt || ''), Number(k.iter) || 310000)) === k.hash;
+    if (k && k.hash) { const ok = (await KV.kdf(String(input), String(k.salt || ''), Number(k.iter) || 310000)) === k.hash; if (ok && !noUpgrade && (Number(k.iter) || 0) < ((KV.SEC && KV.SEC.ITER) || 0)) KV.makePass(String(input)).then(n => KV.patchDoc('settings/app', { passKdf: n, passHash: '' })); return ok; } // fewer rounds than today's setting: re-hash after a good unlock
     if (st.passHash) { const ok = (await KV.hash(String(input))) === st.passHash; if (ok && !noUpgrade) KV.makePass(String(input)).then(k => KV.patchDoc('settings/app', { passKdf: k, passHash: '' })); return ok; } // old unsalted hash: upgrade on first unlock
     return true;
   };
@@ -830,7 +833,7 @@ window.KV = (function () {
   setInterval(idleCheck, 15000);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') idleCheck(); else if (!KV.locked) ss.set('active', lastActive); }); // time away counts as idle
   const $ = id => document.getElementById(id);
-  let fails = Number(ss.get('fails')) || 0, waitUntil = Number(ss.get('waitUntil')) || 0, armed = false, knocking = false;
+  let fails = Number(lk.get('fails')) || 0, waitUntil = Number(lk.get('waitUntil')) || 0, armed = false, knocking = false;
   function wipe() { KV.closeDetail(); closePalette(); const pop = $('sazedpop'); if (pop) pop.hidden = true; KV.askState = { busy: false, q: '', a: '', box: 'askout' }; $('main').innerHTML = ''; $('nav').innerHTML = ''; }
   function doorOpen() {
     KV.openedNoPass = !KV.hasPass(); KV.locked = false; armed = false; touch(); ss.set('active', lastActive); ss.set('door', '1');
@@ -850,13 +853,13 @@ window.KV = (function () {
     const d = $('door'), form = $('doorform'), inp = $('doorpass');
     d.addEventListener('click', knock); form.addEventListener('click', e => e.stopPropagation());
     form.addEventListener('submit', async e => {
-      e.preventDefault(); e.stopPropagation(); const now = Date.now();
+      e.preventDefault(); e.stopPropagation(); const now = Date.now(); fails = Math.max(fails, Number(lk.get('fails')) || 0); waitUntil = Math.max(waitUntil, Number(lk.get('waitUntil')) || 0); // another tab may have counted tries
       if (now < waitUntil) { $('doorhint').textContent = `too many tries · wait ${Math.ceil((waitUntil - now) / 1000)} s`; return; }
       const btn = $('doorbtn'); if (btn) btn.disabled = true; $('doorhint').textContent = 'checking…';
       const ok = await KV.checkPass(inp.value); inp.value = ''; if (btn) btn.disabled = false;
-      if (ok) { fails = 0; ss.set('fails', 0); ss.set('waitUntil', null); doorOpen(); return; }
-      fails++; ss.set('fails', fails);
-      if (fails >= 3) { const sec = Math.min(300, 5 * 2 ** (fails - 3)); waitUntil = Date.now() + sec * 1000; ss.set('waitUntil', waitUntil); $('doorhint').textContent = `wrong passcode · wait ${sec} s`; } else $('doorhint').textContent = 'wrong passcode';
+      if (ok) { fails = 0; lk.set('fails', null); lk.set('waitUntil', null); doorOpen(); return; }
+      fails++; lk.set('fails', fails);
+      if (fails >= 3) { const sec = Math.min(300, 5 * 2 ** (fails - 3)); waitUntil = Date.now() + sec * 1000; lk.set('waitUntil', waitUntil); $('doorhint').textContent = `wrong passcode · wait ${sec} s`; } else $('doorhint').textContent = 'wrong passcode';
       inp.focus();
     });
     document.addEventListener('keydown', e => { if (KV.locked && !armed && !KV.notOwner && (e.key === 'Enter' || e.key === ' ') && !d.hidden) { e.preventDefault(); knock(); } });

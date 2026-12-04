@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><link rel="stylesheet" href="css/art.css">
+<!doctype html><html><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; worker-src 'self' blob:; frame-src 'self' blob:; child-src 'self' blob:; media-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="no-referrer"><script src="js/frame-check.js"></script><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><link rel="stylesheet" href="css/art.css">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1A1D22">
 </head><body>
@@ -720,6 +720,7 @@ path.wc:hover{filter:brightness(1.18)}
 <script src="js/config.js"></script>
 <script src="js/adapter.js"></script>
 <script src="js/core.js"></script>
+<script src="js/guard.js"></script>
 <script src="js/uni.js"></script>
 <script src="js/life.js"></script>
 <script src="js/money.js"></script>
@@ -730,9 +731,7 @@ path.wc:hover{filter:brightness(1.18)}
 <script src="js/think.js"></script>
 <script src="js/polish.js"></script>
 <script src="js/art.js"></script>
-<script>
-KV.boot();
-</script>
+<script src="js/boot.js"></script>
 
 
 </body></html>

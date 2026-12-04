@@ -1,0 +1,1 @@
+pdfjs-dist 6.5.438 (legacy build), from npm. Self-hosted so no CDN can swap it. Update: npm pack pdfjs-dist@<version>, copy legacy/build/pdf*.min.mjs here.
