@@ -717,22 +717,27 @@
   fetch('data/ideas/lens-members.json').then(r => r.ok ? r.json() : null).then(j => { if (!j) return; LDATA = j; if (MM.built) { recalcLens(); if (KV.view === 'mindmap' && MM.wrap && MM.wrap.isConnected) { paintChips(); paintPanel(); } } }).catch(() => {});
   /* canon pack: ideas that ship with the page are written into the database once, so they sync, take notes and can be deleted like any other idea */
   const CANON = 'canon-2026-11-15';
+  /* one pack of ideas: copied into the database once (a marker on ideas/canon remembers it), so a pack idea can be edited or deleted like any other */
+  async function importPack(NAME) {
+    const st = KV.doc('ideas/canon'); if (st.packs && st.packs[NAME]) return;
+    const have = KV.S.col.ideas || {}; if (Object.keys(have).length < 40) return; // never seed an empty or half-synced library
+    const res = await fetch('data/ideas/' + NAME + '.json'); if (!res.ok) return; const pack = await res.json(); if (!pack || !Array.isArray(pack.ideas)) return; const todo = pack.ideas.filter(x => x && x.id && x.data && !have[x.id]);
+    if (todo.length) KV.toast('Adding ' + todo.length + ' checked ideas to the map…');
+    for (let k = 0; k < todo.length; k += 6) { await Promise.all(todo.slice(k, k + 6).map(x => KV.save('ideas', x.id, x.data))); await new Promise(r => setTimeout(r, 260)); }
+    for (const p of (pack.patches || [])) { const d = KV.S.col.ideas[p.id]; if (!d || !Array.isArray(d.links)) continue; let links = d.links.map(l => Object.assign({}, l)), hit = false;
+      if (p.op === 'relink' && KV.S.col.ideas[p.to] && !links.some(l => l.to === p.to)) links.forEach(l => { if (l.to === p.from) { l.to = p.to; hit = true; } });
+      if (p.op === 'retype') links.forEach(l => { if (l.to === p.to && l.type !== p.type) { l.type = p.type; hit = true; } });
+      if (hit) await KV.save('ideas', p.id, Object.assign({}, d, { links })); }
+    for (const b of (pack.bridges || [])) { const d = KV.S.col.ideas[b.a]; if (!d || !KV.S.col.ideas[b.b] || KV.linkOf(linkKey(b.a, b.b))) continue; await KV.save('ideas', b.a, Object.assign({}, d, { links: (d.links || []).concat([Object.assign({ to: b.b, type: b.type, why: b.why }, b.basis ? { basis: b.basis } : {}, b.src && b.src.url ? { src: b.src } : {})]) })); }
+    const now = KV.doc('ideas/canon'); await KV.setDoc('ideas/canon', Object.assign({}, now, { packs: Object.assign({}, now.packs || {}, { [NAME]: { at: new Date().toISOString(), added: todo.length } }) })); // keeps the other markers on the doc
+    if (todo.length) KV.toast(todo.length + ' ideas added · ' + Object.keys(KV.S.col.ideas).length + ' on the map');
+  }
   async function importCanon() {
     if (importCanon.busy) return; importCanon.busy = true;
     try {
       if (!KV.dbGone) { await KV.whenLoaded('col:ideas', 25000); if (!KV.loaded['col:ideas']) return; await KV.whenLoaded('ideas/canon', 12000); }
-      const st = KV.doc('ideas/canon'); if (st.packs && st.packs[CANON]) return;
-      const have = KV.S.col.ideas || {}; if (Object.keys(have).length < 40) return; // never seed an empty or half-synced library
-      const pack = await (await fetch('data/ideas/' + CANON + '.json')).json(); const todo = pack.ideas.filter(x => !have[x.id]);
-      if (todo.length) KV.toast('Adding ' + todo.length + ' checked ideas to the map…');
-      for (let k = 0; k < todo.length; k += 6) { await Promise.all(todo.slice(k, k + 6).map(x => KV.save('ideas', x.id, x.data))); await new Promise(r => setTimeout(r, 260)); }
-      for (const p of (pack.patches || [])) { const d = KV.S.col.ideas[p.id]; if (!d || !Array.isArray(d.links)) continue; let links = d.links.map(l => Object.assign({}, l)), hit = false;
-        if (p.op === 'relink' && KV.S.col.ideas[p.to] && !links.some(l => l.to === p.to)) links.forEach(l => { if (l.to === p.from) { l.to = p.to; hit = true; } });
-        if (p.op === 'retype') links.forEach(l => { if (l.to === p.to && l.type !== p.type) { l.type = p.type; hit = true; } });
-        if (hit) await KV.save('ideas', p.id, Object.assign({}, d, { links })); }
-      for (const b of (pack.bridges || [])) { const d = KV.S.col.ideas[b.a]; if (!d || !KV.S.col.ideas[b.b] || KV.linkOf(linkKey(b.a, b.b))) continue; await KV.save('ideas', b.a, Object.assign({}, d, { links: (d.links || []).concat([{ to: b.b, type: b.type, why: b.why }]) })); }
-      await KV.setDoc('ideas/canon', { packs: Object.assign({}, st.packs || {}, { [CANON]: { at: new Date().toISOString(), added: todo.length } }) });
-      if (todo.length) KV.toast(todo.length + ' ideas added · ' + Object.keys(KV.S.col.ideas).length + ' on the map');
+      let more = []; try { const r = await fetch('data/ideas/packs.json'); if (r.ok) { const j = await r.json(); if (Array.isArray(j)) more = j.filter(n => typeof n === 'string' && /^[\w-]+$/.test(n) && n !== CANON); } } catch (e) { /* no list here: the canon pack alone */ }
+      for (const name of [CANON].concat(more)) { try { await importPack(name); } catch (e) { console.warn('idea pack', name, e); } }
     } catch (e) { console.warn('canon import', e); } finally { importCanon.busy = false; }
   }
   setTimeout(importCanon, 3000);
