@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T04:54:34Z",
+ "updatedAt": "2026-12-04T04:52:17Z",
  "items": [
   {
    "id": "lapelyte-candy-shop-cac-vilnius",
@@ -98,6 +98,70 @@
    "url": "https://echogonewrong.com/jane-jin-kaisens-major-video-exhibition-island-beyond-the-sea-at-the-kai-art-center/"
   },
   {
+   "id": "fisers-dark-legacy-riga",
+   "title": "Miķelis Fišers: Dark Legacy",
+   "title_lt": "Miķelis Fišers: „Tamsusis palikimas“",
+   "kind": "exhibition",
+   "countries": [
+    "LVA"
+   ],
+   "lat": 56.95,
+   "lon": 24.11,
+   "date": "2026-12-05",
+   "note": "A retrospective with new works, described as the artist's largest solo show so far, bringing painting, objects, sculpture and woodcuts together with a granite installation and a sound installation. Great Hall of the Latvian National Museum of Art, Riga, 5 December 2026 to 18 April 2027; recommended for ages 16 and up.",
+   "note_lt": "Retrospektyva su naujais darbais, pristatoma kaip didžiausia iki šiol menininko personalinė paroda - tapyba, objektai, skulptūra ir medžio raižiniai greta granito instaliacijos ir garso instaliacijos. Latvijos nacionalinio dailės muziejaus Didžioji salė Rygoje, nuo 2026 m. gruodžio 5 d. iki 2027 m. balandžio 18 d.; rekomenduojama nuo 16 metų.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/exhibition-dark-legacy-by-mikelis-fisers-at-the-latvian-national-museum-of-art/"
+  },
+  {
+   "id": "spunde-mind-heart-kim-riga",
+   "title": "Līga Spunde: The Mind The Heart",
+   "title_lt": "Līga Spunde: „The Mind The Heart“",
+   "kind": "exhibition",
+   "countries": [
+    "LVA"
+   ],
+   "lat": 56.95,
+   "lon": 24.11,
+   "date": "2026-11-07",
+   "note": "A solo show first seen at 1646 in The Hague that uses humour, sculpture, digital prints and video to look at emotional numbness, staged as a kind of gym for the heart. Kim? Contemporary Art Centre, Riga, until 3 January 2027.",
+   "note_lt": "Personalinė paroda, pirmą kartą rodyta Hagos erdvėje „1646“, per humorą, skulptūrą, skaitmeninius atspaudus ir vaizdo darbus kalba apie emocinį sustingimą - ji sumanyta tarsi sporto salė širdžiai. Šiuolaikinio meno centras „Kim?“ Rygoje, iki 2027 m. sausio 3 d.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/exhibition-the-mind-the-heart-by-liga-spunde-at-kim-contemporary-art-centre/"
+  },
+  {
+   "id": "lost-shtetl-emya-nomination",
+   "title": "Lost Shtetl museum nominated for European Museum of the Year",
+   "title_lt": "Muziejus „Dingęs štetlas“ nominuotas Europos metų muziejaus apdovanojimui",
+   "kind": "museum",
+   "countries": [
+    "LTU"
+   ],
+   "lat": 55.75,
+   "lon": 23.76,
+   "date": "2026-12-03",
+   "note": "The museum in Šeduva, devoted to the history and culture of Lithuania's Jewish communities, is among 53 nominees and only the second Lithuanian museum to be nominated, after MO Museum in 2020. Winners are announced in Bern at the end of May 2027.",
+   "note_lt": "Šeduvos muziejus, skirtas Lietuvos žydų bendruomenių istorijai ir kultūrai, yra tarp 53 nominantų ir tik antras nominuotas Lietuvos muziejus po MO muziejaus 2020 m. Laureatai bus paskelbti Berne 2027 m. gegužės pabaigoje.",
+   "source": "LRT",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3133068/lithuania-s-lost-shtetl-museum-nominated-for-european-museum-of-the-year-award"
+  },
+  {
+   "id": "beeple-machine-memory-miami",
+   "title": "Beeple's Machine Memory at Art Basel Miami Beach",
+   "title_lt": "Beeple kūrinys „Machine Memory“ mugėje „Art Basel Miami Beach“",
+   "kind": "news",
+   "countries": [
+    "USA"
+   ],
+   "lat": 25.79,
+   "lon": -80.13,
+   "date": "2026-12-03",
+   "note": "Among the talking points of the fair is a four-screen kinetic sculpture by Beeple that generates 30 seconds of new video every day over 1,024 days, until 2029. Also noted: a humanoid robot by Rachel Lee Hovnanian whose conversation runs on an AI model, and playable ping-pong sculptures in Collins Park.",
+   "note_lt": "Vienas labiausiai aptariamų mugės darbų - Beeple keturių ekranų kinetinė skulptūra, kuri 1024 dienas, iki 2029 m., kasdien sugeneruos po 30 sekundžių naujo vaizdo. Taip pat minimas Rachel Lee Hovnanian humanoidinis robotas, kalbantis pasitelkus DI modelį, ir stalo tenisui tinkamos skulptūros Kolinso parke.",
+   "source": "The Art Newspaper",
+   "url": "https://www.theartnewspaper.com/2026/12/03/art-basel-miami-beach-diary-the-moon-meets-the-stars-2026"
+  },
+  {
    "id": "art-basel-miami-2026",
    "title": "Art Basel Miami Beach",
    "title_lt": "Art Basel Miami Beach",
@@ -178,22 +242,6 @@
    "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
   },
   {
-   "id": "pop-after-pop-singapore",
-   "title": "Pop after Pop: Art around Us",
-   "title_lt": "Popmenas po popmeno: menas aplink mus",
-   "kind": "exhibition",
-   "countries": [
-    "SGP"
-   ],
-   "lat": 1.29,
-   "lon": 103.85,
-   "date": "2026-12-11",
-   "note": "Group exhibition at National Gallery Singapore, 11 December 2026 to 4 April 2027.",
-   "note_lt": "Grupinė paroda Singapūro nacionalinėje galerijoje, nuo 2026 m. gruodžio 11 d. iki 2027 m. balandžio 4 d.",
-   "source": "designboom",
-   "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
-  },
-  {
    "id": "quantum-effect-turin",
    "title": "The Quantum Effect",
    "title_lt": "Kvantinis efektas",
@@ -226,22 +274,6 @@
    "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
   },
   {
-   "id": "da-corte-the-party-buffalo",
-   "title": "Alex Da Corte: The Party",
-   "title_lt": "Alex Da Corte: „The Party“",
-   "kind": "exhibition",
-   "countries": [
-    "USA"
-   ],
-   "lat": 42.93,
-   "lon": -78.87,
-   "date": "2026-12-11",
-   "note": "Buffalo AKG Art Museum, 11 December 2026 to 3 May 2027.",
-   "note_lt": "Bafalo AKG meno muziejus, nuo 2026 m. gruodžio 11 d. iki 2027 m. gegužės 3 d.",
-   "source": "Ocula",
-   "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
-  },
-  {
    "id": "nordenhake-mexico-city",
    "title": "Malashchuk and Khimei with Francis Alÿs at Galerie Nordenhake",
    "title_lt": "Malashchuk ir Khimei su Francisu Alÿsu galerijoje „Nordenhake“",
@@ -256,22 +288,6 @@
    "note_lt": "„We Sleep Among the Ruins, We Will Awaken in the Snow“, Meksikas, nuo 2026 m. gruodžio 4 d. iki 2027 m. sausio 16 d.",
    "source": "Ocula",
    "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
-  },
-  {
-   "id": "seca-art-award-2026",
-   "title": "2026 SECA Art Award exhibition",
-   "title_lt": "2026 m. SECA meno premijos paroda",
-   "kind": "prize",
-   "countries": [
-    "USA"
-   ],
-   "lat": 37.79,
-   "lon": -122.4,
-   "date": "2026-12-12",
-   "note": "Opens at SFMOMA on 12 December with free admission.",
-   "note_lt": "Atidaroma SFMOMA gruodžio 12 d., įėjimas nemokamas.",
-   "source": "Mission Local",
-   "url": "https://missionlocal.org/2026/12/whats-on-now-at-san-francisco-museums-december-2026/"
   },
   {
    "id": "turner-prize-2026-winner",

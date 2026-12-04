@@ -1,114 +1,114 @@
 {
- "updatedAt": "2026-12-02T04:54:34Z",
- "note": "Refreshed 2 December 2026, 06:54 Vilnius time: Lithuania from LRT and TV3, then world headlines from the 1 December briefing.",
+ "updatedAt": "2026-12-04T04:52:17Z",
+ "note": "Refreshed 4 December 2026, 06:52 Vilnius time: Lithuania from LRT and TV3, then world headlines from the 3 December briefing.",
  "items": [
   {
    "src": "LRT",
-   "h": "https://www.lrt.lt/en/news-in-english/19/3131241/lithuanian-teachers-hold-protest-outside-parliament-threaten-to-continue-strike",
-   "t": "Several hundred people rallied outside the Seimas on Tuesday as the teachers' union, on indefinite strike for more than two weeks, pressed for bigger pay rises. The union wants base pay coefficients raised by at least 10 percent; the government is offering 7.56 percent for next year.",
-   "lt": "Antradienį prie Seimo protestavo keli šimtai žmonių - daugiau nei dvi savaites neterminuotai streikuojanti mokytojų profsąjunga reikalauja didesnių algų. Profsąjunga siekia bent 10 proc. didesnių bazinių koeficientų, Vyriausybė kitiems metams siūlo 7,56 proc."
+   "h": "https://www.lrt.lt/en/news-in-english/19/3133073/lithuanian-teachers-end-strike-without-reaching-agreement-with-government",
+   "t": "Teachers are going back to class after a strike of nearly three weeks, without a pay deal with the Education Ministry. The union wanted pay coefficients raised by at least 10 percent, the government offers 7.56 percent for next year, and the ministry says there is no legal basis to pay for the strike days.",
+   "lt": "Mokytojai po beveik trijų savaičių streiko grįžta į klases, nors dėl algų su Švietimo ministerija nesusitarė. Profsąjunga siekė bent 10 proc. didesnių koeficientų, Vyriausybė kitiems metams siūlo 7,56 proc., o ministerija teigia, kad mokėti už streiko dienas nėra teisinio pagrindo."
   },
   {
    "src": "TV3",
-   "h": "https://www.tv3.lt/naujiena/lietuva/naujausia-sinoptiku-zinia-bus-silciau-bet-ispeja-del-pavojingo-reiskinio-n1573277",
-   "t": "Forecasters expect little precipitation on Wednesday, with temperatures between -1 and +4 C. Rain reaches many districts on Thursday, followed overnight and in the morning by freezing drizzle, black ice and patches of fog.",
-   "lt": "Sinoptikai trečiadienį žymesnių kritulių neprognozuoja, temperatūra sieks nuo -1 iki +4 laipsnių. Ketvirtadienį daug kur lis, o naktį ir rytą numatoma lijundra, plikledis, vietomis rūkas."
-  },
-  {
-   "src": "TV3",
-   "h": "https://www.tv3.lt/naujiena/lietuva/vilniaus-ir-rygos-kaledines-muges-kokios-kainos-ir-kur-brangiau-n1573042",
-   "t": "Christmas trees have now been lit in at least 14 Lithuanian municipalities. TV3 compares prices at the Vilnius and Riga Christmas markets to see which one is dearer.",
-   "lt": "Kalėdų eglės jau įžiebtos bent 14 Lietuvos savivaldybių. TV3 lygina Vilniaus ir Rygos kalėdinių mugių kainas ir aiškinasi, kur brangiau."
-  },
-  {
-   "src": "LRT / TV3",
-   "h": "https://www.lrt.lt/en/news-in-english/19/3120315/lithuania-to-launch-second-daily-train-connection-to-riga-via-daugavpils",
-   "t": "LTG Link plans to start a daily Vilnius-Daugavpils-Riga train in mid-December, the second direct daily service between the two capitals. It leaves Vilnius at 17:40 and reaches Riga at 22:50, and weekend Vilnius-Daugavpils trains are planned from 26 December.",
-   "lt": "„LTG Link“ gruodžio viduryje planuoja pradėti kasdienį traukinio maršrutą Vilnius-Daugpilis-Ryga - tai bus antras tiesioginis kasdienis reisas tarp sostinių. Traukinys iš Vilniaus išvyks 17.40 val., Rygą pasieks 22.50 val., o nuo gruodžio 26 d. numatomi savaitgalio traukiniai Vilnius-Daugpilis."
+   "h": "https://www.tv3.lt/naujiena/lietuva/kosmariska-diena-lietuvos-ligoninese-pacientu-nebera-kur-guldyti-n1573837",
+   "t": "Freezing rain and black ice covered most of Lithuania on Thursday, and emergency departments filled up with people who had slipped. A Vilnius hospital expected 350 to 400 patients in a day, and a Kaunas hospital took in about 150 injured people in three hours.",
+   "lt": "Ketvirtadienį didžiąją Lietuvos dalį sukaustė lijundra ir plikledis, o priėmimo skyriai prisipildė paslydusių žmonių. Vilniaus ligoninė per dieną tikėjosi 350-400 pacientų, o Kauno ligoninė per tris valandas priėmė apie 150 susižeidusiųjų."
   },
   {
    "src": "LRT",
-   "h": "https://www.lrt.lt/en/news-in-english/19/3130322/despite-decade-of-growth-lithuania-s-high-income-inequality-persists",
-   "t": "Eurostat figures for 2025 put Lithuania's income Gini coefficient at 35.5, the third highest in the EU, against an EU average of 29.2. A Bank of Lithuania economist ties the gap to weak redistribution through taxes and benefits.",
-   "lt": "Eurostato 2025 m. duomenimis, Lietuvos pajamų Gini koeficientas siekia 35,5 - tai trečias aukščiausias rodiklis ES, kai ES vidurkis yra 29,2. Lietuvos banko ekonomistas tai sieja su silpnu perskirstymu per mokesčius ir išmokas."
+   "h": "https://www.lrt.lt/en/news-in-english/19/3133068/lithuania-s-lost-shtetl-museum-nominated-for-european-museum-of-the-year-award",
+   "t": "The Lost Shtetl museum in Šeduva, which tells the history of Lithuania's Jewish communities, has been nominated for the European Museum of the Year Award alongside 52 other institutions. It opened in September 2025 and says it had more than 100,000 visitors in its first year; winners are announced in Bern at the end of May 2027.",
+   "lt": "Šeduvoje veikiantis muziejus „Dingęs štetlas“, pasakojantis Lietuvos žydų bendruomenių istoriją, nominuotas Europos metų muziejaus apdovanojimui kartu su dar 52 institucijomis. Jis atidarytas 2025 m. rugsėjį ir teigia per pirmus metus sulaukęs daugiau nei 100 tūkst. lankytojų; laureatai bus paskelbti Berne 2027 m. gegužės pabaigoje."
+  },
+  {
+   "src": "LRT",
+   "h": "https://www.lrt.lt/en/news-in-english/19/3132388/vilnius-to-give-moscow-house-site-to-ukrainian-religious-community-after-demolition",
+   "t": "Once the so-called Moscow House in central Vilnius is demolished, its site will go to a Ukrainian religious community, the head of the city administration told a parliamentary commission. Demolition is expected to cost 420,000 euros, and business groups say almost all of the money has been raised.",
+   "lt": "Nugriovus vadinamuosius Maskvos namus Vilniaus centre, sklypas atiteks ukrainiečių religinei bendruomenei, Seimo komisijai sakė miesto administracijos direktorius. Griovimas turėtų kainuoti 420 tūkst. eurų, o verslo organizacijos teigia, kad beveik visa suma jau surinkta."
+  },
+  {
+   "src": "LRT",
+   "h": "https://www.lrt.lt/en/news-in-english/19/3132186/lithuanian-post-plans-omniva-takeover-sparking-support-and-backlash-at-home",
+   "t": "Lithuania Post plans to buy Estonia's postal operator Omniva for 115 million euros, having outbid Finland's Posti. The transport minister calls it a first step towards expanding into Latvia, Finland and Sweden, while critics question the price and how it will be financed.",
+   "lt": "Lietuvos paštas ketina už 115 mln. eurų pirkti Estijos pašto bendrovę „Omniva“ - jis pasiūlė daugiau nei Suomijos „Posti“. Susisiekimo ministras tai vadina pirmu žingsniu plėtrai į Latviją, Suomiją ir Švediją, o kritikai abejoja dėl kainos ir finansavimo."
   },
   {
    "src": "TV3",
-   "h": "https://www.tv3.lt/naujiena/verslas/turite-buta-ar-nama-laukia-nauja-nt-mokesciu-banga-n1571786",
-   "t": "After the European Commission's yearly recommendations, Lithuania is being urged to widen public revenue, with property tax among the areas named. The tax office will calculate the property tax and file the return by 1 March, and payment is due by 15 March.",
-   "lt": "Po kasmečių Europos Komisijos rekomendacijų Lietuva raginama plėsti viešąsias pajamas, tarp minimų sričių - nekilnojamojo turto mokestis. VMI apskaičiuos NT mokestį ir pateiks deklaraciją iki kovo 1 d., o sumokėti reikės iki kovo 15 d."
-  },
-  {
-   "src": "TV3",
-   "h": "https://www.tv3.lt/naujiena/lietuva/kauno-parkuose-ir-centre-isisiautejo-naktiniai-medkirciai-jie-visur-zala-daro-n1572825",
-   "t": "Beavers are felling trees in parks and central parts of Kaunas. The city is consulting the Environmental Protection Department on how to remove them, as wire mesh around the trunks has not stopped them so far.",
-   "lt": "Kauno parkuose ir miesto centre bebrai graužia ir verčia medžius. Miestas tariasi su Aplinkos apsaugos departamentu, kaip juos iškelti, nes metalinis tinklas ant kamienų kol kas nepadeda."
+   "h": "https://www.tv3.lt/naujiena/lietuva/svarbiausi-ketvirtadienio-ivykiai-glaustai-n1573934",
+   "t": "In the Seimas on Thursday, a temporary 33 percent windfall tax on oil company profits passed its first vote, and a rule obliging fuel stations to report price changes in real time from January got final approval. Parliament also approved an updated National Security Strategy.",
+   "lt": "Ketvirtadienį Seime po pirmojo balsavimo pritarta laikinam 33 proc. viršpelnio mokesčiui naftos bendrovėms, taip pat galutinai priimta tvarka, pagal kurią degalinės nuo sausio turės realiuoju laiku skelbti kainų pokyčius. Seimas patvirtino ir atnaujintą Nacionalinio saugumo strategiją."
   },
   {
    "src": "FT / Reuters / WSJ / Axios",
    "h": "https://www.ft.com/",
-   "t": "AI and encryption lead everywhere: Anthropic says a new discovery raises doubts about forms of advanced encryption (Reuters), WSJ - 'Anthropic's AI finds crack in quantum-proof encryption standards', Reuters says the encryption scare is ebbing but new security fears emerge; Anthropic delays its next model to improve safety (FT; Axios) and Amodei outlines a plan for a 'speed limit' on AI improving itself (Reuters, WSJ); FT Big Read 'How AI became the biggest threat to global finance'",
-   "lt": "DI ir šifravimas - visų pagrindinė tema: „Anthropic“ teigia, kad naujas atradimas kelia abejonių dėl kai kurių pažangaus šifravimo formų (Reuters), WSJ rašo, kad bendrovės DI rado spragą kvantiniams kompiuteriams atspariuose šifravimo standartuose; Reuters teigimu, išgąstis slūgsta, bet kyla naujų saugumo nuogąstavimų. „Anthropic“ atideda kitą modelį, kad pagerintų saugumą (FT, Axios), o Amodei siūlo „greičio ribojimą“ save tobulinančiam DI (Reuters, WSJ); FT didysis straipsnis - kaip DI tapo didžiausia grėsme pasaulio finansams."
+   "t": "Encryption alarm: the NSA and US tech companies warn that discoveries by AI companies pose a 'significant' threat to cryptographic systems and urge agencies and businesses to adopt post-quantum encryption as soon as possible (Reuters). FT reports Anthropic found a theoretical way to solve the maths used in encryption and is delaying its next model to improve safety; WSJ notes fears of a 'bitcoin doomsday'.",
+   "lt": "Šifravimo pavojus: NSA ir JAV technologijų bendrovės įspėja, kad DI įmonių atradimai kelia rimtą grėsmę kriptografijos sistemoms, ir ragina institucijas bei verslą kuo greičiau pereiti prie postkvantinio šifravimo (Reuters). FT rašo, kad „Anthropic“ rado teorinį būdą išspręsti šifravime naudojamus matematinius uždavinius ir atideda kitą modelį, kad pagerintų saugumą; WSJ mini baimes dėl bitkoino."
   },
   {
-   "src": "Reuters / Axios / WSJ",
+   "src": "Reuters / FT / WSJ / Axios",
    "h": "https://www.reuters.com/",
-   "t": "Cyber: Canada detects an AI-enabled cyber intrusion and may take public websites offline, overwhelmed cyber firms turn away hack victims as AI-powered attacks surge, hackers breach a US Air Force flagship computing platform (Reuters); Axios exclusive - a new FBI programme targets AI cyberattacks, the SAT and college-aid hub (College Board) probes a possible cyberattack exposing university vulnerabilities; WSJ - your innocent online posts about work could become fodder for scams",
-   "lt": "Kibernetinis saugumas: Kanada nustatė DI paremtą įsilaužimą ir gali laikinai išjungti viešas svetaines, perkrautos saugumo įmonės atsisako padėti įsilaužimų aukoms, nes DI atakų sparčiai daugėja, programišiai įsilaužė į pagrindinę JAV karinių oro pajėgų skaičiavimo platformą (Reuters). Axios: nauja FTB programa skirta DI kibernetinėms atakoms, „College Board“ tiria galimą ataką, atskleidusią universitetų pažeidžiamumą. WSJ: nekalti įrašai internete apie darbą gali tapti medžiaga sukčiams."
-  },
-  {
-   "src": "Axios / Reuters / FT / WSJ",
-   "h": "https://www.wsj.com/",
-   "t": "Nvidia and Washington: Jensen Huang faces Congress this week with GTC clouded (Axios), House Democrats fume as the GOP cuts the Intel panel out of the Huang briefing; Reuters - Nvidia puts a new compliance chief under Huang raising governance concerns; FT - Nvidia launches new measures to better comply with US export controls; WSJ - its top lawyer is under inquiries over chip exports, Rubio navigates the Nvidia scandal as both China hawk and Trump loyalist",
-   "lt": "„Nvidia“ ir Vašingtonas: Jensenas Huangas šią savaitę stos prieš Kongresą, o tai meta šešėlį ant GTC (Axios); Atstovų Rūmų demokratai pyksta, kad respublikonai į Huango pristatymą neįtraukė Žvalgybos komiteto. Reuters: naujas „Nvidia“ atitikties vadovas bus pavaldus Huangui, ir tai kelia klausimų dėl valdysenos. FT: bendrovė imasi naujų priemonių, kad geriau laikytųsi JAV eksporto kontrolės. WSJ: vyriausiasis bendrovės teisininkas tiriamas dėl lustų eksporto, o Rubio šiame skandale laviruoja tarp griežtos linijos Kinijos atžvilgiu ir lojalumo Trumpui."
-  },
-  {
-   "src": "FT / Reuters / WSJ",
-   "h": "https://www.ft.com/",
-   "t": "US-China: Washington issues an advisory warning American companies of 'heightened' business risks in China, saying Beijing's supply-chain and foreign-law compliance rules 'fundamentally altered the landscape' (FT, Reuters, WSJ); China controls exports of 'legged' robots with possible military use (FT); Reuters on why Beijing is starting to worry about sliding stocks; Kim Jong Un in Beijing for a state visit seeking deeper China ties",
-   "lt": "JAV ir Kinija: Vašingtonas paskelbė įspėjimą Amerikos įmonėms apie padidėjusią verslo riziką Kinijoje - esą Pekino taisyklės dėl tiekimo grandinių ir užsienio įstatymų laikymosi iš esmės pakeitė padėtį (FT, Reuters, WSJ). Kinija pradeda kontroliuoti vaikščiojančių robotų, kuriuos galima panaudoti kariniais tikslais, eksportą (FT). Reuters aiškina, kodėl Pekinas ima nerimauti dėl krintančių akcijų; Kim Jong Unas su valstybiniu vizitu lankosi Pekine ir siekia glaudesnių ryšių su Kinija."
-  },
-  {
-   "src": "Reuters / FT / WSJ",
-   "h": "https://www.reuters.com/",
-   "t": "Spain after the election: Vox calls for deportations ahead of coalition talks, Reuters asks what happens now and profiles Feijoo as the likely next PM, Breakingviews 'Spain will pivot on migrants, stall on growth'; FT View 'Spain's conservatives need to hold the line against Vox', FT op-ed 'Europe's far right will not revive fascism'; WSJ - how Vox captured young voters, editorial 'Spain rejects the Sanchez Socialists'",
-   "lt": "Ispanija po rinkimų: „Vox“ prieš koalicijos derybas reikalauja deportacijų, Reuters aiškinasi, kas bus toliau, ir pristato Feijoo kaip tikėtiną kitą premjerą; Breakingviews: Ispanija keis kursą migracijos klausimu, bet augimas stringa. FT redakcijos nuomone, Ispanijos konservatoriai turi nenusileisti „Vox“; FT komentaras - Europos kraštutinė dešinė fašizmo neatgaivins. WSJ rašo, kaip „Vox“ patraukė jaunus rinkėjus, o redakcijos skiltyje - kad Ispanija atmetė Sanchezo socialistus."
-  },
-  {
-   "src": "FT / Reuters / Axios / WSJ",
-   "h": "https://www.ft.com/",
-   "t": "Markets and economy: US tech stocks rose at the end of a bruising month as conviction in the AI trade comes under strain (FT); Asia stocks pause with AI and Fed risks in focus (Reuters); Axios - 'The Fed and the wobbly market': elevated inflation and a likely rate hike next week; world's biggest miners suffer a $500bn hit as the AI boom fades; South Korea's annual exports top $1tn for the first time on chip demand; Cyber Monday sales up to $15.6bn in the US despite inflation (Reuters)",
-   "lt": "Rinkos ir ekonomika: JAV technologijų akcijos pakilo sunkaus mėnesio pabaigoje, nors pasitikėjimas DI prekyba silpsta (FT); Azijos akcijos stabtelėjo, dėmesys - DI ir FED rizikoms (Reuters). Axios: FED ir netvirta rinka - infliacija didelė, kitą savaitę tikėtinas palūkanų didinimas. Didžiausios pasaulio kasybos bendrovės neteko 500 mlrd. dolerių vertės, blėstant DI bumui; Pietų Korėjos metinis eksportas dėl lustų paklausos pirmą kartą viršijo 1 trln. dolerių; „Cyber Monday“ pardavimai JAV, nepaisant infliacijos, išaugo iki 15,6 mlrd. dolerių (Reuters)."
-  },
-  {
-   "src": "FT / Reuters",
-   "h": "https://www.ft.com/",
-   "t": "Crypto and deals: Trump family's WLFI token sinks to a record low amid scrutiny of its financing, investor losses hit $1.8bn (FT, Reuters); Trump Media dumps bitcoin to fund a $1bn debt pay-off (FT); OpenAI investor doubts grow over valuation and cash needs (FT); LVMH replaces the CEO of Louis Vuitton as sales slide - Damien Bertrand of Loro Piana takes over from Pietro Beccari (FT, Reuters); Netflix hires ex-Warner Bros executives to lead a new film unit; Tata board backs an IPO for India's biggest conglomerate",
-   "lt": "Kriptovaliutos ir sandoriai: Trumpo šeimos WLFI žetonas nukrito iki rekordinių žemumų, kai imta aiškintis jo finansavimą, investuotojų nuostoliai siekia 1,8 mlrd. dolerių (FT, Reuters); „Trump Media“ parduoda bitkoinus, kad grąžintų 1 mlrd. dolerių skolos (FT). Auga „OpenAI“ investuotojų abejonės dėl vertės ir pinigų poreikio (FT). LVMH keičia „Louis Vuitton“ vadovą, krintant pardavimams - Pietro Beccari pakeis Damienas Bertrand'as iš „Loro Piana“. „Netflix“ naujam kino padaliniui vadovauti samdo buvusius „Warner Bros“ vadovus; „Tata“ valdyba pritarė didžiausio Indijos konglomerato IPO."
-  },
-  {
-   "src": "WSJ / FT / Reuters",
-   "h": "https://www.wsj.com/",
-   "t": "Middle East and energy: WSJ - Iran is now attacking the fleet of tugboats keeping Hormuz open, broadening its targets beyond tankers; Board of Peace says an 'International Stabilisation Force' will enter Gaza, possibly as soon as January (FT); Israel's Eisenkot speaks with Trump as coalition talks gain steam (Reuters); Iraq denies any intention to suspend OPEC membership amid a dispute with Saudi Arabia; European petrol prices near Iran-war lows as refineries crank up",
-   "lt": "Artimieji Rytai ir energetika: WSJ rašo, kad Iranas dabar atakuoja vilkikų laivyną, padedantį išlaikyti atvirą Hormuzo sąsiaurį, taigi taikosi nebe vien į tanklaivius. Taikos taryba teigia, kad tarptautinės stabilizavimo pajėgos į Gazą gali įžengti jau sausį (FT). Izraelio politikas Eisenkotas kalbėjosi su Trumpu, koalicijos derybos įsibėgėja (Reuters). Irakas neigia ketinantis stabdyti narystę OPEC dėl ginčo su Saudo Arabija; benzino kainos Europoje artėja prie žemiausių nuo Irano karo pradžios, nes naftos perdirbimo įmonės didina gamybą."
+   "t": "Nvidia, day three: lawmakers say general counsel Tim Teter gave more candid closed-door answers than Huang but showed no one was overseeing export controls at the chipmaker (Reuters). Huang faces a public hearing today, a top Republican alleges a larger China scandal (Axios), the DOJ subpoenas Nvidia over smuggling probes and the company launches new export-compliance measures.",
+   "lt": "„Nvidia“, trečia diena: įstatymų leidėjai sako, kad vyriausiasis teisininkas Timas Teteris uždarame posėdyje kalbėjo atviriau nei Huangas, bet paaiškėjo, jog eksporto kontrolės bendrovėje niekas neprižiūrėjo (Reuters). Šiandien Huango laukia viešas klausymas, vienas įtakingas respublikonas kalba apie didesnį su Kinija susijusį skandalą (Axios), Teisingumo departamentas pareikalavo iš „Nvidia“ dokumentų dėl kontrabandos tyrimų, o bendrovė įveda naujas eksporto taisyklių laikymosi priemones."
   },
   {
    "src": "Reuters / FT",
    "h": "https://www.reuters.com/",
-   "t": "Europe and Ukraine: families divided as Estonia shuts its border with Russia, Russia proposes a local ceasefire to repair the Zaporizhzhia nuclear plant's power line, Zelenskiy discusses security guarantees with NATO's top commander, a Kyiv hospital races to keep the lights on as strikes worsen (Reuters); Kyiv plans an insurance fund as Ukraine is deemed 'not insurable' (FT); Sarkozy loses his appeal against the Libya-funding conspiracy conviction and will go to the top court; S&P cuts France's outlook",
-   "lt": "Europa ir Ukraina: Estijai uždarius sieną su Rusija, išskiriamos šeimos; Rusija siūlo vietines paliaubas, kad būtų sutaisyta Zaporižios atominės elektrinės elektros linija; Zelenskis su vyriausiuoju NATO pajėgų vadu aptarė saugumo garantijas; Kyjivo ligoninė stengiasi išlaikyti elektros tiekimą, smūgiams stiprėjant (Reuters). Kyjivas planuoja draudimo fondą, nes Ukraina laikoma neapdraudžiama (FT). Sarkozy pralaimėjo apeliaciją dėl nuosprendžio Libijos finansavimo byloje ir kreipsis į aukščiausiąjį teismą; S&P pablogino Prancūzijos reitingo perspektyvą."
+   "t": "Ukraine: Russia pounds Ukraine overnight killing at least 21, damaging the German embassy (Reuters) and hitting the UK ambassador's residence in Kyiv (FT). Rubio warns of war spillover with 'unimaginable' dangers; OSCE ministers meet in Switzerland with the body's future clouded; Kyiv plans an insurance fund as Ukraine is deemed 'not insurable'.",
+   "lt": "Ukraina: Rusija naktį smarkiai atakavo Ukrainą, žuvo mažiausiai 21 žmogus, apgadinta Vokietijos ambasada (Reuters) ir pataikyta į Jungtinės Karalystės ambasadoriaus rezidenciją Kyjive (FT). Rubio įspėja, kad karo išplitimas keltų neįsivaizduojamų pavojų; ESBO ministrai renkasi Šveicarijoje, nors organizacijos ateitis neaiški; Kyjivas planuoja draudimo fondą, nes Ukraina laikoma neapdraudžiama."
   },
   {
-   "src": "Axios / Reuters / FT / WSJ",
-   "h": "https://www.axios.com/",
-   "t": "US politics: Axios - Jim Jordan faces a revolt from his own Freedom Caucus, MAHA ally Sara Brenner becomes acting FDA chief; a federal judge temporarily halts the execution of Fort Hood shooter Nidal Hasan; Supreme Court wrestles with Title IX workplace discrimination claims and hears the AR-15 ban case Khaya v. Cook County; Reuters - how Kennedy let measles run wild in America; FT - Trump is making his tariff wall impossible to dismantle; Southern California braces for widespread flooding from a cyclonic storm",
-   "lt": "JAV politika: Axios rašo, kad Jimas Jordanas susiduria su savo paties „Freedom Caucus“ maištu, o laikinąja FDA vadove tapo MAHA judėjimo sąjungininkė Sara Brenner. Federalinis teisėjas laikinai sustabdė Fort Hudo šaulio Nidalo Hasano egzekuciją. Aukščiausiasis Teismas svarsto ieškinius dėl diskriminacijos darbe pagal „Title IX“ ir nagrinėja AR-15 draudimo bylą „Khaya v. Cook County“. Reuters: kaip Kennedy leido tymams išplisti Amerikoje; FT: Trumpas savo muitų sieną daro nebeišardomą. Pietų Kalifornija ruošiasi dideliems potvyniams dėl cikloninės audros."
+   "src": "Reuters / FT / WSJ / Axios",
+   "h": "https://www.reuters.com/",
+   "t": "Buffett aftermath: Greg Abel on his own at Berkshire as tributes pour in; Reuters on how Buffett made philanthropy the billionaire endgame. FT - Buffett family foundations face an $8bn annual giveaway, and the six deals that shaped his career; WSJ looks back at the Buffett-Munger partnership; Kraft Heinz CEO: 'we lost an American giant'.",
+   "lt": "Po Buffetto: Gregas Abelis lieka vienas prie „Berkshire“ vairo, plūsta pagarbos žodžiai; Reuters rašo, kaip Buffettas pavertė filantropiją milijardierių kelio pabaiga. FT: Buffettų šeimos fondai kasmet turės išdalyti 8 mlrd. dolerių, apžvelgiami šeši jo karjerą nulėmę sandoriai; WSJ prisimena Buffetto ir Mungerio partnerystę; „Kraft Heinz“ vadovas: „netekome Amerikos milžino“."
+  },
+  {
+   "src": "Reuters / FT",
+   "h": "https://www.ft.com/",
+   "t": "Markets: stocks up for a sixth day but Nvidia and Fed concerns temper the mood, and the dollar rallies on US growth and rate bets (Reuters). FT - US tech stocks fall after Huang's testimony, US borrowing costs at a two-week high, Dangote raises $2bn in a bumper Nigeria refinery IPO, Trump Media dumps bitcoin to fund a $1bn debt pay-off, and OpenAI investor doubts grow as it struggles to close its round.",
+   "lt": "Rinkos: akcijos kyla šeštą dieną iš eilės, bet nuotaiką gadina nerimas dėl „Nvidia“ ir FED, o doleris brangsta dėl JAV augimo ir palūkanų lūkesčių (Reuters). FT: po Huango liudijimo JAV technologijų akcijos krito, JAV skolinimosi kaina aukščiausia per dvi savaites, „Dangote“ per Nigerijos naftos perdirbimo gamyklos IPO pritraukė 2 mlrd. dolerių, „Trump Media“ parduoda bitkoinus, kad grąžintų 1 mlrd. dolerių skolos, o „OpenAI“ investuotojų abejonės auga, nes jai sunkiai sekasi užbaigti finansavimo etapą."
+  },
+  {
+   "src": "FT / WSJ / Reuters",
+   "h": "https://www.ft.com/",
+   "t": "Europe: Spain's Feijoo vows to leave behind Sanchez's 'dark years' and curb immigration as he prepares to govern with far-right support; ECB warns Meloni's government over bank tax plans; France threatens to oppose the 'Made in Europe' deal over inclusion of Japan and South Korea (FT exclusive); cold weather sends European power prices to a four-year high; Norway replaces the head of the Nobel Peace Prize committee.",
+   "lt": "Europa: Ispanijos politikas Feijoo žada palikti praeityje Sanchezo „tamsius metus“ ir riboti imigraciją, ruošdamasis valdyti su kraštutinės dešinės parama; ECB įspėja Meloni vyriausybę dėl planų apmokestinti bankus; Prancūzija grasina nepritarti susitarimui „Made in Europe“, nes į jį įtraukiamos Japonija ir Pietų Korėja (FT); dėl šalčių elektros kainos Europoje aukščiausios per ketverius metus; Norvegija pakeitė Nobelio taikos premijos komiteto vadovą."
+  },
+  {
+   "src": "Reuters / FT",
+   "h": "https://www.reuters.com/",
+   "t": "Middle East and Asia: Eisenkot's path to ousting Netanyahu narrows as a coalition ally rules out a minority government backed by Arab factions; shipowners resort to double oil transfers to evade Iranian threats; Kim Jong Un's China state visit runs to a third day; Modi charts a path to 2029 with a sweeping electoral overhaul; Indonesia discovers rare-earth reserves worth over $200bn; China controls exports of 'legged' robots with military uses.",
+   "lt": "Artimieji Rytai ir Azija: Eisenkoto galimybės nuversti Netanyahu mažėja, nes koalicijos sąjungininkas atmeta arabų frakcijų remiamą mažumos vyriausybę; laivų savininkai naftą perkrauna du kartus, kad išvengtų Irano grasinimų; Kim Jong Uno valstybinis vizitas Kinijoje tęsiasi trečią dieną; Modi plačia rinkimų sistemos pertvarka ruošiasi 2029-iesiems; Indonezija aptiko daugiau nei 200 mlrd. dolerių vertės retųjų žemių išteklių; Kinija ima kontroliuoti vaikščiojančių robotų, tinkamų kariniams tikslams, eksportą."
+  },
+  {
+   "src": "WSJ / Reuters / Axios",
+   "h": "https://www.wsj.com/",
+   "t": "US politics: the Trump administration blames contractor L3Harris for the nationwide air-traffic ground stop and says it refuses to turn over logs; Supreme Court conservatives sceptical of AR-15 bans; Vance embraces economic populism as he weighs 2028 (Axios); the House is to vote next week on a landmark Chinese car ban; Trump's G-20 summit locks down South Florida; a new 'Perijove' Covid variant is spreading fast (Axios).",
+   "lt": "JAV politika: Trumpo administracija dėl visoje šalyje sustabdytų skrydžių kaltina rangovę „L3Harris“ ir sako, kad ši atsisako perduoti žurnalų įrašus; Aukščiausiojo Teismo konservatoriai skeptiškai vertina AR-15 draudimus; Vance'as, svarstydamas apie 2028-uosius, renkasi ekonominį populizmą (Axios); Atstovų Rūmai kitą savaitę balsuos dėl kiniškų automobilių draudimo; dėl Trumpo G-20 viršūnių susitikimo Pietų Floridoje įvesti griežti ribojimai; sparčiai plinta nauja COVID atmaina „Perijove“ (Axios)."
   },
   {
    "src": "Reuters / WSJ / FT",
-   "h": "https://www.reuters.com/",
-   "t": "Sport and misc: Duterte's ICC trial - prosecutors say he led a 'slaughter of civilians' (Reuters); Pochettino wants a transfer say but says signings alone won't fix Man United; last European spots up for grabs for the 2027 Women's World Cup; WSJ - the best TV shows of 2026, Disney's 'Hexed' flops; Reuters - what SpaceX's 'Starmind' million-satellite plan could mean, Emma Corrin leads a new 'Pride and Prejudice', Pictures of the Year; FT - Kanal Pompidou in Brussels, Pele documentary",
-   "lt": "Sportas ir kita: Duterte's teismas TBT - prokurorai teigia, kad jis vadovavo civilių žudynėms (Reuters). Pochettino nori turėti žodį dėl perėjimų, bet sako, kad vien nauji žaidėjai „Manchester United“ nepataisys; dalijamos paskutinės Europos vietos 2027 m. moterų pasaulio čempionate. WSJ: geriausi 2026 m. serialai, „Disney“ filmas „Hexed“ žlugo. Reuters: ką galėtų reikšti „SpaceX“ milijono palydovų planas „Starmind“, Emma Corrin vaidina naujoje „Puikybės ir prietarų“ ekranizacijoje, metų nuotraukos. FT: „Kanal Pompidou“ Briuselyje, dokumentinis filmas apie Pele."
+   "h": "https://www.wsj.com/",
+   "t": "Americas: floodwaters sweep through Tijuana as Pacific storms batter Mexico; Paraguay charges ex-first lady Leticia Ocampos with money laundering and orders house arrest; Canada's negotiator says Trump's new tariff threat is being taken seriously; WSJ on who is and isn't getting the biggest piece of the booming US economy; FT - America's super-rich are moving to Nashville.",
+   "lt": "Amerikos: Ramiojo vandenyno audroms talžant Meksiką, Tichuaną užliejo potvynis; Paragvajus buvusiai pirmajai poniai Leticiai Ocampos pateikė kaltinimus pinigų plovimu ir skyrė namų areštą; Kanados derybininkas sako, kad naujas Trumpo grasinimas muitais vertinamas rimtai; WSJ aiškinasi, kam atitenka didžiausia augančios JAV ekonomikos dalis; FT: turtingiausi amerikiečiai keliasi į Našvilį."
+  },
+  {
+   "src": "WSJ / Reuters / FT / Axios",
+   "h": "https://www.ft.com/",
+   "t": "Business: Starbucks open to M&A to expand its reach (WSJ); American Eagle shares -10% on denim weakness; Elliott wants Northern Star to open $26bn takeover talks with Gold Fields; Amazon Leo to invest nearly $2bn in Washington satellite production; a Belgian start-up is now Europe's most valuable private cyber firm; Bayer CEO says AI will not revolutionise medicine overnight; filmmakers plan an AI-generated Val Kilmer performance.",
+   "lt": "Verslas: „Starbucks“ svarsto įsigijimus, kad išplėstų veiklą (WSJ); „American Eagle“ akcijos atpigo 10 proc. dėl silpnų džinsų pardavimų; „Elliott“ ragina „Northern Star“ pradėti 26 mlrd. dolerių vertės derybas dėl „Gold Fields“ perėmimo; „Amazon Leo“ į palydovų gamybą Vašingtono valstijoje investuos beveik 2 mlrd. dolerių; Belgijos startuolis tapo vertingiausia privačia Europos kibernetinio saugumo įmone; „Bayer“ vadovas sako, kad DI medicinos per naktį nepakeis; kino kūrėjai planuoja DI sukurtą Valo Kilmerio vaidmenį."
+  },
+  {
+   "src": "FT / WSJ / Reuters / Axios",
+   "h": "https://www.ft.com/",
+   "t": "Opinion and features: FT - Simon Kuper on Paris's leftwing economists, Martin Wolf on the scam surge, Bob Woodward's memoir and the five rules of the office Christmas lunch; WSJ - the economics of growing old, 10 cybersecurity mistakes and digital hoarding; Sebastian Mallaby's 'The Infinity Machine' wins FT Business Book of the Year.",
+   "lt": "Komentarai ir skaitiniai: FT - Simonas Kuperis apie Paryžiaus kairiuosius ekonomistus, Martinas Wolfas apie sukčiavimo bangą, Bobo Woodwardo atsiminimai ir penkios biuro kalėdinių pietų taisyklės; WSJ - senėjimo ekonomika, 10 kibernetinio saugumo klaidų ir skaitmeninis kaupimas; Sebastiano Mallaby knyga „The Infinity Machine“ pelnė FT metų verslo knygos apdovanojimą."
+  },
+  {
+   "src": "FT / WSJ / Reuters / Axios",
+   "h": "https://www.ft.com/",
+   "t": "Sport and science: Lineker and Drogba join footballers pushing for Fifa voting rights (FT exclusive); a leaner Tiger Woods makes his latest comeback (WSJ); Dallas Mavericks and the city agree a $3.2bn downtown arena; astronomers unveil the most detailed Milky Way map yet from Gaia (Axios); Senegal asks TikTok to remove migrant-boat content amid a surge in deaths at sea.",
+   "lt": "Sportas ir mokslas: Linekeris ir Drogba prisijungė prie futbolininkų, siekiančių balsavimo teisės FIFA (FT); sulieknėjęs Tigeris Woodsas vėl grįžta į varžybas (WSJ); Dalaso „Mavericks“ ir miestas susitarė dėl 3,2 mlrd. dolerių vertės arenos centre; astronomai pristatė kol kas išsamiausią Paukščių Tako žemėlapį pagal „Gaia“ duomenis (Axios); Senegalas prašo „TikTok“ šalinti turinį apie migrantų laivus, nes jūroje žūsta vis daugiau žmonių."
   }
  ]
 }
