@@ -1,5 +1,5 @@
 {
-"v": "recheck-2026-12-04c",
+"v": "recheck-2026-12-04d",
 "note": "Academic sources (books and journal articles) in place of Wikipedia and encyclopedia checks. Every reference was confirmed to exist in OpenAlex on 2026-12-04. Each suggested link is graded by what it rests on: t = one work cites, answers or extends the other; l = the comparison is made in the scholarship; o = Sazed's own comparison; w = loose.",
 "skipOrigins": [
 "reading",
@@ -1788,6 +1788,199 @@
 "apa": "Taylor, C. (1992). The politics of recognition. In A. Gutmann (Ed.), Multiculturalism and \"The politics of recognition\" (pp. 25-73). Princeton University Press.",
 "kind": "academic",
 "primary": true
+},
+"aristotle-akrasia": {
+"on": "2026-12-04",
+"name": "Aristotle (2000) Nicomachean ethics",
+"url": "https://doi.org/10.1017/cbo9780511802058",
+"apa": "Aristotle. (2000). Nicomachean ethics (R. Crisp, Ed. & Trans.). Cambridge University Press.",
+"kind": "academic",
+"primary": true
+},
+"aristotle-eudaimonia-function": {
+"on": "2026-12-04",
+"name": "Kraut, R. (1989) Aristotle on the human good",
+"url": "https://doi.org/10.2307/j.ctv19fvzpf",
+"apa": "Kraut, R. (1989). Aristotle on the human good. Princeton University Press.",
+"kind": "academic"
+},
+"plato-cave-allegory": {
+"on": "2026-12-04",
+"name": "Ferrari, G. R. F. (Ed.) (2007) The Cambridge companion to Plato's Republic",
+"url": "https://doi.org/10.1017/ccol0521839637",
+"apa": "Ferrari, G. R. F. (Ed.). (2007). The Cambridge companion to Plato's Republic. Cambridge University Press.",
+"kind": "academic"
+},
+"hegel-master-slave": {
+"on": "2026-12-04",
+"name": "Hegel, G. W. F. (2018) The phenomenology of spirit",
+"url": "https://doi.org/10.1017/9781139050494.002",
+"apa": "Hegel, G. W. F. (2018). The phenomenology of spirit (T. Pinkard, Trans.). Cambridge University Press. (Original work published 1807)",
+"kind": "academic",
+"primary": true
+},
+"montesquieu-separation-of-powers": {
+"on": "2026-12-04",
+"name": "Shackleton, R. (1949) Montesquieu, Bolingbroke, and the separation of powers",
+"url": "https://doi.org/10.1093/fs/iii.1.25",
+"apa": "Shackleton, R. (1949). Montesquieu, Bolingbroke, and the separation of powers. French Studies, 3(1).",
+"kind": "academic"
+},
+"wollstonecraft-vindication": {
+"on": "2026-12-04",
+"name": "Wollstonecraft, M. (1995) A vindication of the rights of men and A vindication of the rights of woman",
+"url": "https://doi.org/10.1017/cbo9780511841231",
+"apa": "Wollstonecraft, M. (1995). A vindication of the rights of men and A vindication of the rights of woman (S. Tomaselli, Ed.). Cambridge University Press. (Original works published 1790, 1792)",
+"kind": "academic",
+"primary": true
+},
+"xunzi-human-nature-bad": {
+"on": "2026-12-04",
+"name": "Hutton, E. L. (Trans.) (2014) Xunzi: The complete text",
+"url": "https://doi.org/10.2307/j.ctt6wq19b",
+"apa": "Hutton, E. L. (Trans.). (2014). Xunzi: The complete text. Princeton University Press.",
+"kind": "academic",
+"primary": true
+},
+"goodman-new-riddle-of-induction": {
+"on": "2026-12-04",
+"name": "Stalker, D. (Ed.) (1994) Grue! The new riddle of induction",
+"url": "https://openalex.org/W1607082337",
+"apa": "Stalker, D. (Ed.). (1994). Grue! The new riddle of induction. Open Court.",
+"kind": "academic"
+},
+"rorty-mirror-of-nature": {
+"on": "2026-12-04",
+"name": "Rorty, R. (2009) Philosophy and the mirror of nature",
+"url": "https://doi.org/10.1515/9781400833061",
+"apa": "Rorty, R. (2009). Philosophy and the mirror of nature (30th anniversary ed.). Princeton University Press. (Original work published 1979)",
+"kind": "academic",
+"primary": true
+},
+"ramsey-dutch-book": {
+"on": "2026-12-04",
+"name": "Ramsey, F. P. (2013) The foundations of mathematics and other logical essays",
+"url": "https://doi.org/10.4324/9781315887814",
+"apa": "Ramsey, F. P. (2013). The foundations of mathematics and other logical essays. Routledge. (Original work published 1931; contains 'Truth and probability')",
+"kind": "academic",
+"primary": true
+},
+"ryle-ghost-in-the-machine": {
+"on": "2026-12-04",
+"name": "Ryle, G. (2009) The concept of mind",
+"url": "https://doi.org/10.4324/9780203875858",
+"apa": "Ryle, G. (2009). The concept of mind (60th anniversary ed.). Routledge. (Original work published 1949)",
+"kind": "academic",
+"primary": true
+},
+"searle-chinese-room": {
+"on": "2026-12-04",
+"name": "Searle, J. R. (1980) Minds, brains, and programs",
+"url": "https://doi.org/10.1017/s0140525x00005756",
+"apa": "Searle, J. R. (1980). Minds, brains, and programs. Behavioral and Brain Sciences, 3(3), 417-424.",
+"kind": "academic",
+"primary": true
+},
+"chalmers-hard-problem": {
+"on": "2026-12-04",
+"name": "Chalmers, D. J. (2010) The character of consciousness",
+"url": "https://doi.org/10.1093/acprof:oso/9780195311105.001.0001",
+"apa": "Chalmers, D. J. (2010). The character of consciousness. Oxford University Press. (Reprints 'Facing up to the problem of consciousness', 1995)",
+"kind": "academic",
+"primary": true
+},
+"wittgenstein-private-language": {
+"on": "2026-12-04",
+"name": "Kripke, S. A. (1982) Wittgenstein on rules and private language",
+"url": "https://openalex.org/W2284904207",
+"apa": "Kripke, S. A. (1982). Wittgenstein on rules and private language: An elementary exposition. Harvard University Press.",
+"kind": "academic"
+},
+"wittgenstein-picture-theory": {
+"on": "2026-12-04",
+"name": "Wittgenstein, L. (2003) Tractatus logico-philosophicus",
+"url": "https://doi.org/10.4324/9780203010341",
+"apa": "Wittgenstein, L. (2003). Tractatus logico-philosophicus. Routledge. (Original work published 1921)",
+"kind": "academic",
+"primary": true
+},
+"langton-silencing": {
+"on": "2026-12-04",
+"name": "Langton, R. (2009) Sexual solipsism",
+"url": "https://doi.org/10.1093/acprof:oso/9780199247066.001.0001",
+"apa": "Langton, R. (2009). Sexual solipsism: Philosophical essays on pornography and objectification. Oxford University Press. (Reprints 'Speech acts and unspeakable acts', 1993)",
+"kind": "academic",
+"primary": true
+},
+"nietzsche-death-of-god": {
+"on": "2026-12-04",
+"name": "Nietzsche, F. (2001) The gay science",
+"url": "https://openalex.org/W1511968319",
+"apa": "Nietzsche, F. (2001). The gay science (B. Williams, Ed.; J. Nauckhoff, Trans.). Cambridge University Press. (Original work published 1882)",
+"kind": "academic",
+"primary": true
+},
+"sartre-bad-faith": {
+"on": "2026-12-04",
+"name": "Sartre, J.-P. (1969) Being and nothingness",
+"url": "https://doi.org/10.4324/9780203980965",
+"apa": "Sartre, J.-P. (1969). Being and nothingness: An essay on phenomenological ontology (H. E. Barnes, Trans.). Routledge. (Original work published 1943)",
+"kind": "academic",
+"primary": true
+},
+"marx-alienation": {
+"on": "2026-12-04",
+"name": "Ollman, B. (1977) Alienation: Marx's conception of man in a capitalist society",
+"url": "https://doi.org/10.1017/cbo9780511611902",
+"apa": "Ollman, B. (1977). Alienation: Marx's conception of man in a capitalist society (2nd ed.). Cambridge University Press.",
+"kind": "academic"
+},
+"foucault-governmentality": {
+"on": "2026-12-04",
+"name": "Foucault, M. (2007) Security, territory, population",
+"url": "https://openalex.org/W2464117389",
+"apa": "Foucault, M. (2007). Security, territory, population: Lectures at the Collège de France, 1977-78 (M. Senellart, Ed.; G. Burchell, Trans.). Palgrave Macmillan.",
+"kind": "academic",
+"primary": true
+},
+"said-orientalism": {
+"on": "2026-12-04",
+"name": "Said, E. W. (1985) Orientalism reconsidered",
+"url": "https://doi.org/10.2307/1354282",
+"apa": "Said, E. W. (1985). Orientalism reconsidered. Cultural Critique, (1), 89-107.",
+"kind": "academic",
+"primary": true
+},
+"du-bois-double-consciousness": {
+"on": "2026-12-04",
+"name": "Du Bois, W. E. B. (1903) The souls of Black folk",
+"url": "https://openalex.org/W2145675176",
+"apa": "Du Bois, W. E. B. (1903). The souls of Black folk: Essays and sketches. A. C. McClurg.",
+"kind": "academic",
+"primary": true
+},
+"feuerbach-projection": {
+"on": "2026-12-04",
+"name": "Feuerbach, L. (2011) The essence of Christianity",
+"url": "https://doi.org/10.4324/9781003427865-14",
+"apa": "Feuerbach, L. (2011). The essence of Christianity (M. Evans, Trans.). In Literature and philosophy in nineteenth century British culture (Vol. 2). Routledge. (Original work published 1841)",
+"kind": "academic",
+"primary": true
+},
+"mulvey-male-gaze": {
+"on": "2026-12-04",
+"name": "Mulvey, L. (1975) Visual pleasure and narrative cinema",
+"url": "https://doi.org/10.1093/screen/16.3.6",
+"apa": "Mulvey, L. (1975). Visual pleasure and narrative cinema. Screen, 16(3), 6-18.",
+"kind": "academic",
+"primary": true
+},
+"spinoza-one-substance": {
+"on": "2026-12-04",
+"name": "Della Rocca, M. (2008) Spinoza",
+"url": "https://doi.org/10.4324/9780203894583",
+"apa": "Della Rocca, M. (2008). Spinoza. Routledge.",
+"kind": "academic"
 }
 },
 "fixes": [
