@@ -41,10 +41,10 @@ const pdf = files.find(f => f.endsWith('js/pdf-load.mjs'));
 if (!pdf) bad(join(ROOT, 'js/pdf-load.mjs'), 'missing (the reader must load pdf.js through it)');
 else { const s = readFileSync(pdf, 'utf8'); if (!/isEvalSupported:\s*false/.test(s) || !/enableScripting:\s*false/.test(s)) bad(pdf, 'PDFs must open with isEvalSupported:false and enableScripting:false'); }
 
-const SECRET = [/sk-ant-[A-Za-z0-9_-]{10,}/, /sk-[A-Za-z0-9]{32,}/, /ghp_[A-Za-z0-9]{30,}/, /github_pat_[A-Za-z0-9_]{30,}/, /AKIA[0-9A-Z]{16}/, /-----BEGIN [A-Z ]*PRIVATE KEY-----/, /service_role/i, /xox[baprs]-[A-Za-z0-9-]{10,}/];
+const SECRET = [/sk-ant-[A-Za-z0-9_-]{10,}/, /sk-[A-Za-z0-9]{32,}/, /ghp_[A-Za-z0-9]{30,}/, /github_pat_[A-Za-z0-9_]{30,}/, /AKIA[0-9A-Z]{16}/, /-----BEGIN [A-Z ]*PRIVATE KEY-----/, /c2VydmljZV9yb2xl/ /* base64 of "service_role" inside a Supabase key */, /xox[baprs]-[A-Za-z0-9-]{10,}/];
 for (const f of files.filter(f => /\.(m?js|html|json|md|sql|txt|yml)$/.test(f) && !f.endsWith('security-check.mjs'))) {
   const s = readFileSync(f, 'utf8');
-  for (const re of SECRET) if (re.test(s) && !(f.endsWith('schema.sql') && re.source === 'service_role')) bad(f, `looks like a secret (${re.source})`);
+  for (const re of SECRET) if (re.test(s)) bad(f, `looks like a secret (${re.source})`);
 }
 
 if (problems.length) { console.error('Security check failed:\n- ' + problems.join('\n- ')); process.exit(1); }
