@@ -2,6 +2,8 @@
 (function (KV) {
   const E = KV.esc;
   const today = () => KV.today();
+  /* one line saying what an idea was checked against: an academic book or article (kind 'academic'), or an older reference-work check */
+  const chk = i => { const c = i.checked || {}; const a = `<a href="${E(c.url)}" target="_blank" rel="noopener">${E((c.kind === 'academic' && c.apa) || c.name || 'a source')} ↗</a>`; return c.kind === 'academic' ? `${c.primary ? 'Checked against the work itself' : 'Academic source'}: ${a} · reference confirmed in OpenAlex on ${E(c.on || '')}` : `Citation and core claims checked against ${a} on ${E(c.on || '')}`; };
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const isDark = () => { const t = document.documentElement.getAttribute('data-theme'); return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; };
   const hashStr = s => { let h = 2166136261; for (const ch of String(s)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
@@ -151,7 +153,7 @@
         <div><div class="label" style="margin-bottom:6px">Connections</div><div class="chips">${connChips(i)}</div></div>
         ${actionsRow(i)}
         <form class="form" data-form="ideaNote"><input type="hidden" name="id" value="${E(i.id)}"><label class="full"><span>My note</span><textarea class="in" name="note" rows="2" placeholder="what you make of it, where it fits in an essay">${E(i.note || '')}</textarea></label><button class="btn sm" style="justify-self:start">Save note</button></form>
-        <div class="ailabel"><i></i>${i.origin === 'mine' ? 'Your own entry' : ((i.quotes || []).length ? `Summary and links written by ${E(KV.names.assistant)}; quotes checked word for word against the source` : (i.checked && i.checked.url ? `Summary and links written by ${E(KV.names.assistant)}. Citation and core claims checked against <a href="${E(i.checked.url)}" target="_blank" rel="noopener">${E(i.checked.name || 'a source')} ↗</a> on ${E(i.checked.on || '')}; no quotes yet` : `Summary and links written by ${E(KV.names.assistant)} from general knowledge of the work, not checked against the text; no quotes yet`))}</div>${i.source && i.source.apa ? `<div class="meta">Source: ${E(i.source.apa)}</div>` : ''}
+        <div class="ailabel"><i></i><span>${i.origin === 'mine' ? 'Your own entry' : ((i.quotes || []).length ? `Summary and links written by ${E(KV.names.assistant)}; quotes checked word for word against the source` : (i.checked && i.checked.url ? `Summary and links written by ${E(KV.names.assistant)}. ${chk(i)}; no quotes yet` : `Summary and links written by ${E(KV.names.assistant)} from general knowledge of the work, not checked against the text; no quotes yet`))}</span></div>${i.source && i.source.apa ? `<div class="meta">Source: ${E(i.source.apa)}</div>` : ''}
       </div></section>`;
   }
 
@@ -187,8 +189,8 @@
       ${heroCard(hero)}
       <section class="card"><div class="strip"><span>Library</span><b><span id="ideacount">${filtered().length}</span> shown</b></div><div class="body">
         <div class="ibar"><input class="in" id="ideaq" type="search" placeholder="search ideas, thinkers, quotes" value="${E(F.q)}" autocomplete="off">
-          <select class="in" data-change="ideaSort" style="width:auto"><option value="new" ${F.sort === 'new' ? 'selected' : ''}>newest</option><option value="az" ${F.sort === 'az' ? 'selected' : ''}>A to Z</option><option value="thinker" ${F.sort === 'thinker' ? 'selected' : ''}>thinker</option><option value="era" ${F.sort === 'era' ? 'selected' : ''}>era</option></select>
-          ${courses.length ? `<select class="in" data-change="ideaCourse" style="width:auto;max-width:220px"><option value="all">all courses</option>${courses.map(c => `<option ${F.course === c ? 'selected' : ''}>${E(c)}</option>`).join('')}</select>` : ''}<select class="in" data-change="ideaLens" style="width:auto" title="show only ideas a lens claims"><option value="all">any lens</option>${LK.map(k => `<option value="${k}" ${F.lens === k ? 'selected' : ''}>${E(LENSES[k].label)}</option>`).join('')}</select></div>
+          <select class="in" aria-label="Sort ideas" data-change="ideaSort" style="width:auto"><option value="new" ${F.sort === 'new' ? 'selected' : ''}>newest</option><option value="az" ${F.sort === 'az' ? 'selected' : ''}>A to Z</option><option value="thinker" ${F.sort === 'thinker' ? 'selected' : ''}>thinker</option><option value="era" ${F.sort === 'era' ? 'selected' : ''}>era</option></select>
+          ${courses.length ? `<select class="in" aria-label="Filter ideas by course" data-change="ideaCourse" style="width:auto;max-width:220px"><option value="all">all courses</option>${courses.map(c => `<option ${F.course === c ? 'selected' : ''}>${E(c)}</option>`).join('')}</select>` : ''}<select class="in" data-change="ideaLens" style="width:auto" title="show only ideas a lens claims"><option value="all">any lens</option>${LK.map(k => `<option value="${k}" ${F.lens === k ? 'selected' : ''}>${E(LENSES[k].label)}</option>`).join('')}</select></div>
         <div class="chips fchips">${chip('field', 'all', 'all fields')}${FKEYS.filter(k => counts[k]).map(k => chip('field', k, `${FIELDS[k].label} ${counts[k]}`, `<i class="dot" style="background:${fcol(k)}"></i>`)).join('')}</div>
         <div class="chips fchips">${chip('origin', 'all', 'any origin')}${chip('origin', 'reading', 'from readings')}${chip('origin', 'classic', 'classics')}${chip('origin', 'daily', 'daily drops')}<button class="btn sm ${F.fav ? '' : 'ghost'}" data-act="ideaFav2">★ saved</button></div>
         <div class="igridlib" id="ideagrid">${gridHtml()}</div>
@@ -222,9 +224,9 @@
       ${actionsRow(i)}
       <div class="dtext" style="white-space:normal">${E(i.summary || '')}</div>
       ${lensLine(i.id)}
-      <div class="ailabel"><i></i>${i.origin === 'mine' ? 'Your own entry' : ((i.quotes || []).length ? `Written by ${E(KV.names.assistant)}; quotes checked word for word against the source` : (i.checked && i.checked.url ? `Written by ${E(KV.names.assistant)}. Citation and core claims checked against <a href="${E(i.checked.url)}" target="_blank" rel="noopener">${E(i.checked.name || 'a source')} ↗</a> on ${E(i.checked.on || '')}; no quotes yet` : `Written by ${E(KV.names.assistant)} from general knowledge of the work, not checked against the text; no quotes yet`))}</div>
+      <div class="ailabel"><i></i><span>${i.origin === 'mine' ? 'Your own entry' : ((i.quotes || []).length ? `Written by ${E(KV.names.assistant)}; quotes checked word for word against the source` : (i.checked && i.checked.url ? `Written by ${E(KV.names.assistant)}. ${chk(i)}; no quotes yet` : `Written by ${E(KV.names.assistant)} from general knowledge of the work, not checked against the text; no quotes yet`))}</span></div>
       ${(i.keyClaims || []).length ? `<div><div class="label">Key claims</div><ul class="iclaims">${i.keyClaims.map(c => `<li>${E(c)}</li>`).join('')}</ul></div>` : ''}
-      <div><div class="label" style="margin-bottom:6px">Quotes</div>${quotesHtml(i)}</div>
+      ${(i.quotes || []).length ? `<div><div class="label" style="margin-bottom:6px">Quotes</div>${quotesHtml(i)}</div>` : ''}
       ${(i.terms || []).length ? `<div><div class="label">Terms</div><div class="iterms">${i.terms.map(t => `<span class="tag">${E(t)}</span>`).join('')}</div></div>` : ''}
       ${i.question ? `<div class="iq"><span class="label">Think with it</span><div>${E(i.question)}</div></div>` : ''}
       <div><div class="label" style="margin-bottom:4px">Connections · ${ls.length}</div>${ls.map(l => linkRow(l, id)).join('') || '<div class="meta">none yet</div>'}</div>
@@ -729,10 +731,16 @@
       const res = await fetch('data/ideas/rechecks.json'); if (!res.ok) return; const pack = await res.json();
       const st = KV.doc('ideas/canon'); if (!pack || !pack.v || !pack.checked || (st.rechecks && st.rechecks[pack.v])) return;
       const have = KV.S.col.ideas || {}; if (Object.keys(have).length < 40) return;
-      const todo = Object.keys(pack.checked).filter(id => { const d = have[id], c = pack.checked[id]; return d && c && c.url && !(d.checked && d.checked.url === c.url && d.checked.on === c.on); });
+      const skip = pack.skipOrigins || []; const todo = Object.keys(pack.checked).filter(id => { const d = have[id], c = pack.checked[id]; return d && c && c.url && skip.indexOf(d.origin) < 0 && !(d.checked && d.checked.url === c.url && d.checked.on === c.on); });
       for (let k = 0; k < todo.length; k += 6) { await Promise.all(todo.slice(k, k + 6).map(id => KV.S.col.ideas[id] ? KV.save('ideas', id, Object.assign({}, KV.S.col.ideas[id], { checked: pack.checked[id] })) : null)); await new Promise(r => setTimeout(r, 260)); }
+      let fixed = 0;
+      for (const f of (pack.fixes || [])) { const d = KV.S.col.ideas[f.id]; if (!d || !Array.isArray(d.links)) continue; let hit = false; let links = d.links.map(l => Object.assign({}, l));
+        if (f.op === 'rewhy') links.forEach(l => { if (l.to === f.to && l.why !== f.why) { l.why = f.why; hit = true; } });
+        if (f.op === 'retype') links.forEach(l => { if (l.to === f.to && l.type !== f.type) { l.type = f.type; hit = true; } });
+        if (f.op === 'unlink') { const n = links.length; links = links.filter(l => l.to !== f.to); hit = links.length !== n; }
+        if (hit) { await KV.save('ideas', f.id, Object.assign({}, KV.S.col.ideas[f.id], { links })); fixed++; } }
       await KV.setDoc('ideas/canon', Object.assign({}, KV.doc('ideas/canon'), { rechecks: Object.assign({}, st.rechecks || {}, { [pack.v]: { at: new Date().toISOString(), updated: todo.length } }) }));
-      if (todo.length) KV.toast(todo.length + ' ideas re-checked against better sources');
+      if (todo.length || fixed) KV.toast(todo.length + ' ideas now cite academic sources' + (fixed ? ' · ' + fixed + ' link notes corrected' : ''));
     } catch (e) { console.warn('rechecks', e); } finally { applyRechecks.busy = false; }
   }
   setTimeout(applyRechecks, 9000);

@@ -169,7 +169,9 @@ select.in{font-family:var(--body)}
 .form label span{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
 .form .full{grid-column:1/-1}
 .empty{padding:16px;border:1px dashed var(--line2);color:var(--mute);font-size:13px}
-.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 14px;border-radius:6px;font-family:var(--body);font-size:13px;z-index:60;display:flex;gap:14px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+/* a long unbroken word (a URL in a quote, a pasted hash) must wrap, not widen the page on a phone */
+#main,.sheet{overflow-wrap:break-word}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 14px;border-radius:6px;font-family:var(--body);font-size:13px;z-index:80;max-width:calc(100vw - 24px);display:flex;gap:14px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
 .toast.undo{bottom:calc(68px + env(safe-area-inset-bottom,0px))}
 .toast button{background:transparent;border:0;color:var(--accent);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:0;cursor:pointer;font-weight:700}
 table.tbl{width:100%;border-collapse:collapse;font-size:13px}
