@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T04:52:17Z",
+ "updatedAt": "2026-12-07T05:05:26Z",
  "items": [
   {
    "id": "lapelyte-candy-shop-cac-vilnius",
@@ -146,68 +146,100 @@
    "url": "https://www.lrt.lt/en/news-in-english/19/3133068/lithuania-s-lost-shtetl-museum-nominated-for-european-museum-of-the-year-award"
   },
   {
-   "id": "beeple-machine-memory-miami",
-   "title": "Beeple's Machine Memory at Art Basel Miami Beach",
-   "title_lt": "Beeple kūrinys „Machine Memory“ mugėje „Art Basel Miami Beach“",
+   "id": "macleod-brown-sapieha-palace-fellow",
+   "title": "Celeste MacLeod-Brown named Curatorial Fellow at Sapieha Palace",
+   "title_lt": "Celeste MacLeod-Brown - nauja Sapiegų rūmų kuratorė stažuotoja",
+   "kind": "news",
+   "countries": [
+    "LTU"
+   ],
+   "lat": 54.68,
+   "lon": 25.28,
+   "date": "2026-12-04",
+   "note": "Upė Foundation has appointed the Edinburgh-based curator and writer to a full-time fellowship of 12 to 18 months at Sapieha Palace, a branch of the Contemporary Art Centre in Vilnius, starting in January 2027. She will curate an exhibition with a public programme in the Northern Gallery.",
+   "note_lt": "Fondas „Upė“ Edinburge gyvenančią kuratorę ir rašytoją paskyrė 12-18 mėnesių visos darbo dienos stažuotei Sapiegų rūmuose, Šiuolaikinio meno centro padalinyje Vilniuje, nuo 2027 m. sausio. Ji kuruos parodą su viešąja programa Šiaurinėje galerijoje.",
+   "source": "e-flux",
+   "url": "https://www.e-flux.com/announcements/6788646/curatorial-fellow-celeste-macleod-brown-joins-sapieha-palace"
+  },
+  {
+   "id": "rixc-northern-climate-residencies-open-call",
+   "title": "Open call: RIXC Northern Climate Practices art and science residencies",
+   "title_lt": "Kvietimas teikti paraiškas: RIXC meno ir mokslo rezidencijos „Northern Climate Practices“",
+   "kind": "news",
+   "countries": [
+    "LVA"
+   ],
+   "lat": 56.95,
+   "lon": 24.11,
+   "date": "2026-11-14",
+   "note": "RIXC Center for New Media Culture invites Nordic and Baltic artists working across art, science and technology to apply by 31 December for two-month residencies in Riga and the Talsi region in 2027 and 2028. The focus is ecological and climate work with sound, data visualisation, immersive media and XR; each of the five places comes with a 3,000 euro stipend, accommodation and travel.",
+   "note_lt": "RIXC naujųjų medijų kultūros centras kviečia Šiaurės ir Baltijos šalių menininkus, dirbančius meno, mokslo ir technologijų sandūroje, iki gruodžio 31 d. teikti paraiškas dviejų mėnesių rezidencijoms Rygoje ir Talsų krašte 2027 ir 2028 m. Dėmesys skiriamas ekologijos ir klimato temoms pasitelkiant garsą, duomenų vizualizaciją, imersines medijas ir XR; kiekvienai iš penkių vietų skiriama 3000 eurų stipendija, apgyvendinimas ir kelionės išlaidos.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/open-call-rixc-northern-climate-practices-baltic-nordic-art-science-residencies-2027-2028/"
+  },
+  {
+   "id": "ekkm-land-of-words-closing-week",
+   "title": "We Have a Land of Words: closing week at EKKM",
+   "title_lt": "„We Have a Land of Words“: paskutinė parodos savaitė EKKM",
+   "kind": "exhibition",
+   "countries": [
+    "EST"
+   ],
+   "lat": 59.44,
+   "lon": 24.75,
+   "date": "2026-12-10",
+   "note": "The exhibition at the Contemporary Art Museum of Estonia, curated by Evelyn Raudsepp, closes on 13 December. Its public programme ends with a concert-party with IDA radio on the evening of 10 December and a curator tour in Estonian on 13 December at 5 pm.",
+   "note_lt": "Evelyn Raudsepp kuruota paroda Estijos šiuolaikinio meno muziejuje (EKKM) veikia iki gruodžio 13 d. Viešąją programą užbaigs koncertas-vakarėlis su radiju IDA gruodžio 10 d. vakarą ir kuratorės ekskursija estų kalba gruodžio 13 d. 17 val.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/public-programme-of-the-new-ekkm-exhibition-we-have-a-land-of-words/"
+  },
+  {
+   "id": "art-basel-zero-10-generation",
+   "title": "Zero 10: digital art sector at Art Basel Miami Beach",
+   "title_lt": "„Zero 10“: skaitmeninio meno sektorius mugėje „Art Basel Miami Beach“",
    "kind": "news",
    "countries": [
     "USA"
    ],
    "lat": 25.79,
    "lon": -80.13,
-   "date": "2026-12-03",
-   "note": "Among the talking points of the fair is a four-screen kinetic sculpture by Beeple that generates 30 seconds of new video every day over 1,024 days, until 2029. Also noted: a humanoid robot by Rachel Lee Hovnanian whose conversation runs on an AI model, and playable ping-pong sculptures in Collins Park.",
-   "note_lt": "Vienas labiausiai aptariamų mugės darbų - Beeple keturių ekranų kinetinė skulptūra, kuri 1024 dienas, iki 2029 m., kasdien sugeneruos po 30 sekundžių naujo vaizdo. Taip pat minimas Rachel Lee Hovnanian humanoidinis robotas, kalbantis pasitelkus DI modelį, ir stalo tenisui tinkamos skulptūros Kolinso parke.",
+   "date": "2026-12-02",
+   "note": "The fair's digital-art sector, organised by Karen Archey and Eli Scheinman, showed 19 projects from 21 galleries around authorship, AI and blockchain. Works included Studio Drift's robotic \"Murmuring Minds\" and an AI-steered ferrofluid installation with sound by Sarah Meyohas, alongside archive material from the 1969 Buenos Aires computer-art project \"Arte y Cibernética\".",
+   "note_lt": "Mugės skaitmeninio meno sektoriuje, kurį rengė Karen Archey ir Eli Scheinmanas, pristatyta 19 projektų iš 21 galerijos autorystės, DI ir blokų grandinės temomis. Tarp darbų - „Studio Drift“ robotinė instaliacija „Murmuring Minds“ ir Sarah Meyohas DI valdoma ferofluido instaliacija su garsu, taip pat archyvinė 1969 m. Buenos Airių kompiuterinio meno projekto „Arte y Cibernética“ medžiaga.",
    "source": "The Art Newspaper",
-   "url": "https://www.theartnewspaper.com/2026/12/03/art-basel-miami-beach-diary-the-moon-meets-the-stars-2026"
+   "url": "https://www.theartnewspaper.com/2026/12/02/art-basels-zero-10-sector-takes-digital-art-back-to-the-future"
   },
   {
-   "id": "art-basel-miami-2026",
-   "title": "Art Basel Miami Beach",
-   "title_lt": "Art Basel Miami Beach",
-   "kind": "fair",
+   "id": "beloufa-algospeak-lisbon",
+   "title": "Neïl Beloufa: Algospeak",
+   "title_lt": "Neïl Beloufa: „Algospeak“",
+   "kind": "exhibition",
+   "countries": [
+    "PRT"
+   ],
+   "lat": 38.72,
+   "lon": -9.14,
+   "date": "2026-12-03",
+   "note": "The artist's first exhibition in Portugal, at MAC/CCB in Lisbon from 3 December 2026 to 9 May 2027. Works from 2019 to 2026 combine sculpture, interactive installation and speculative fiction about geopolitics and online media.",
+   "note_lt": "Pirmoji menininko paroda Portugalijoje - MAC/CCB muziejuje Lisabonoje nuo 2026 m. gruodžio 3 d. iki 2027 m. gegužės 9 d. 2019-2026 m. darbuose jungiama skulptūra, interaktyvi instaliacija ir spekuliatyvi fikcija apie geopolitiką ir interneto medijas.",
+   "source": "Ocula",
+   "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
+  },
+  {
+   "id": "da-corte-the-party-buffalo",
+   "title": "Alex Da Corte: The Party",
+   "title_lt": "Alex Da Corte: „The Party“",
+   "kind": "exhibition",
    "countries": [
     "USA"
    ],
-   "lat": 25.79,
-   "lon": -80.13,
-   "date": "2026-12-04",
-   "note": "The December fair brings together work from 272 international galleries, 4 to 6 December.",
-   "note_lt": "Gruodžio mugėje pristatomi 272 tarptautinių galerijų darbai, gruodžio 4-6 d.",
-   "source": "Wanted",
-   "url": "https://www.wantedonline.co.za/culture/2026-11-30-december-2026-culture-guide-what-to-see-do-and-experience/"
-  },
-  {
-   "id": "design-miami-2026",
-   "title": "Design Miami, 22nd edition",
-   "title_lt": "Design Miami, 22-asis leidimas",
-   "kind": "fair",
-   "countries": [
-    "USA"
-   ],
-   "lat": 25.8,
-   "lon": -80.19,
-   "date": "2026-12-01",
-   "note": "More than 70 exhibitors of collectable design under the theme \"Unveiling\", 1 to 6 December.",
-   "note_lt": "Daugiau nei 70 kolekcinio dizaino dalyvių, tema „Unveiling“, gruodžio 1-6 d.",
-   "source": "Wanted",
-   "url": "https://www.wantedonline.co.za/culture/2026-11-30-december-2026-culture-guide-what-to-see-do-and-experience/"
-  },
-  {
-   "id": "bio-29-ljubljana",
-   "title": "BIO 29, Biennial of Design",
-   "title_lt": "BIO 29, dizaino bienalė",
-   "kind": "biennial",
-   "countries": [
-    "SVN"
-   ],
-   "lat": 46.05,
-   "lon": 14.51,
-   "date": "2026-12-01",
-   "note": "The 29th Biennial of Design in Ljubljana, organised by the Museum of Architecture and Design and the Centre for Creativity.",
-   "note_lt": "29-oji dizaino bienalė Liublianoje, kurią rengia Architektūros ir dizaino muziejus bei Kūrybiškumo centras.",
-   "source": "Wanted",
-   "url": "https://www.wantedonline.co.za/culture/2026-11-30-december-2026-culture-guide-what-to-see-do-and-experience/"
+   "lat": 42.89,
+   "lon": -78.88,
+   "date": "2026-12-11",
+   "note": "A video installation built around a stop-motion opera with a Spanish libretto, taking Marisol's 1965-66 sculptural group \"The Party\" as its starting point. Buffalo AKG Art Museum, 11 December 2026 to 3 May 2027.",
+   "note_lt": "Vaizdo instaliacija, kurios pagrindas - kadrinės animacijos opera su ispanišku libretu, o atspirties taškas - Marisol 1965-1966 m. skulptūrų grupė „The Party“. „Buffalo AKG“ meno muziejus, nuo 2026 m. gruodžio 11 d. iki 2027 m. gegužės 3 d.",
+   "source": "Ocula",
+   "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
   },
   {
    "id": "guggenheim-abu-dhabi-opens",
@@ -226,22 +258,6 @@
    "url": "https://www.artnews.com/list/art-news/news/winter-art-preview-1234807456/"
   },
   {
-   "id": "shigeru-ban-pompidou-metz",
-   "title": "Shigeru Ban: Building a Better World",
-   "title_lt": "Shigeru Ban: kuriant geresnį pasaulį",
-   "kind": "exhibition",
-   "countries": [
-    "FRA"
-   ],
-   "lat": 49.11,
-   "lon": 6.18,
-   "date": "2026-12-05",
-   "note": "Centre Pompidou-Metz, 5 December 2026 to 30 August 2027.",
-   "note_lt": "Pompidou centras Mece, nuo 2026 m. gruodžio 5 d. iki 2027 m. rugpjūčio 30 d.",
-   "source": "designboom",
-   "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
-  },
-  {
    "id": "quantum-effect-turin",
    "title": "The Quantum Effect",
    "title_lt": "Kvantinis efektas",
@@ -256,22 +272,6 @@
    "note_lt": "Grupinė paroda „OGR Torino“, veikia iki 2027 m. vasario 25 d.",
    "source": "designboom",
    "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
-  },
-  {
-   "id": "okada-phantom-horse-tokyo",
-   "title": "Atsushi Okada, The Phantom Horse: Yururi Island 1950-2026",
-   "title_lt": "Atsushi Okada, „Vaiduokliškas žirgas: Yururi sala 1950-2026“",
-   "kind": "exhibition",
-   "countries": [
-    "JPN"
-   ],
-   "lat": 35.64,
-   "lon": 139.71,
-   "date": "2026-12-01",
-   "note": "Tokyo Photographic Art Museum, 1 December 2026 to 17 January 2027.",
-   "note_lt": "Tokijo fotografijos meno muziejus, nuo 2026 m. gruodžio 1 d. iki 2027 m. sausio 17 d.",
-   "source": "Ocula",
-   "url": "https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/"
   },
   {
    "id": "nordenhake-mexico-city",
