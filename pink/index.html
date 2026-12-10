@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https://ntfy.sh http://127.0.0.1:*; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../js/frame-check.js"></script>
+<meta name="theme-color" content="#e0267d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Pink">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<title>Pink</title>
+<style>
+:root{--pink:#e0267d;--hot:#ff5fa8;--deep:#2a0b19;--ink:#fff;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#5a0f33 0%,var(--deep) 60%) fixed;color:var(--ink);font:16px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;min-height:100%}
+body{padding:calc(14px + env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto}
+h1{margin:4px 0 0;font:italic 900 64px/0.9 "Arial Black",Impact,system-ui,sans-serif;letter-spacing:-.02em;color:var(--hot);text-shadow:4px 4px 0 #000;text-transform:uppercase}
+.sub{font:700 13px ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:#ffb3d6;margin:6px 0 16px}
+textarea,input{width:100%;border:0;border-radius:14px;padding:14px 16px;font:inherit;color:#2a0b19;background:#fff;outline:none}
+textarea{font:800 26px/1.15 -apple-system,system-ui,sans-serif;min-height:120px;resize:vertical}
+textarea::placeholder{color:#e7a3c3}
+.lbl{font:700 12px ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#ffb3d6;margin:16px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid rgba(255,95,168,.6);background:transparent;color:#fff;border-radius:99px;padding:9px 14px;font:700 15px system-ui,sans-serif}
+.chip.on{background:var(--hot);border-color:var(--hot);color:#2a0b19}
+.urg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.urg button{border:2px solid rgba(255,95,168,.6);background:transparent;color:#fff;border-radius:14px;padding:14px 6px;font:900 18px system-ui,sans-serif;text-transform:uppercase}
+.urg button.on{background:#fff;color:var(--pink);border-color:#fff}
+.urg button[data-v="now"].on{background:var(--hot);color:#fff;border-color:#fff;box-shadow:0 0 0 3px var(--hot)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.row2 input{font-size:16px;padding:12px 14px}
+details.more summary{list-style:none;cursor:pointer;font:700 13px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#ffb3d6;margin:14px 0 8px}
+details.more summary::-webkit-details-marker{display:none}
+.send{display:block;width:100%;margin:20px 0 6px;border:0;border-radius:18px;padding:20px;background:linear-gradient(120deg,var(--hot),var(--pink));color:#fff;font:italic 900 34px/1 "Arial Black",Impact,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.02em;text-shadow:3px 3px 0 rgba(0,0,0,.35);box-shadow:0 12px 30px rgba(224,38,125,.45)}
+.send:active{transform:scale(.98)}
+.send[disabled]{opacity:.55}
+.note{font-size:13px;color:#ffb3d6;text-align:center;min-height:18px}
+.list{margin-top:26px;display:flex;flex-direction:column;gap:10px}
+.item{background:rgba(255,255,255,.07);border:1px solid rgba(255,95,168,.35);border-radius:14px;padding:12px 14px}
+.item .t{font:800 19px/1.2 system-ui,sans-serif;overflow-wrap:anywhere}
+.item .m{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:8px;font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.04em;color:#ffb3d6}
+.badge{background:#fff;color:var(--pink);border-radius:99px;padding:3px 9px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.s-onit .badge{background:var(--hot);color:#fff}
+.s-done .badge{background:#7dffb0;color:#0b2a17}
+.s-nope .badge{background:#ffd27d;color:#2a1a00}
+.s-queued .badge,.s-sent .badge{background:transparent;color:#fff;border:1px solid #fff}
+.reply{margin-top:8px;background:#fff;color:#2a0b19;border-radius:12px 12px 12px 3px;padding:8px 12px;font-weight:600}
+.lnk{background:none;border:0;color:#ffb3d6;text-decoration:underline;font:inherit;padding:0;cursor:pointer}
+.hint{margin:14px 0;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.1);font-size:14px}
+.pop{position:fixed;left:0;right:0;top:40%;text-align:center;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(0,0,0,.8) 15%,rgba(0,0,0,.8) 85%,transparent);padding:14px 0;opacity:0;transition:opacity .3s}
+.pop.on{opacity:1}
+.pop b{display:block;font:italic 900 44px/1 "Arial Black",Impact,sans-serif;color:var(--hot);text-transform:uppercase;text-shadow:3px 3px 0 #000}
+.pop span{font:700 13px ui-monospace,Menlo,monospace;letter-spacing:.2em;text-transform:uppercase}
+#unpaired p{font-size:17px}
+.foot{margin-top:28px;font-size:12px;color:rgba(255,179,214,.7);text-align:center}
+</style>
+</head>
+<body>
+<div id="unpaired" hidden>
+  <h1>Pink</h1>
+  <div class="sub">not set up yet</div>
+  <p>Open the private link from his Venture (scan the pink code on his screen). That sets this phone up.</p>
+  <div class="lbl">Or paste the link here</div>
+  <input id="paste" placeholder="https://…#t=…&k=…" autocomplete="off" autocapitalize="off" spellcheck="false">
+</div>
+
+<div id="app" hidden>
+  <h1>Pink</h1>
+  <div class="sub" id="sub">straight to his Venture</div>
+  <div class="hint" id="addhint" hidden>Add this page to your Home Screen now so it opens like an app: <b>Share › Add to Home Screen</b> (iPhone) or <b>⋮ › Add to Home screen</b> (Android). Its address carries your private key, so add it from this exact page.</div>
+  <textarea id="text" maxlength="1000" placeholder="What do you need?"></textarea>
+  <div class="lbl">Kind</div>
+  <div class="chips" id="cats"></div>
+  <div class="lbl">How soon</div>
+  <div class="urg" id="urg"><button data-v="whenever">Whenever</button><button data-v="today" class="on">Today</button><button data-v="now">Now!!</button></div>
+  <details class="more"><summary>+ when / where</summary>
+    <div class="row2"><input id="when" maxlength="60" placeholder="When? by 18:00"><input id="where" maxlength="140" placeholder="Where? the shop on the corner"></div>
+  </details>
+  <button class="send" id="send">Send it</button>
+  <div class="note" id="note"></div>
+  <div class="list" id="list"></div>
+  <div class="foot">Encrypted on this phone before it leaves. <button class="lnk" id="clear">Clear finished</button></div>
+</div>
+<div class="pop" id="pop"><b>Sent</b><span>he’ll see it pop up</span></div>
+
+<script src="pink.js"></script>
+</body>
+</html>
