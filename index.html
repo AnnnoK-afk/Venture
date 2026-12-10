@@ -358,7 +358,7 @@ table.tbl td{padding:6px;border-bottom:1px solid var(--line2);vertical-align:mid
 .lrow a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
 .lrow.sug{opacity:.92}
 .lrow .lwhy{line-height:1.45}
-.lbas{display:inline-block;font-size:10.5px;font-weight:500;padding:0 6px;border-radius:8px;border:1px solid var(--line2);color:var(--mute);margin-left:6px;vertical-align:1px;white-space:nowrap;cursor:help}
+.lbas{display:inline-block;font-size:12px;font-weight:500;padding:0 6px;border-radius:8px;border:1px solid var(--line2);color:var(--mute);margin-left:6px;vertical-align:1px;white-space:nowrap;cursor:help}
 .lbas.t,.lbas.l,.lbas.c,.lbas.d,.lbas.s{border-color:var(--mute);color:var(--ink)}
 .lbas.w,.lbas.p,.lbas.o{border-style:dashed}
 .lsrc{line-height:1.4}.lsrc a{color:inherit}
@@ -706,6 +706,14 @@ path.wc:hover{filter:brightness(1.18)}
 :root[data-theme="dark"]{--sel-meta:var(--mute)}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--sel-meta:var(--mute)}}
 .row.on .meta{color:var(--sel-meta)}
+/* phones: a row's title keeps at least 55% of the line and the buttons wrap under it;
+   the mind map bar's switch and chips keep their width and the bar scrolls sideways */
+@media (max-width:760px){.row{flex-wrap:wrap;row-gap:4px}.row .t{flex:1 1 55%}.mmchips>*{flex:none}}
+/* while the passcode door is up, nothing behind it can take keyboard focus or a click */
+body.kvlocked #shell,body.kvlocked #tabbar,body.kvlocked .sazedfab,body.kvlocked #sazedpop,body.kvlocked #pal,body.kvlocked #detail{visibility:hidden}
+/* dark theme: the WAR tag takes dark ink for contrast */
+:root[data-theme="dark"] .lvtag.lv-war{color:#141414}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .lvtag.lv-war{color:#141414}}
 </style>
 <div id="door"><img src="/_blob/126fe2e34a6a8a01244572e6894d7b35" alt="The door"><div class="hint"><b>Venture</b> · <span id="doorhint">click the door</span></div><form id="doorform" hidden style="display:flex;gap:6px"><input id="doorpass" type="password" placeholder="passcode" autocomplete="current-password" style="background:#07080c;border:1px solid #333;color:#eee;padding:8px 10px;font-family:var(--mono);font-size:13px"><button class="btn" id="doorbtn" style="background:#E04E73;border-color:#E04E73;color:#0B0B0D">open</button></form></div>
 <div id="shell">

@@ -78,7 +78,7 @@
     return `<div class="stack">
       ${editing ? `<section class="card hot" id="recipeedit"><div class="strip"><span>Edit recipe</span><b>${E(editing.name)}</b></div><div class="body">${recipeForm(editing)}</div></section>` : tonightCard(recipes, slots)}
       <section class="card"><div class="strip"><span>Cookbook</span><b id="recipecount">${countLine(recipes)}</b></div><div class="body">
-        <div class="kbar"><input class="in" id="recipeq" type="search" placeholder="search dishes, ingredients, tags" value="${E(F.q || '')}" autocomplete="off">
+        <div class="kbar"><input class="in" id="recipeq" type="search" aria-label="Search recipes" placeholder="search dishes, ingredients, tags" value="${E(F.q || '')}" autocomplete="off">
           <select class="in" data-change="kSort" style="width:auto" aria-label="Sort"><option value="cuisine" ${F.sort === 'cuisine' ? 'selected' : ''}>by cuisine</option><option value="az" ${F.sort === 'az' ? 'selected' : ''}>A to Z</option><option value="time" ${F.sort === 'time' ? 'selected' : ''}>quickest first</option></select>
           <button class="btn ghost sm" data-act="kSurprise" title="open a random recipe from what is shown">Surprise me</button>${F.c || F.t || F.time || F.q ? '<button class="btn x" data-act="kClear">clear filters</button>' : ''}</div>
         <div class="kfacets">
@@ -89,7 +89,7 @@
       </div></section>
       <div class="grid2">
         ${editing ? '' : `<section class="card"><div class="strip"><span>Add a recipe</span><b>by hand</b></div><div class="body">${recipeForm(null)}</div></section>`}
-        <section class="card"><div class="strip"><span>Import from a link</span><b>${E(KV.names.assistant)} fills it in</b></div><div class="body"><form class="form" data-form="recipeImport" style="grid-template-columns:1fr auto"><input class="in" name="url" type="url" placeholder="paste a recipe link" required><button class="btn ghost sm">Import</button></form><div class="meta">Ingredients come in metric with aisles, the method one step per line.</div></div></section>
+        <section class="card"><div class="strip"><span>Import from a link</span><b>${E(KV.names.assistant)} fills it in</b></div><div class="body"><form class="form" data-form="recipeImport" style="grid-template-columns:1fr auto"><input class="in" name="url" type="url" aria-label="Recipe link to import" placeholder="paste a recipe link" required><button class="btn ghost sm">Import</button></form><div class="meta">Ingredients come in metric with aisles, the method one step per line.</div></div></section>
       </div>
     </div>`;
   }
@@ -124,7 +124,7 @@
     const got = g.need.filter(n => g.checked.includes(n.name.toLowerCase())).length;
     const groceryCard = `<section class="card"><div class="strip"><span>Grocery list</span><b>${g.need.length ? `${got} of ${g.need.length} in the basket` : 'empty'}</b></div><div class="body" style="gap:0">
         ${g.need.length ? `<div class="bar hot gprog" style="margin-bottom:10px"><i style="width:${(got / g.need.length * 100).toFixed(0)}%"></i></div>` : ''}
-        <div style="display:flex;gap:8px;align-items:center;margin-bottom:4px"><form data-form="groceryExtra" style="flex:1;min-width:0"><input class="in" name="item" placeholder="add something: coffee, dish soap…" autocomplete="off"></form>${g.need.length ? '<button class="btn ghost sm" data-act="groceryCopy" title="copy what is still to buy, grouped by aisle">Copy list</button>' : ''}</div>
+        <div style="display:flex;gap:8px;align-items:center;margin-bottom:4px"><form data-form="groceryExtra" style="flex:1;min-width:0"><input class="in" name="item" aria-label="Add a grocery item" placeholder="add something: coffee, dish soap…" autocomplete="off"></form>${g.need.length ? '<button class="btn ghost sm" data-act="groceryCopy" title="copy what is still to buy, grouped by aisle">Copy list</button>' : ''}</div>
         ${Object.keys(byAisle).sort((a, b) => aisleRank(a) - aisleRank(b) || a.localeCompare(b)).map(aisle => `<div class="label aisle">${E(aisle)}</div>${byAisle[aisle].map(n => { const k = n.name.toLowerCase(); const on = g.checked.includes(k); return `<div class="row ${on ? 'done' : ''}"><button class="chk ${on ? 'on' : ''}" data-act="groceryCheck" data-k="${E(k)}" data-wk="${g.wk}" aria-label="got it"></button><span class="t" ${n.from.length ? `title="for ${E(n.from.join(', '))}"` : ''}>${E(n.name)}${n.qty ? ` <span class="meta">${+n.qty.toFixed(2)} ${E(n.unit)}</span>` : ''}</span>${n.extra ? `<button class="btn x" data-act="groceryExtraDel" data-k="${E(n.name)}" data-wk="${g.wk}" aria-label="remove">×</button>` : `<button class="btn x" data-act="pantryAdd" data-k="${E(n.name)}" title="always in the house: never list it again">have it</button>`}</div>`; }).join('')}`).join('') || '<div class="empty">Plan a meal and its ingredients land here, grouped by aisle.</div>'}
         ${g.pantry.length ? `<div class="label aisle">Always in the house (never listed)</div><div style="display:flex;flex-wrap:wrap;gap:4px">${g.pantry.map(p => `<span class="tag" style="text-transform:none;letter-spacing:0;font-family:var(--body);font-size:12.5px">${E(p)} <a href="#" data-act="pantryDel" data-k="${E(p)}" aria-label="remove ${E(p)}">×</a></span>`).join('')}</div>` : ''}
       </div></section>`;

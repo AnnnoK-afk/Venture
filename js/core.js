@@ -26,7 +26,9 @@ window.KV = (function () {
   KV.hm = m => `${pad(Math.floor(m / 60))}:${pad(m % 60)}`;
   KV.fmtDate = (d, o) => { const dt = d instanceof Date ? d : KV.parseYmd(d); return dt && !isNaN(dt) ? dt.toLocaleDateString('en-GB', o || { weekday: 'short', day: '2-digit', month: 'short' }) : '?'; };
   KV.daysUntil = ymd => { const d = KV.parseYmd(ymd); return d ? Math.round((d - KV.parseYmd(KV.today())) / 86400000) : NaN; };
-  KV.T = ymd => { const n = KV.daysUntil(ymd); if (isNaN(n)) return '—'; return n === 0 ? 'T-0' : n > 0 ? `T-${n}` : `T+${-n}`; };
+  KV.T = ymd => { const n = KV.daysUntil(ymd); if (isNaN(n)) return '—'; return n === 0 ? 'today' : n === 1 ? 'tomorrow' : n === -1 ? 'yesterday' : n > 0 ? `in ${n} days` : `${-n} days ago`; };
+/* The same countdown for the big number boxes: the number large and the unit small underneath, so plain words still fit a narrow column. Returns HTML. */
+KV.Tbig = ymd => { const n = KV.daysUntil(ymd); if (isNaN(n)) return '—'; if (n === 0) return '<span style="font-size:.62em;white-space:nowrap">today</span>'; return `${Math.abs(n)}<small style="display:block;margin-top:3px;font:500 12px/1.2 var(--mono);letter-spacing:.02em;text-transform:none;color:var(--mute);white-space:nowrap">${n === 1 ? 'day' : n === -1 ? 'day ago' : n > 0 ? 'days' : 'days ago'}</small>`; };
   // text from anything: objects never throw or print [object Object]; a list joins, a record gives its name
   KV.str = s => { if (s == null) return ''; if (typeof s !== 'object') return String(s); if (Array.isArray(s)) return s.filter(x => x != null && typeof x !== 'object').join(', '); for (const k of ['name', 'title', 'text', 'apa']) if (typeof s[k] === 'string') return s[k]; return ''; };
   KV.esc = s => KV.str(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -310,7 +312,8 @@ window.KV = (function () {
     t = t.replace(/\s(uni|university|work|life|money|fin|home)\s*$/i, (m, z, off, str) => { if (/\s(and|or|of|on|at|for|to|from|with|about|in|my|the|a)\s*$/i.test(str.slice(0, off))) return m; out.zone = zones[z.toLowerCase()]; return ' '; }); // bare zone word only at the end: 'essay on life and work' keeps its words
     const days = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
     const today = new Date();
-    t = t.replace(/\s(today|tod|tomorrow|tmrw|tmr|mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\s/i, (m, w, off, str) => { if (/^[A-Z]/.test(w) && /^[A-Z][a-z]/.test(str.slice(off + m.length))) return m; // 'Sun Tzu' is a name, not Sunday
+    t = t.replace(/\s\(?(today|tod|tomorrow|tmrw|tmr|mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun|monday|tuesday|wednesday|thursday|friday|saturday|sunday)(?:[,;:)]+|[.!?]+(?=\s*$))?\s/i, (m, w, off, str) => { if (/^[A-Z]/.test(w) && /^[A-Z][a-z]/.test(str.slice(off + m.length))) return m; // 'Sun Tzu' is a name, not Sunday
+      if (off === 0 && /^(today|tomorrow)$/i.test(w) && /^(is|was|will|has|had|isn't|wasn't|won't)\b/i.test(str.slice(off + m.length))) return m; // 'Today is the day' is a sentence, not a due date
       w = w.toLowerCase();
       if (w === 'today' || w === 'tod') out.due = KV.today();
       else if (w.startsWith('tm') || w === 'tomorrow') out.due = KV.ymd(KV.addDays(today, 1));
@@ -320,7 +323,7 @@ window.KV = (function () {
     t = t.replace(/\s(\d{4})-(\d{2})-(\d{2})\s/, (m, y, mo, d) => { const dt = new Date(Number(y), Number(mo) - 1, Number(d)); if (dt.getMonth() === Number(mo) - 1 && dt.getDate() === Number(d)) { out.due = KV.ymd(dt); return ' '; } return m; });
     // dd/mm, d/m, dd.mm (two digits each: '3.2' in 'chapter 3.2' is not a date); a date already well past means next year
     t = t.replace(/\s(?:(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?|(\d{2})\.(\d{2})(?:\.(\d{2,4}))?|(\d{1,2})\.(\d{1,2})\.(\d{2,4}))\s/, (m, a1, a2, a3, b1, b2, b3, c1, c2, c3) => { const d = a1 || b1 || c1, mo = a2 || b2 || c2, y = a3 || b3 || c3; let yy = y ? (y.length === 2 ? 2000 + Number(y) : Number(y)) : today.getFullYear(); let dt = new Date(yy, Number(mo) - 1, Number(d)); if (!(Number(mo) >= 1 && Number(mo) <= 12 && dt.getDate() === Number(d))) return m; if (!y && dt < KV.addDays(today, -60)) dt = new Date(yy + 1, Number(mo) - 1, Number(d)); out.due = KV.ymd(dt); return ' '; });
-    t = t.replace(/\s(\d{1,2})(?::(\d{2})|h)\s/, (m, h, mi) => { if (Number(h) <= 23 && (!mi || Number(mi) <= 59)) { out.time = `${pad(h)}:${pad(mi || 0)}`; return ' '; } return m; });
+    t = t.replace(/\s(\d{1,2})(?::(\d{2})|h)\s/, (m, h, mi) => { if (mi === undefined && Number(h) >= 1 && Number(h) <= 5 && !out.est) { out.est = Number(h) * 60; return ' '; } /* '2h' is a length (1h-5h), '14h' a clock time */ if (Number(h) <= 23 && (!mi || Number(mi) <= 59)) { out.time = `${pad(h)}:${pad(mi || 0)}`; return ' '; } return m; });
     t = t.replace(/\s(\d{1,2})\s?(am|pm)\s/i, (m, h, ap) => { let hh = Number(h) % 12; if (ap.toLowerCase() === 'pm') hh += 12; out.time = `${pad(hh)}:00`; return ' '; });
     out.title = t.replace(/\s+/g, ' ').trim() || text.trim();
     if (out.repeat && !out.due) out.due = KV.firstDue(out.repeat);
@@ -388,7 +391,7 @@ window.KV = (function () {
     document.getElementById('brand').innerHTML = KV.esc(KV.names.system).toUpperCase() + '<b>.</b>';
     const th = KV.lsGet('theme', 'auto') || 'auto'; const tbtn = (v, l, t) => `<button class="tbtn ${th === v ? 'on' : ''}" data-act="setTheme" data-v="${v}" title="${t}">${l}</button>`;
     const tp = KV.tallPref(); const lbtn = (v, l, t) => `<button class="tbtn ${tp === v ? 'on' : ''}" data-act="setTall" data-v="${v}" title="${t}">${l}</button>`;
-    document.getElementById('sidefoot').innerHTML = `<div class="tswitch" role="group" aria-label="Theme">${tbtn('light', '☀<span> light</span>', 'light theme')}${tbtn('dark', '☾<span> dark</span>', 'dark theme')}${tbtn('auto', '◐<span> auto</span>', 'follow the system theme')}</div><div class="tswitch lswitch" role="group" aria-label="Layout">${lbtn('on', 'tall', 'tall-screen layout (portrait monitor)')}${lbtn('off', 'wide', 'wide layout')}${lbtn('auto', 'auto', 'follow the window shape')}</div><span class="kbd">⌘K jump · N new · T today · Esc home<br></span><span class="footlinks"><a href="#" data-act="fullscreen" title="full screen">⛶<span> full screen</span></a>${KV.hasPass() ? ' <a href="#" data-act="lockNow" title="lock Venture now">⏻<span> lock</span></a>' : ''}</span>`; document.getElementById('brandmeta').textContent = `PERSONAL INTERFACE · ${KV.fmtDate(new Date(), { day: '2-digit', month: '2-digit', year: '2-digit' })}${KV.semWeek() ? ' · W' + pad(KV.semWeek()) : ''}`;
+    document.getElementById('sidefoot').innerHTML = `<div class="tswitch" role="group" aria-label="Theme">${tbtn('light', '☀<span> light</span>', 'light theme')}${tbtn('dark', '☾<span> dark</span>', 'dark theme')}${tbtn('auto', '◐<span> auto</span>', 'follow the system theme')}</div><div class="tswitch lswitch" role="group" aria-label="Layout">${lbtn('on', 'tall', 'tall-screen layout (portrait monitor)')}${lbtn('off', 'wide', 'wide layout')}${lbtn('auto', 'auto', 'follow the window shape')}</div><span class="kbd">⌘K jump · N new · T today · Esc home<br></span><span class="footlinks"><a href="#" data-act="fullscreen" title="full screen">⛶<span> full screen</span></a>${KV.hasPass() ? ' <a href="#" data-act="lockNow" title="lock Venture now">⏻<span> lock</span></a>' : ''}</span>`; document.getElementById('brandmeta').innerHTML = `<span class="bmtag">PERSONAL INTERFACE · </span>${KV.fmtDate(new Date(), { day: '2-digit', month: '2-digit', year: '2-digit' })}${KV.semWeek() ? ' · W' + pad(KV.semWeek()) : ''}`;
   };
   // Unsaved typing survives a re-render (a sync, the 30 s tick): fields that differ from what the view drew are put back,
   // but only into the same form showing the same record (its hidden id fields match), so opening another note starts clean.
@@ -484,7 +487,7 @@ window.KV = (function () {
   }
   KV.palette = function () {
     const pal = document.getElementById('pal'); pal.hidden = false; palSel = 0;
-    pal.innerHTML = `<div class="box"><input id="palq" placeholder="jump, search, or type a task…" autocomplete="off"><div class="list" id="pallist"></div></div>`;
+    pal.innerHTML = `<div class="box"><input id="palq" aria-label="Jump, search or add a task" placeholder="jump, search, or type a task…" autocomplete="off"><div class="list" id="pallist"></div></div>`;
     const q = document.getElementById('palq'); q.focus();
     const draw = () => { const items = palItems(q.value); document.getElementById('pallist').innerHTML = items.map((it, i) => `<div class="it ${i === palSel ? 'sel' : ''}" data-i="${i}">${KV.esc(it.t)}<span class="k">${it.k}</span></div>`).join(''); pal._items = items; };
     q.addEventListener('input', () => { palSel = 0; draw(); });
@@ -586,7 +589,7 @@ window.KV = (function () {
   };
   KV.askBox = function (view) {
     return `<section class="card ask"><div class="strip"><span>Ask ${KV.esc(KV.names.assistant)}</span><b>● ready</b></div><div class="body">
-      <textarea class="in" id="askq" rows="2" placeholder="What should I do first today?"></textarea>
+      <textarea class="in" id="askq" rows="2" aria-label="Ask ${KV.esc(KV.names.assistant)}" placeholder="What should I do first today?"></textarea>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-act="ask">Ask here</button><button class="btn ghost" data-act="cowork">Send to Synod →</button><button class="btn x" data-act="askclear" title="clear, or stop waiting">clear</button></div>
       <div class="out" id="askout"></div>
       <div class="meta">Here = quick answer with today's data. Synod = full session, result lands back here.</div></div></section>`;
@@ -836,12 +839,12 @@ window.KV = (function () {
   let fails = Number(lk.get('fails')) || 0, waitUntil = Number(lk.get('waitUntil')) || 0, armed = false, knocking = false;
   function wipe() { KV.closeDetail(); closePalette(); const pop = $('sazedpop'); if (pop) pop.hidden = true; KV.askState = { busy: false, q: '', a: '', box: 'askout' }; $('main').innerHTML = ''; $('nav').innerHTML = ''; }
   function doorOpen() {
-    KV.openedNoPass = !KV.hasPass(); KV.locked = false; armed = false; touch(); ss.set('active', lastActive); ss.set('door', '1');
+    KV.openedNoPass = !KV.hasPass(); KV.locked = false; armed = false; document.body.classList.remove('kvlocked'); touch(); ss.set('active', lastActive); ss.set('door', '1');
     const d = $('door'); d.classList.add('open'); setTimeout(() => { d.hidden = true; d.classList.remove('open', 'locked'); $('doorform').hidden = true; }, 650);
     KV.render(true);
   }
-  function doorAsk(msg) { armed = true; const d = $('door'); d.hidden = false; d.classList.remove('open'); d.classList.add('locked'); $('doorform').hidden = false; $('doorhint').textContent = msg || 'locked · enter passcode'; setTimeout(() => { const i = $('doorpass'); if (i) i.focus(); }, 30); }
-  function doorPrivate() { const d = $('door'); d.hidden = false; d.classList.remove('open'); d.classList.add('locked', 'private'); $('doorform').hidden = true; $('doorhint').textContent = 'private space · not yours to open'; }
+  function doorAsk(msg) { armed = true; document.body.classList.add('kvlocked'); /* everything behind the door leaves the tab order (index.html: body.kvlocked) */ const d = $('door'); d.hidden = false; d.classList.remove('open'); d.classList.add('locked'); $('doorform').hidden = false; $('doorhint').textContent = msg || 'locked · enter passcode'; setTimeout(() => { const i = $('doorpass'); if (i) i.focus(); }, 30); }
+  function doorPrivate() { document.body.classList.add('kvlocked'); const d = $('door'); d.hidden = false; d.classList.remove('open'); d.classList.add('locked', 'private'); $('doorform').hidden = true; $('doorhint').textContent = 'private space · not yours to open'; }
   async function knock() {
     if (armed || knocking || KV.notOwner || !KV.locked) return; knocking = true;
     if (!KV.hasPass() && !KV.loaded['settings/app'] && !KV.dbGone) { $('doorhint').textContent = 'syncing…'; await KV.whenLoaded('settings/app', 20000); } // fresh device: wait for the synced passcode before opening
