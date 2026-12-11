@@ -1,6 +1,55 @@
 {
- "updatedAt": "2026-12-07T05:05:26Z",
+ "updatedAt": "2026-12-11T04:54:52Z",
  "items": [
+  {
+   "id": "enamel-biennial-vilnius-2026",
+   "title": "11th international enamel art biennial \"Vilnius 2026\": Sensitive Zones",
+   "title_lt": "11-oji tarptautinė emalio meno bienalė „Vilnius 2026“: „Jautrios zonos“",
+   "kind": "biennial",
+   "countries": [
+    "LTU"
+   ],
+   "lat": 54.68,
+   "lon": 25.28,
+   "date": "2026-12-10",
+   "note": "The final exhibition of the travelling biennial, shown earlier in Tallinn and Kaunas, is at the Meno niša gallery in Vilnius from 10 to 30 December. It gathers 31 artists from Lithuania, Latvia, Estonia, Georgia, Hungary, Slovakia and France and is curated by Marytė Dominaitė.",
+   "note_lt": "Keliaujančios bienalės, anksčiau rodytos Taline ir Kaune, baigiamoji paroda veikia Vilniaus galerijoje „Meno niša“ gruodžio 10-30 d. Joje dalyvauja 31 menininkas iš Lietuvos, Latvijos, Estijos, Sakartvelo, Vengrijos, Slovakijos ir Prancūzijos, kuratorė - Marytė Dominaitė.",
+   "source": "LRT",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3138284/emalio-meno-bienale-jautrios-temos-ir-meno-dialogas-trijuose-baltijos-miestuose"
+  },
+  {
+   "id": "delfina-lci-residency-open-call",
+   "title": "Open call: Delfina Foundation x Lithuanian Culture Institute residency",
+   "title_lt": "Kvietimas teikti paraiškas: „Delfina Foundation“ ir Lietuvos kultūros instituto rezidencija",
+   "kind": "news",
+   "countries": [
+    "GBR",
+    "LTU"
+   ],
+   "lat": 51.51,
+   "lon": -0.13,
+   "date": "2026-11-17",
+   "note": "A twelve-week residency in London from 29 March to 18 June 2027 for artists based in Lithuania or Lithuanian citizens abroad who have been active in the Lithuanian art scene for at least three years. It is part of the Collecting as Practice programme on collecting, preservation and archiving; apply by 4 January 2027.",
+   "note_lt": "Dvylikos savaičių rezidencija Londone nuo 2027 m. kovo 29 d. iki birželio 18 d. Lietuvoje gyvenantiems menininkams arba užsienyje gyvenantiems Lietuvos piliečiams, bent trejus metus aktyviai veikiantiems Lietuvos meno lauke. Ji priklauso programai „Collecting as Practice“ apie kolekcionavimą, išsaugojimą ir archyvavimą; paraiškos priimamos iki 2027 m. sausio 4 d.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/open-call-delfina-foundation-x-lithuanian-culture-institute/"
+  },
+  {
+   "id": "nowness-decorative-arts-riga",
+   "title": "Nowness",
+   "title_lt": "„Nowness“",
+   "kind": "exhibition",
+   "countries": [
+    "LVA"
+   ],
+   "lat": 56.95,
+   "lon": 24.11,
+   "date": "2026-12-10",
+   "note": "An exhibition marking 100 years of the Liepāja Art School, with works from the late 1970s to today by students, graduates and established Latvian artists such as Ieva Epnere, including an interactive installation modelled on a craftsman's workshop. Museum of Decorative Arts and Design, Riga, 10 December 2026 to 28 February 2027.",
+   "note_lt": "Paroda, skirta Liepojos meno mokyklos 100-mečiui: nuo XX a. 8-ojo dešimtmečio pabaigos iki šių dienų sukurti mokinių, absolventų ir žinomų Latvijos menininkų, tarp jų Ievos Epnere, darbai, taip pat interaktyvi instaliacija, primenanti amatininko dirbtuvę. Dekoratyvinės dailės ir dizaino muziejus Rygoje, nuo 2026 m. gruodžio 10 d. iki 2027 m. vasario 28 d.",
+   "source": "Echo Gone Wrong",
+   "url": "https://echogonewrong.com/exhibition-nowness-at-the-museum-of-decorative-arts-and-design/"
+  },
   {
    "id": "lapelyte-candy-shop-cac-vilnius",
    "title": "Lina Lapelytė: Candy Shop - The Circus",
@@ -146,22 +195,6 @@
    "url": "https://www.lrt.lt/en/news-in-english/19/3133068/lithuania-s-lost-shtetl-museum-nominated-for-european-museum-of-the-year-award"
   },
   {
-   "id": "macleod-brown-sapieha-palace-fellow",
-   "title": "Celeste MacLeod-Brown named Curatorial Fellow at Sapieha Palace",
-   "title_lt": "Celeste MacLeod-Brown - nauja Sapiegų rūmų kuratorė stažuotoja",
-   "kind": "news",
-   "countries": [
-    "LTU"
-   ],
-   "lat": 54.68,
-   "lon": 25.28,
-   "date": "2026-12-04",
-   "note": "Upė Foundation has appointed the Edinburgh-based curator and writer to a full-time fellowship of 12 to 18 months at Sapieha Palace, a branch of the Contemporary Art Centre in Vilnius, starting in January 2027. She will curate an exhibition with a public programme in the Northern Gallery.",
-   "note_lt": "Fondas „Upė“ Edinburge gyvenančią kuratorę ir rašytoją paskyrė 12-18 mėnesių visos darbo dienos stažuotei Sapiegų rūmuose, Šiuolaikinio meno centro padalinyje Vilniuje, nuo 2027 m. sausio. Ji kuruos parodą su viešąja programa Šiaurinėje galerijoje.",
-   "source": "e-flux",
-   "url": "https://www.e-flux.com/announcements/6788646/curatorial-fellow-celeste-macleod-brown-joins-sapieha-palace"
-  },
-  {
    "id": "rixc-northern-climate-residencies-open-call",
    "title": "Open call: RIXC Northern Climate Practices art and science residencies",
    "title_lt": "Kvietimas teikti paraiškas: RIXC meno ir mokslo rezidencijos „Northern Climate Practices“",
@@ -176,38 +209,6 @@
    "note_lt": "RIXC naujųjų medijų kultūros centras kviečia Šiaurės ir Baltijos šalių menininkus, dirbančius meno, mokslo ir technologijų sandūroje, iki gruodžio 31 d. teikti paraiškas dviejų mėnesių rezidencijoms Rygoje ir Talsų krašte 2027 ir 2028 m. Dėmesys skiriamas ekologijos ir klimato temoms pasitelkiant garsą, duomenų vizualizaciją, imersines medijas ir XR; kiekvienai iš penkių vietų skiriama 3000 eurų stipendija, apgyvendinimas ir kelionės išlaidos.",
    "source": "Echo Gone Wrong",
    "url": "https://echogonewrong.com/open-call-rixc-northern-climate-practices-baltic-nordic-art-science-residencies-2027-2028/"
-  },
-  {
-   "id": "ekkm-land-of-words-closing-week",
-   "title": "We Have a Land of Words: closing week at EKKM",
-   "title_lt": "„We Have a Land of Words“: paskutinė parodos savaitė EKKM",
-   "kind": "exhibition",
-   "countries": [
-    "EST"
-   ],
-   "lat": 59.44,
-   "lon": 24.75,
-   "date": "2026-12-10",
-   "note": "The exhibition at the Contemporary Art Museum of Estonia, curated by Evelyn Raudsepp, closes on 13 December. Its public programme ends with a concert-party with IDA radio on the evening of 10 December and a curator tour in Estonian on 13 December at 5 pm.",
-   "note_lt": "Evelyn Raudsepp kuruota paroda Estijos šiuolaikinio meno muziejuje (EKKM) veikia iki gruodžio 13 d. Viešąją programą užbaigs koncertas-vakarėlis su radiju IDA gruodžio 10 d. vakarą ir kuratorės ekskursija estų kalba gruodžio 13 d. 17 val.",
-   "source": "Echo Gone Wrong",
-   "url": "https://echogonewrong.com/public-programme-of-the-new-ekkm-exhibition-we-have-a-land-of-words/"
-  },
-  {
-   "id": "art-basel-zero-10-generation",
-   "title": "Zero 10: digital art sector at Art Basel Miami Beach",
-   "title_lt": "„Zero 10“: skaitmeninio meno sektorius mugėje „Art Basel Miami Beach“",
-   "kind": "news",
-   "countries": [
-    "USA"
-   ],
-   "lat": 25.79,
-   "lon": -80.13,
-   "date": "2026-12-02",
-   "note": "The fair's digital-art sector, organised by Karen Archey and Eli Scheinman, showed 19 projects from 21 galleries around authorship, AI and blockchain. Works included Studio Drift's robotic \"Murmuring Minds\" and an AI-steered ferrofluid installation with sound by Sarah Meyohas, alongside archive material from the 1969 Buenos Aires computer-art project \"Arte y Cibernética\".",
-   "note_lt": "Mugės skaitmeninio meno sektoriuje, kurį rengė Karen Archey ir Eli Scheinmanas, pristatyta 19 projektų iš 21 galerijos autorystės, DI ir blokų grandinės temomis. Tarp darbų - „Studio Drift“ robotinė instaliacija „Murmuring Minds“ ir Sarah Meyohas DI valdoma ferofluido instaliacija su garsu, taip pat archyvinė 1969 m. Buenos Airių kompiuterinio meno projekto „Arte y Cibernética“ medžiaga.",
-   "source": "The Art Newspaper",
-   "url": "https://www.theartnewspaper.com/2026/12/02/art-basels-zero-10-sector-takes-digital-art-back-to-the-future"
   },
   {
    "id": "beloufa-algospeak-lisbon",
@@ -252,26 +253,10 @@
    "lat": 24.53,
    "lon": 54.4,
    "date": "2026-12-11",
-   "note": "After about two decades of planning and controversy the museum is due to open on 11 December.",
-   "note_lt": "Po maždaug dviejų dešimtmečių planavimo ir ginčų muziejus turėtų atsidaryti gruodžio 11 d.",
-   "source": "ARTnews",
-   "url": "https://www.artnews.com/list/art-news/news/winter-art-preview-1234807456/"
-  },
-  {
-   "id": "quantum-effect-turin",
-   "title": "The Quantum Effect",
-   "title_lt": "Kvantinis efektas",
-   "kind": "exhibition",
-   "countries": [
-    "ITA"
-   ],
-   "lat": 45.07,
-   "lon": 7.66,
-   "date": "2026-10-31",
-   "note": "Group exhibition at OGR Torino, on until 25 February 2027.",
-   "note_lt": "Grupinė paroda „OGR Torino“, veikia iki 2027 m. vasario 25 d.",
-   "source": "designboom",
-   "url": "https://www.designboom.com/art/designboom-radar-exhibitions-to-see-around-the-world-this-december/"
+   "note": "The Frank Gehry-designed museum in the Saadiyat Cultural District opens to the public on 11 December with 28 galleries around a central atrium. Its collection is said to include works by more than 500 artists from 80 countries.",
+   "note_lt": "Franko Gehry suprojektuotas muziejus Sadijato kultūros rajone lankytojams atidaromas gruodžio 11 d. - jame 28 galerijos aplink centrinį atriumą. Skelbiama, kad kolekcijoje yra daugiau nei 500 menininkų iš 80 šalių darbų.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/uae/abu-dhabi/guggenheim-abu-dhabi-opens-on-friday-dec-11-2026-practical-things-you-need-to-know-before-you-go-1.500775136"
   },
   {
    "id": "nordenhake-mexico-city",
@@ -291,8 +276,8 @@
   },
   {
    "id": "turner-prize-2026-winner",
-   "title": "Turner Prize 2026",
-   "title_lt": "2026 m. Turnerio premija",
+   "title": "Simeon Barclay wins the Turner Prize 2026",
+   "title_lt": "Simeon Barclay laimėjo 2026 m. Turnerio premiją",
    "kind": "prize",
    "countries": [
     "GBR"
@@ -300,10 +285,10 @@
    "lat": 54.57,
    "lon": -1.23,
    "date": "2026-12-10",
-   "note": "The winner is to be announced on 10 December. Simeon Barclay, Kira Freije, Marguerite Humeau and Tanoa Sasraku are shortlisted, and their exhibition at MIMA in Middlesbrough runs until 29 March 2027.",
-   "note_lt": "Laureatas bus paskelbtas gruodžio 10 d. Į trumpąjį sąrašą pateko Simeon Barclay, Kira Freije, Marguerite Humeau ir Tanoa Sasraku, o jų paroda MIMA muziejuje Midlsbro mieste veiks iki 2027 m. kovo 29 d.",
-   "source": "Tate",
-   "url": "https://www.tate.org.uk/press/press-releases/turner-prize-2026-opens-in-middlesbrough"
+   "note": "Barclay won the 25,000 pound prize for \"The Ruin\", a scaffolding structure bathed in red light with an hour-long recorded spoken-word piece that grew out of a performance. The shortlisted artists' exhibition at MIMA in Middlesbrough runs until 29 March 2027.",
+   "note_lt": "Barclay pelnė 25 000 svarų premiją už kūrinį „The Ruin“ - raudonai apšviestą pastolių konstrukciją su valandos trukmės įrašytu sakytinio žodžio kūriniu, išaugusiu iš performanso. Trumpojo sąrašo menininkų paroda MIMA muziejuje Midlsbro mieste veiks iki 2027 m. kovo 29 d.",
+   "source": "The Art Newspaper",
+   "url": "https://www.theartnewspaper.com/2026/12/10/simeon-barclay-wins-turner-prize"
   },
   {
    "id": "ngv-triennial-2026",
@@ -320,6 +305,22 @@
    "note_lt": "Ketvirtoji trienalė atidaroma gruodžio 13 d. „NGV International“ Melburne - įėjimas nemokamas, daugiau nei aštuoniasdešimt projektų nuo vaizdo meno ir instaliacijų iki mados ir dizaino. Tarp menininkų - Jenny Holzer, Wolfgang Tillmans, Zanele Muholi ir Sarah Sze.",
    "source": "Art Collector",
    "url": "https://artcollector.net.au/the-2026-ngv-triennial-opens-in-melbourne-this-december/"
+  },
+  {
+   "id": "dataland-plus-ultra-los-angeles",
+   "title": "Plus Ultra: artists in residence at Dataland",
+   "title_lt": "„Plus Ultra“: „Dataland“ rezidentų paroda",
+   "kind": "exhibition",
+   "countries": [
+    "USA"
+   ],
+   "lat": 34.05,
+   "lon": -118.24,
+   "date": "2026-12-10",
+   "note": "Refik Anadol's AI art museum in Los Angeles shows work by its four artists in residence - Penny Slinger, Maya Man, Lucia Rebolino and Jess Starns - chosen from more than 500 applicants. The pieces range from AI animations and a music work to restored silent films and a 12-screen video installation; on view until 15 March 2027.",
+   "note_lt": "Refiko Anadolo DI meno muziejus Los Andžele pristato keturių savo rezidenčių - Penny Slinger, Mayos Man, Lucios Rebolino ir Jess Starns - darbus; jos atrinktos iš daugiau nei 500 pretendentų. Tarp kūrinių - DI animacijos, muzikos kūrinys, restauruoti nebylieji filmai ir 12 ekranų vaizdo instaliacija; paroda veikia iki 2027 m. kovo 15 d.",
+   "source": "The Art Newspaper",
+   "url": "https://www.theartnewspaper.com/2026/12/10/dataland-artists-in-residence-exhibition-plus-ultra-artificial-intelligence"
   }
  ],
  "sources": [

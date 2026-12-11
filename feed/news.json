@@ -1,102 +1,102 @@
 {
- "updatedAt": "2026-12-07T05:05:26Z",
- "note": "Refreshed 7 December 2026, 07:05 Vilnius time: Lithuania from LRT and TV3, then world headlines from the 7 December briefing.",
+ "updatedAt": "2026-12-11T04:54:52Z",
+ "note": "Refreshed 11 December 2026, 06:54 Vilnius time: Lithuania from LRT and TV3, then world headlines from the 10 December briefing.",
  "items": [
   {
    "src": "LRT",
-   "h": "https://www.lrt.lt/naujienos/kultura/12/3136066/kucios-ir-verbos-unesco-paveldas-saugoma-tradicija-o-ne-objektas",
-   "t": "UNESCO has added the Kūčios Christmas Eve supper and the weaving of Vilnius palms (verbos) to its Representative List of the Intangible Cultural Heritage of Humanity. Kūčios was nominated jointly by Lithuania, Poland and Ukraine, and the decision was taken at the committee session in Xiamen, China.",
-   "lt": "UNESCO į Reprezentatyvųjį žmonijos nematerialaus kultūros paveldo sąrašą įtraukė Kūčias ir Vilniaus verbų rišimą. Kūčių paraišką kartu teikė Lietuva, Lenkija ir Ukraina, o sprendimas priimtas komiteto sesijoje Siamene, Kinijoje."
-  },
-  {
-   "src": "TV3",
-   "h": "https://www.tv3.lt/naujiena/lietuva/is-sinoptiku-naujausia-oru-prognoze-pasiruoskite-pokyciams-n1574595",
-   "t": "Forecasters warn of black ice and fog on Monday morning, with daytime highs of 1 to 6 degrees. Rain turns to sleet and snow on Tuesday, light snow is possible on Wednesday, and ice on lakes is still too thin to walk on.",
-   "lt": "Sinoptikai įspėja, kad pirmadienio rytą bus plikledis ir rūkas, o dieną oras sušils iki 1-6 laipsnių. Antradienį lietus pereis į šlapdribą ir sniegą, trečiadienį vietomis gali šiek tiek pasnigti, o ežerų ledas vis dar per plonas, kad ant jo būtų galima lipti."
+   "h": "https://www.lrt.lt/naujienos/kultura/12/3140307/pasirasyta-nauja-kulturos-sektoriaus-kolektyvine-sutartis-galios-iki-2030-uju-pabaigos",
+   "t": "The Culture Ministry and the unions of culture workers have signed a new sector-wide collective agreement that runs until the end of 2030. It covers staff of theatres, concert halls, museums, libraries and culture centres and is meant to improve working conditions, social guarantees and training.",
+   "lt": "Kultūros ministerija ir kultūros darbuotojų profesinės sąjungos pasirašė naują šakos kolektyvinę sutartį, galiosiančią iki 2030 m. pabaigos. Ji taikoma teatrų, koncertinių įstaigų, muziejų, bibliotekų ir kultūros centrų darbuotojams ir turėtų pagerinti darbo sąlygas, socialines garantijas ir kvalifikacijos kėlimą."
   },
   {
    "src": "LRT",
-   "h": "https://www.lrt.lt/naujienos/kultura/12/3130126/zilytes-kuryba-adventas-ir-simtai-balsu-viename-chore-kas-laukia-gruodzio-7-13-dienomis",
-   "t": "Culture this week: an exhibition of Birutė Žilytė and Algirdas Steponavičius opens on 8 December at the Lithuanian Artists' Union Gallery in Vilnius, with original book illustrations and restored murals from the \"Nykštukas\" children's cafe. On 12 December Vilnius University choirs and amateur singers perform Vivaldi's \"Gloria\" at St Johns' Church in the \"Klasika visiems\" concert.",
-   "lt": "Šios savaitės kultūra: gruodžio 8 d. Lietuvos dailininkų sąjungos galerijoje Vilniuje atidaroma Birutės Žilytės ir Algirdo Steponavičiaus paroda su originaliomis knygų iliustracijomis ir restauruota vaikų kavinės „Nykštukas“ sienų tapyba. Gruodžio 12 d. Šv. Jonų bažnyčioje koncerte „Klasika visiems“ Vilniaus universiteto chorai ir dainuojantys mėgėjai atliks Vivaldi „Gloria“."
-  },
-  {
-   "src": "LRT",
-   "h": "https://www.lrt.lt/en/news-in-english/19/3132090/an-expat-woman-embarks-on-quest-to-add-lithuanian-to-duolingo",
-   "t": "Agnė Žičkienė, a Lithuanian living in the Netherlands, has started a petition asking Duolingo to add a Lithuanian course, saying a game-style app would help children growing up abroad. It had gathered more than 900 signatures, and Duolingo has not yet replied.",
-   "lt": "Nyderlanduose gyvenanti lietuvė Agnė Žičkienė pradėjo peticiją, kuria prašo „Duolingo“ sukurti lietuvių kalbos kursą - jos teigimu, žaidimo principu veikianti programėlė padėtų užsienyje augantiems vaikams. Peticiją pasirašė daugiau nei 900 žmonių, o „Duolingo“ kol kas neatsakė."
+   "h": "https://www.lrt.lt/naujienos/kultura/12/3138284/emalio-meno-bienale-jautrios-temos-ir-meno-dialogas-trijuose-baltijos-miestuose",
+   "t": "The 11th international enamel art biennial, after stops in Tallinn and Kaunas, has opened its final show at the Meno niša gallery in Vilnius, on view from 10 to 30 December. Under the theme \"Sensitive Zones\" it brings together 31 artists from seven countries.",
+   "lt": "11-oji tarptautinė emalio meno bienalė po Talino ir Kauno atidarė baigiamąją parodą Vilniaus galerijoje „Meno niša“ - ji veikia gruodžio 10-30 d. Tema „Jautrios zonos“ subūrė 31 menininką iš septynių šalių."
   },
   {
    "src": "TV3",
-   "h": "https://www.tv3.lt/naujiena/lietuva/gyventojams-ruosia-naujoves-del-vezio-tai-gali-paliesti-tukstancius-gyventoju-n1573749",
-   "t": "The Health Ministry plans a pilot that would post HPV self-sampling kits to about 6,000 women who have never taken part in cervical screening. Only about half of eligible people use the prevention programmes, against an EU target of 70 percent, and a lung cancer screening programme is being prepared.",
-   "lt": "Sveikatos apsaugos ministerija planuoja bandomąjį projektą: apie 6000 moterų, niekada nedalyvavusių gimdos kaklelio vėžio patikroje, paštu gautų ŽPV savikontrolės rinkinius. Prevencinėmis programomis naudojasi tik maždaug pusė turinčiųjų teisę, nors ES tikslas - 70 proc., taip pat rengiama plaučių vėžio patikros programa."
+   "h": "https://www.tv3.lt/naujiena/lietuva/pries-kaledas-orai-izengs-su-trenksmu-meteorologai-atskleide-kas-laukia-n1575536",
+   "t": "Forecasters expect the second half of December to be up to 2 degrees warmer than usual and wetter than normal, with around +1 on 21 December instead of the typical -2. Before that comes a cold spell: black ice across much of the country on 10 and 11 December and night frosts down to -10 in places by mid-month.",
+   "lt": "Sinoptikai prognozuoja, kad antroji gruodžio pusė bus iki 2 laipsnių šiltesnė ir drėgnesnė nei įprastai - gruodžio 21 d. gali būti apie +1 vietoj įprastų -2. Prieš tai laukia šaltesnis tarpsnis: gruodžio 10 ir 11 d. daug kur plikledis, o mėnesio viduryje naktimis vietomis gali pašalti iki -10."
   },
   {
    "src": "LRT",
-   "h": "https://www.lrt.lt/naujienos/muzika/680/3135020/skelbiami-lietuvos-eurovizijos-atrankos-dalyviai-varzysis-24-dainos",
-   "t": "LRT has announced the line-up for Lithuania's 2027 Eurovision selection, \"Eurovizija.LT\", in which 24 songs will compete. Twenty-three acts were named on 5 December and the last one is to be revealed on 23 December.",
-   "lt": "LRT paskelbė 2027 m. nacionalinės „Eurovizijos“ atrankos „Eurovizija.LT“ dalyvius - varžysis 24 dainos. Gruodžio 5 d. įvardyti 23 atlikėjai, o paskutinis bus paskelbtas gruodžio 23 d."
+   "h": "https://www.lrt.lt/en/news-in-english/19/3138337/christmas-parcel-rush-fills-lithuanian-lockers-as-delivery-companies-raise-prices",
+   "t": "The pre-Christmas parcel rush is filling up parcel lockers across Lithuania. Lithuanian Post says volumes grew by a third in three weeks and it has added about 100 lockers, while DPD says delivery for private customers now costs at least 7% more.",
+   "lt": "Prieš Kalėdas siuntų srautas užpildė paštomatus visoje Lietuvoje. Lietuvos paštas teigia, kad per tris savaites siuntų padaugėjo trečdaliu ir kad įrengta apie 100 papildomų paštomatų, o DPD nurodo, kad pristatymas privatiems klientams pabrango bent 7 proc."
   },
   {
-   "src": "TV3",
-   "h": "https://www.tv3.lt/naujiena/sportas/lietuvos-futbolo-rinktine-suzinojo-varzovus-2028-uju-europos-cempionato-atrankoje-n1574561",
-   "t": "The draw for Euro 2028 qualifying put Lithuania's football team in Group G with Northern Ireland, Montenegro, Luxembourg and the winner of a Netherlands-Portugal play-off. The qualifiers start in late March 2027.",
-   "lt": "Per 2028 m. Europos futbolo čempionato atrankos burtus Lietuvos rinktinė pateko į G grupę su Šiaurės Airija, Juodkalnija, Liuksemburgu ir Nyderlandų-Portugalijos atkrintamųjų nugalėtoju. Atrankos rungtynės prasidės 2027 m. kovo pabaigoje."
+   "src": "LRT",
+   "h": "https://www.lrt.lt/en/news-in-english/19/3140236/lithuania-s-government-raises-2027-foreign-worker-quota-to-25-500",
+   "t": "The quota for hiring workers from outside the EU in 2027 has been set at 25,500, which is 800 more than this year and 1,100 above the ministry's first proposal. This year's quota of 24,700 was used up by 7 September.",
+   "lt": "2027 m. kvota darbuotojams iš ne ES šalių įdarbinti nustatyta 25 500 - 800 daugiau nei šiemet ir 1 100 daugiau, nei iš pradžių siūlė ministerija. Šių metų 24 700 kvota buvo išnaudota jau rugsėjo 7 d."
   },
   {
-   "src": "Al Jazeera / Euronews / The Standard",
-   "h": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
-   "t": "Israel: Gadi Eisenkot told President Herzog on Sunday evening that he has enough votes to form a government, beating the midnight deadline and ousting Netanyahu pending a Knesset confidence vote expected within days; Euronews reports it as a minority government; Israel says it killed Hamas armed-wing chief Nafez Sbeih in an overnight Gaza City strike, with Hamas saying three commanders also died",
-   "lt": "Izraelis: Gadi Eisenkotas sekmadienio vakarą pranešė prezidentui Herzogui, kad turi pakankamai balsų vyriausybei sudaryti - jis spėjo iki vidurnakčio termino ir nušalina Netanyahu, jei per kelias dienas laimės pasitikėjimo balsavimą Knesete; „Euronews“ tai vadina mažumos vyriausybe; Izraelis teigia per naktinį smūgį Gazos mieste nukovęs „Hamas“ ginkluotojo sparno vadą Nafezą Sbeihą, o „Hamas“ sako, kad žuvo ir trys vadai"
+   "src": "LRT",
+   "h": "https://www.lrt.lt/en/news-in-english/19/3140271/taiwan-may-close-vilnius-office-if-things-turn-toxic-representative-says",
+   "t": "The head of the Taiwanese Representative Office in Vilnius says Taiwan is weighing its options, including closing the office if relations worsen, though nothing has been decided. Lithuania has asked Taipei to rename the office, Taipei has refused, and the prime minister called the remarks escalation.",
+   "lt": "Taivaniečių atstovybės Vilniuje vadovė sako, kad Taivanas svarsto įvairius variantus, tarp jų ir atstovybės uždarymą, jei santykiai blogės, tačiau sprendimo dar nėra. Lietuva paprašė Taipėjaus pakeisti atstovybės pavadinimą, Taipėjus atsisakė, o premjeras šiuos pareiškimus pavadino eskalavimu."
   },
   {
-   "src": "CBS / Al Jazeera / ANI-Tribune / Euronews",
-   "h": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-   "t": "Iran war: CENTCOM's preliminary assessment says the F-16 pilot ejected on 4 Dec because of 'incorrect targeting by another US aircraft' (friendly fire), and the pilot is in good condition; the IRGC says five or six tankers were struck by explosions and caught fire trying to transit Hormuz; a Houthi drone hit Riyadh's Faisaliah Tower with no injuries reported; CIA chief Ratcliffe says Iran's oil exports will dry up by the end of December; at the Doha Forum six countries called for de-escalation; WTI ~$83, Brent ~$91.5",
-   "lt": "Irano karas: pagal pirminį CENTCOM vertinimą, F-16 pilotas gruodžio 4 d. katapultavosi dėl „neteisingo kito JAV orlaivio nusitaikymo“ (savų ugnis), pilotas jaučiasi gerai; IRGC teigia, kad penki ar šeši tanklaiviai, bandę praplaukti Hormuzo sąsiauriu, patyrė sprogimus ir užsidegė; husių dronas pataikė į Rijado „Faisaliah“ bokštą, apie sužeistuosius nepranešta; CŽV vadovas Ratcliffe'as sako, kad Irano naftos eksportas išseks iki gruodžio pabaigos; Dohos forume šešios šalys paragino mažinti įtampą; WTI ~83 USD, „Brent“ ~91,5 USD"
+   "src": "LRT",
+   "h": "https://www.lrt.lt/en/news-in-english/19/3140069/lithuanian-president-rejects-tighter-border-controls-with-latvia",
+   "t": "President Gitanas Nausėda does not support tighter checks on the border with Latvia after 120 migrants were found in a truck in Pasvalys district. He said Latvia reports that arrivals across its Belarus border have recently fallen sharply.",
+   "lt": "Prezidentas Gitanas Nausėda nepritaria griežtesnei pasienio su Latvija kontrolei po to, kai Pasvalio rajone sunkvežimyje rasta 120 migrantų. Anot jo, Latvija praneša, kad atvykstančiųjų per jos sieną su Baltarusija pastaruoju metu gerokai sumažėjo."
   },
   {
-   "src": "SBS / FinanceFeeds / Investing.com / Seeking Alpha / Axios",
-   "h": "https://news.sbs.co.kr/english/article.do?news_id=N1008880280",
-   "t": "Markets into Fed week: Sunday-evening futures fell across the board - Dow futures down 440+ near 50,700, Nasdaq-100 futures down ~730, S&P futures down 110+ near 7,300 - after Friday's drop led by Nvidia (-7.8% on its delayed filing); the Fed decides Wednesday 9 Dec with a 25 bp hike to 4.00-4.25% priced at 85-97%; November CPI is due Thursday 10 Dec, Broadcom and Adobe report Wednesday; November payrolls -6,000 vs +90,000 expected, 10-year ~5.02%, gold ~$3,833",
-   "lt": "Rinkos prieš FED savaitę: sekmadienio vakarą ateities sandoriai smuko visur - „Dow“ daugiau nei 440 punktų iki maždaug 50 700, „Nasdaq-100“ apie 730, S&P daugiau nei 110 iki maždaug 7300 - po penktadienio kritimo, kurį lėmė „Nvidia“ (-7,8 proc. dėl vėluojančios ataskaitos); FED sprendimą skelbs trečiadienį, gruodžio 9 d., o 25 bazinių punktų padidinimo iki 4,00-4,25 proc. tikimybė vertinama 85-97 proc.; lapkričio infliacijos duomenys - ketvirtadienį, gruodžio 10 d., „Broadcom“ ir „Adobe“ rezultatai - trečiadienį; lapkritį darbo vietų sumažėjo 6000, nors laukta 90 000 augimo, 10 metų obligacijų pajamingumas ~5,02 proc., auksas ~3833 USD"
+   "src": "Reuters / Bloomberg / Axios",
+   "h": "https://www.reuters.com/",
+   "t": "Fed: rates raised a quarter point to 4.00-4.25% in a unanimous vote, the second hike this year, with the dot plot pencilling in another 50 bp for 2027; Warsh says inflation is too high and insists the Fed has acted independently despite Trump's emails to governors; investors brace for growth risks, the dollar heads for 21-month highs, European shares fall, 10-year Treasury at 4.97%; Axios: Warsh sees a stock bust risk if the AI boom disappoints",
+   "lt": "FED: palūkanos vienbalsiai pakeltos ketvirčiu punkto iki 4,00-4,25 proc. - tai antras didinimas šiemet, o prognozėse 2027 m. numatyta dar 50 bazinių punktų; Warshas sako, kad infliacija per didelė, ir tvirtina, jog FED veikė nepriklausomai, nepaisant Trumpo laiškų valdytojams; investuotojai ruošiasi augimo rizikoms, doleris kyla link 21 mėnesio aukštumų, Europos akcijos pinga, 10 metų JAV obligacijų pajamingumas - 4,97 proc.; „Axios“: Warshas mato akcijų griūties riziką, jei DI bumas nuvils"
   },
   {
-   "src": "ABC / Fox Business / Daily Guardian / The Standard",
-   "h": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442",
-   "t": "Nvidia and Huang: Deputy AG Todd Blanche says the Justice Department has 'absolutely' no evidence Huang or Nvidia committed a crime; CIA director Ratcliffe says Huang should disclose his relationship with Alice Huang and pressed on his security clearance; Huang is due before the House intelligence panel on 10 Dec after saying 'I do not recall' 138 times to senators; lawmakers of both parties question Commerce Secretary Lutnick's oversight of Nvidia's China exports; Buffett's AI-bubble warning is the weekend op-ed theme",
-   "lt": "„Nvidia“ ir Huangas: generalinio prokuroro pavaduotojas Toddas Blanche'as sako, kad Teisingumo departamentas „visiškai“ neturi įrodymų, jog Huangas ar „Nvidia“ padarė nusikaltimą; CŽV direktorius Ratcliffe'as teigia, kad Huangas turėtų atskleisti savo ryšį su Alice Huang, ir kėlė klausimų dėl jo leidimo dirbti su slapta informacija; gruodžio 10 d. Huangas turi liudyti Atstovų Rūmų žvalgybos komitete, po to kai senatoriams 138 kartus atsakė „neprisimenu“; abiejų partijų įstatymų leidėjai abejoja, kaip prekybos sekretorius Lutnickas prižiūri „Nvidia“ eksportą į Kiniją; savaitgalio komentarų tema - Buffetto įspėjimas apie DI burbulą"
+   "src": "Reuters / Investing.com",
+   "h": "https://www.reuters.com/",
+   "t": "Nvidia: Huang's salary cut to $1 on his reinstatement, no cash bonus through fiscal 2028 and no new equity in March 2027; the delayed 10-Q flags a material weakness in financial controls tied to the board's Huang investigation and discloses a December 2025 grand jury subpoena over Megaspeed and SEC/DOJ probes into chip flows to China; shares +2.5% after hours, but US futures turned down (Nasdaq 100 -1.1%, S&P -0.7%) after Nscale paused its $45bn Monarch data centre for Anthropic in West Virginia with financing 'not yet secured'",
+   "lt": "„Nvidia“: grąžinto į pareigas Huango atlyginimas sumažintas iki 1 dolerio, jokių piniginių premijų iki 2028 finansinių metų ir jokių naujų akcijų 2027 m. kovą; pavėluota 10-Q ataskaita nurodo reikšmingą finansų kontrolės trūkumą, susijusį su valdybos tyrimu dėl Huango, ir atskleidžia 2025 m. gruodžio didžiosios žiuri šaukimą dėl „Megaspeed“ bei SEC ir Teisingumo departamento tyrimus dėl lustų srautų į Kiniją; akcijos po prekybos +2,5 proc., bet JAV ateities sandoriai smuko („Nasdaq 100“ -1,1 proc., S&P -0,7 proc.), kai „Nscale“ sustabdė 45 mlrd. dolerių „Monarch“ duomenų centrą, skirtą „Anthropic“, Vakarų Virdžinijoje, nes finansavimas „dar neužtikrintas“"
   },
   {
-   "src": "Kyiv Independent / Ukrinform / Euronews",
-   "h": "https://kyivindependent.com/",
-   "t": "Ukraine: on Armed Forces Day commander-in-chief Drapatyi says Ukraine has hit at least 13 Russian ballistic launchers since August and crippled over half of Russia's refining capacity; Zelensky made an unannounced UK visit and the Crimea Platform parliamentary summit is in London today; Ukraine struck an explosives plant and arsenal in Nizhny Novgorod; Russian attacks killed 13 and injured 62 in a day, with 127 drones overnight; IMF staff deal on a $1.6bn tranche; Ukraine not invited to the G20 in Miami on 14-15 Dec",
-   "lt": "Ukraina: Ginkluotųjų pajėgų dieną vyriausiasis kariuomenės vadas Drapatas pareiškė, kad nuo rugpjūčio Ukraina pataikė į mažiausiai 13 Rusijos balistinių raketų paleidimo įrenginių ir išvedė iš rikiuotės daugiau nei pusę Rusijos naftos perdirbimo pajėgumų; Zelenskis iš anksto nepranešęs apsilankė Jungtinėje Karalystėje, o šiandien Londone vyksta Krymo platformos parlamentinis viršūnių susitikimas; Ukraina smogė sprogmenų gamyklai ir arsenalui Nižnij Novgorode; per parą Rusijos atakos pražudė 13 ir sužeidė 62 žmones, naktį paleisti 127 dronai; su TVF ekspertais sutarta dėl 1,6 mlrd. USD išmokos; Ukraina nepakviesta į G20 susitikimą Majamyje gruodžio 14-15 d."
+   "src": "Reuters / Axios",
+   "h": "https://www.reuters.com/",
+   "t": "Israel: Netanyahu on the brink as the Knesset votes on 10 December on Gadi Eisenkot's minority government, which he is widely expected to win narrowly; Axios reports the coalition agreement shifts Iran policy from regime change to preventing a nuclear weapon, opposes West Bank annexation without endorsing two states, would curb settler violence, stabilise the PA and repair ties with the US, Europe and regional partners",
+   "lt": "Izraelis: Netanyahu ant ribos - Knesetas gruodžio 10 d. balsuoja dėl Gadi Eisenkoto mažumos vyriausybės, ir plačiai tikimasi, kad jis laimės nedidele persvara; „Axios“ praneša, kad koalicijos sutartis keičia politiką Irano atžvilgiu nuo režimo keitimo prie branduolinio ginklo prevencijos, nepritaria Vakarų Kranto aneksijai, bet neįsipareigoja dviejų valstybių sprendimui, numato pažaboti naujakurių smurtą, stabilizuoti Palestinos savivaldą ir atkurti ryšius su JAV, Europa bei regiono partneriais"
   },
   {
-   "src": "Euronews / Kyiv Independent",
-   "h": "https://www.euronews.com/",
-   "t": "Europe and the Baltic flank: Poland intercepted a Russian Il-20 reconnaissance plane over the Baltic Sea; the French foreign minister says Europe has no intention of blockading Kaliningrad after Moscow's escalating rhetoric; Le Pen says she would reform a 'technocratic' EU together with Spain and Italy; 823 migrants crossed from France to Britain in 13 boats in one day, a 2026 record; hundreds marched in The Hague for the ICC as it faces US sanctions; Turkish Cypriots voted in parliamentary and local elections",
-   "lt": "Europa ir Baltijos flangas: Lenkija virš Baltijos jūros perėmė Rusijos žvalgybinį lėktuvą Il-20; Prancūzijos užsienio reikalų ministras sako, kad Europa neketina blokuoti Kaliningrado, nors Maskvos retorika aštrėja; Le Pen teigia, kad „technokratišką“ ES reformuotų kartu su Ispanija ir Italija; per vieną dieną iš Prancūzijos į Britaniją 13 valčių persikėlė 823 migrantai - 2026 m. rekordas; Hagoje šimtai žmonių žygiavo palaikydami JAV sankcijų spaudžiamą TBT; Kipro turkai balsavo parlamento ir vietos rinkimuose"
+   "src": "Reuters",
+   "h": "https://www.reuters.com/",
+   "t": "Russia and Ukraine: Putin is holding his annual televised end-of-year question session with Ukraine in focus; Reuters exclusive: a blast at a Russian nuclear plant killed scientists behind an experimental military project; investigative journalist sentenced to 5 years 10 months; Chinese experts installed machinery at an Iranian factory run by a sanctioned aerospace firm",
+   "lt": "Rusija ir Ukraina: Putinas rengia kasmetinę televizijos klausimų ir atsakymų laidą metų pabaigoje, dėmesio centre - Ukraina; išskirtinė „Reuters“ žinia: per sprogimą Rusijos atominėje elektrinėje žuvo mokslininkai, dirbę prie eksperimentinio karinio projekto; tiriamosios žurnalistikos atstovas nuteistas kalėti 5 metus ir 10 mėnesių; Kinijos specialistai sumontavo įrangą Irano gamykloje, kurią valdo sankcionuota aviacijos ir kosmoso įmonė"
   },
   {
-   "src": "The Standard / Axios (stored copy)",
-   "h": "https://www.thestandard.com.hk/news/article/350624/Morning-Recap-December-7-2026",
-   "t": "US politics: Chuck Schumer says he will not seek re-election in 2028; a US attorney warned incoming Senate Banking chair Elizabeth Warren over Democrats' plans for corporate and inner-circle probes; Axios exclusive says the White House now requires sign-off before agency staff testify to Congress; United Airlines resolved a widespread system outage that delayed flights; the international-student enrollment drop is costing the US billions; Democrats take over Congress on 3 Jan",
-   "lt": "JAV politika: Chuckas Schumeris sako, kad 2028 m. nesieks perrinkimo; JAV prokuroras įspėjo būsimą Senato bankų komiteto pirmininkę Elizabeth Warren dėl demokratų planų tirti korporacijas ir artimą prezidento aplinką; „Axios“ praneša, kad Baltieji rūmai dabar reikalauja išankstinio pritarimo, kai agentūrų darbuotojai liudija Kongrese; „United Airlines“ pašalino didelį sistemos gedimą, dėl kurio vėlavo skrydžiai; sumažėjęs užsienio studentų skaičius JAV kainuoja milijardus; demokratai Kongresą perims sausio 3 d."
+   "src": "Reuters / Axios",
+   "h": "https://www.reuters.com/",
+   "t": "US: the House voted to avert a shutdown while the Senate failed to advance its own package; Congress backs more military money and drops the closer-Israel-ties plan; Democrats weigh when to force an end to the Iran war; Supreme Court seems inclined to allow 'third country' deportations with limits; Trump administration strips the ABA of its law-school accreditation role; AOC rules out 2028 and will run for Senate; ShinyHunters' FBI hack hit 100,000+ people including judges and White House staff",
+   "lt": "JAV: Atstovų Rūmai balsavo už tai, kad būtų išvengta vyriausybės darbo sustabdymo, o Senatui nepavyko pastūmėti savo paketo; Kongresas pritaria didesniam kariuomenės finansavimui ir atsisako glaudesnių ryšių su Izraeliu plano; demokratai svarsto, kada priversti baigti karą su Iranu; Aukščiausiasis Teismas, regis, linkęs leisti deportacijas į „trečiąsias šalis“ su apribojimais; Trumpo administracija atima iš ABA teisės mokyklų akreditavimo funkciją; AOC nekandidatuos 2028 m. ir sieks vietos Senate; „ShinyHunters“ įsilaužimas į FTB palietė daugiau nei 100 000 žmonių, tarp jų teisėjus ir Baltųjų rūmų darbuotojus"
   },
   {
-   "src": "Euronews / The Standard",
-   "h": "https://www.euronews.com/",
-   "t": "Elsewhere: tornadoes tore through Texas and Arkansas destroying homes; WHO says violence in DR Congo threatens Ebola containment; the 16th Zhuhai air show opens today for seven days; six more arrests in Hong Kong's HK$12m Rolex heist; thousands rallied in New York after the subway attack on chef Jacky Liang; Meta says Australia's teen ban removed 1.5m accounts; Uber aims to end the robotaxi crapshoot in Vegas",
-   "lt": "Kitur: tornadai nusiaubė Teksasą ir Arkanzasą, sugriauta namų; PSO teigia, kad smurtas Kongo DR kelia grėsmę Ebolos protrūkio suvaldymui; šiandien septynioms dienoms atidaroma 16-oji Džuhajaus aviacijos paroda; Honkonge dėl 12 mln. Honkongo dolerių vertės „Rolex“ laikrodžių vagystės sulaikyti dar šeši asmenys; Niujorke tūkstančiai žmonių susirinko į mitingą po išpuolio metro prieš virtuvės šefą Jacky Liangą; „Meta“ teigia, kad dėl Australijos draudimo paaugliams pašalinta 1,5 mln. paskyrų; „Uber“ nori padaryti robotaksi paslaugą Las Vegase labiau nuspėjamą"
+   "src": "Reuters / Bloomberg",
+   "h": "https://www.reuters.com/",
+   "t": "Markets and business: Asia +0.8% (Kospi +2.5%), Europe lower after the hawkish Fed; oil edges down on excess-supply expectations (WTI ~$82, Brent ~$90), gold -0.4% to $3,818, bitcoin ~$50,160; DeepSeek weighs a $250bn IPO valuation with a filing by early February; BOJ poll sees a December hike and two more to 2% next year; EU institutions agree the digital-euro legal framework; Meta loses its EU data dispute; Changi Airport says 1.7m passengers' data stolen; SpiceJet halts flights",
+   "lt": "Rinkos ir verslas: Azija +0,8 proc. („Kospi“ +2,5 proc.), Europa smunka po griežto FED sprendimo; nafta šiek tiek pinga dėl pertekliaus lūkesčių (WTI apie 82 dol., „Brent“ apie 90 dol.), auksas -0,4 proc. iki 3 818 dol., bitkoinas apie 50 160 dol.; „DeepSeek“ svarsto IPO su 250 mlrd. dol. vertinimu ir paraišką iki vasario pradžios; apklausa: Japonijos bankas didins palūkanas gruodį ir dar dukart kitąmet iki 2 proc.; ES institucijos sutarė dėl skaitmeninio euro teisinio pagrindo; „Meta“ pralaimėjo ES ginčą dėl duomenų; Čangi oro uostas praneša, kad pavogti 1,7 mln. keleivių duomenys; „SpiceJet“ stabdo skrydžius"
   },
   {
-   "src": "The Standard / Euronews",
-   "h": "https://www.thestandard.com.hk/news/article/350619",
-   "t": "Sport: Arsenal drew 1-1 at Tottenham with a late Gabriel equaliser and Sunderland beat Newcastle; Manchester City says publication of the full Premier League commission ruling strengthens its appeal; 13,000 Santas ran through Liverpool",
-   "lt": "Sportas: „Arsenal“ išvykoje su „Tottenham“ sužaidė lygiosiomis 1:1 - rezultatą rungtynių pabaigoje išlygino Gabrielis, o „Sunderland“ įveikė „Newcastle“; „Manchester City“ teigia, kad paskelbtas visas „Premier“ lygos komisijos sprendimas sustiprina klubo apeliaciją; Liverpulyje bėgo 13 000 Kalėdų Senelių"
+   "src": "Reuters",
+   "h": "https://www.reuters.com/",
+   "t": "China and Asia: Zhuhai air show shows off an armoured humanoid robot soldier and a sweeping array of new capabilities as US rivalry intensifies; Japan's military buildup reaches Okinawa's outer islands; South Korea's parliament impeaches the chief justice over martial-law cases; Pakistan and Afghanistan trade strikes after a deadly mine attack; Britain secures £550m of Indian investment; Chinese brands target Australia's ute market; Australians fear their data is unsafe after a wave of cyberattacks",
+   "lt": "Kinija ir Azija: Džuhajaus aviacijos parodoje pristatytas šarvuotas humanoidinis robotas karys ir daugybė naujų pajėgumų, aštrėjant varžyboms su JAV; Japonijos karinis stiprinimas pasiekė atokiąsias Okinavos salas; Pietų Korėjos parlamentas surengė apkaltą Aukščiausiojo Teismo pirmininkui dėl karo padėties bylų; Pakistanas ir Afganistanas apsikeitė smūgiais po mirtino išpuolio kasykloje; Didžioji Britanija užsitikrino 550 mln. svarų Indijos investicijų; Kinijos gamintojai taikosi į Australijos pikapų rinką; australai po kibernetinių atakų bangos baiminasi dėl savo duomenų saugumo"
+  },
+  {
+   "src": "Reuters",
+   "h": "https://www.reuters.com/",
+   "t": "Middle East and Africa: Saudis adjust to life under missile alerts, a missile seen heading for central Riyadh; a Gaza rainstorm kills four including a child as floods wash away tents; Iran's sanctions-busting oil trader Mehdi Shams is off death row and back in business from Britain (investigation); UN-backed monitor says eight areas of South Sudan face famine risk with 110,000+ in catastrophic hunger by April; Costa Rica mega-prison abuse allegations; Paraguay storm kills 12",
+   "lt": "Artimieji Rytai ir Afrika: Saudo Arabijos gyventojai pratinasi gyventi su raketų pavojaus signalais, matyta raketa, skriejanti link Rijado centro; liūtis Gazoje nusinešė keturių žmonių, tarp jų vaiko, gyvybes, potvyniai nuplovė palapines; sankcijas apeinantis Irano naftos prekeivis Mehdi Shamsas nebelaukia mirties bausmės ir vėl veikia iš Didžiosios Britanijos (tyrimas); JT remiama stebėsenos grupė teigia, kad aštuonioms Pietų Sudano vietovėms gresia badas, o iki balandžio katastrofišką badą patirs daugiau nei 110 000 žmonių; kaltinimai dėl smurto Kosta Rikos megakalėjime; audra Paragvajuje pražudė 12 žmonių"
+  },
+  {
+   "src": "Reuters",
+   "h": "https://www.reuters.com/",
+   "t": "Europe and other: the AfD premier challenges Germany's 'firewall' ahead of the state leaders' meeting after nationwide protests; the UK Met Office says next year is likely Earth's hottest yet; Real Madrid beat Arsenal 4-2 (Mbappé double) to seal a last-16 place; Keys to miss the Australian Open; Scotland's Townsend to step down after the 2027 World Cup; Pattinson learned of his Bond casting 20 minutes before the announcement; Diana's 'revenge dress' sells for a record $7.2m",
+   "lt": "Europa ir kita: AfD žemės premjeras meta iššūkį Vokietijos „ugniasienei“ prieš žemių vadovų susitikimą po protestų visoje šalyje; Jungtinės Karalystės meteorologijos tarnyba teigia, kad kiti metai greičiausiai bus karščiausi Žemės istorijoje; Madrido „Real“ 4:2 įveikė „Arsenal“ (Mbappé dublis) ir pateko į aštuntfinalį; Keys praleis „Australian Open“; Škotijos treneris Townsendas pasitrauks po 2027 m. pasaulio čempionato; Pattinsonas apie Bondo vaidmenį sužinojo likus 20 minučių iki paskelbimo; Dianos „keršto suknelė“ parduota už rekordinius 7,2 mln. dolerių"
   }
  ]
 }
